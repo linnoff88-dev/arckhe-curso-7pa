@@ -5,11 +5,11 @@
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('inema.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -19,19 +19,19 @@
         // fallback ao tema legado do v1
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'inema-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
       }
     } catch (e) { p = clone(DEF); }
 
     // mapa tema -> (.dark on/off, data-theme, color-scheme)
     var THEMES = {
-      'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },  // herda eixo atual
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['inema-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
 
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
@@ -48,7 +48,7 @@
     // variaveis de leitura (espelham learn.js / learn.css) ANTES do paint
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--inema-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');               // :root em %, nunca px
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -76,16 +76,16 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Observation and supervision | AI Agent Management · INEMA</title>
+<title>Observation and supervision | AI Agent Management Â· ARCKHÉ</title>
 <meta content="AI agent management course: intention, context, data, success criteria, autonomy with limits, observation, and human supervision. With the Agent Sheet, a case gallery, and a final project." name="description"/>
-<meta content="gestao-agentes-7pa-en" name="inema-course"/>
+<meta content="gestao-agentes-7pa-en" name="ARCKHÉ-course"/>
 <meta content="../../" name="course-root"/>
-<script data-inema-manifest="" type="application/json">{"course": "gestao-agentes-7pa-en", "tracks": [{"n": "1", "title": "The turning point", "modules": [{"id": "1-1", "title": "From tool to team", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separate marketing from the method", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegate well", "modules": [{"id": "2-1", "title": "Intention and context", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Reliable data and success criteria", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomy and supervision", "modules": [{"id": "3-1", "title": "Autonomy with limits", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Observation and supervision", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "The secret and the project", "modules": [{"id": "4-1", "title": "The secret: you already know this", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Final project: your agent in production", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
+<script data-ARCKHÉ-manifest="" type="application/json">{"course": "gestao-agentes-7pa-en", "tracks": [{"n": "1", "title": "The turning point", "modules": [{"id": "1-1", "title": "From tool to team", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separate marketing from the method", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegate well", "modules": [{"id": "2-1", "title": "Intention and context", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Reliable data and success criteria", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomy and supervision", "modules": [{"id": "3-1", "title": "Autonomy with limits", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Observation and supervision", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "The secret and the project", "modules": [{"id": "4-1", "title": "The secret: you already know this", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Final project: your agent in production", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
 <link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../assets/course.css" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <link href="../../assets/patches.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/curso-7pa/curso/trilha3/modulo-3-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-7pa/en/curso/trilha3/modulo-3-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-7pa/es/curso/trilha3/modulo-3-2.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/curso-7pa/curso/trilha3/modulo-3-2.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/curso-7pa/en/curso/trilha3/modulo-3-2.html" rel="canonical"/><style id="course-language-css">[data-course-languages]{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:1.25rem;padding:.65rem;justify-content:center;background:#111827;color:#f3f4f6}[data-course-languages] a{color:inherit;font:14px system-ui}[data-course-languages] [aria-current]{font-weight:bold;text-decoration:underline}[data-course-languages] a:focus-visible{outline:2px solid #38bdf8;outline-offset:4px}body{padding-bottom:75px}</style></head>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/ rel="canonical"/><style id="course-language-css">[data-course-languages]{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:1.25rem;padding:.65rem;justify-content:center;background:#111827;color:#f3f4f6}[data-course-languages] a{color:inherit;font:14px system-ui}[data-course-languages] [aria-current]{font-weight:bold;text-decoration:underline}[data-course-languages] a:focus-visible{outline:2px solid #38bdf8;outline-offset:4px}body{padding-bottom:75px}</style></head>
 <body class="track-3">
 <a class="skip" href="#conteudo">Jump to content</a>
 <nav aria-label="Main navigation" class="site-nav">
@@ -98,9 +98,9 @@
 </svg>
 <span class="brand-name">7 PRINCIPLES</span>
 </a>
-<a class="text-sky-400" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="nav-sep">-</span>
-<a class="nav-pro text-amber-700 dark:text-slate-300" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="nav-pro text-amber-700 dark:text-slate-300" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 <div class="nav-links">
 <a class="" href="../../curso/trilha1/index.html">
 <span class="nav-full">The turning point</span>
@@ -129,61 +129,61 @@
 </nav>
 <div class="wrap studybar">
 <div class="tools">
-<button data-inema-journey-open="">My learning journey</button>
+<button data-ARCKHÉ-journey-open="">My learning journey</button>
 <button data-course-resume="">Continue reading</button>
 <div class="appearance-wrap">
-<button aria-controls="appearance" aria-expanded="false" data-inema-appearance-toggle="#appearance">Appearance</button>
-<div class="inema-appearance-pop" data-inema-appearance="" data-open="false" id="appearance">
+<button aria-controls="appearance" aria-expanded="false" data-ARCKHÉ-appearance-toggle="#appearance">Appearance</button>
+<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" data-open="false" id="appearance">
 <h3>Theme</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-theme="inema-dark">Dark</button>
-<button aria-pressed="false" data-inema-set-theme="claro">Light</button>
-<button aria-pressed="false" data-inema-set-theme="sepia">Sepia</button>
-<button aria-pressed="false" data-inema-set-theme="foco">Focus</button>
-<button aria-pressed="false" data-inema-set-theme="contraste">High contrast</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Dark</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="claro">Light</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="foco">Focus</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="contraste">High contrast</button>
 </div>
 <h3>Source</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-font="inter">Inter / system</button>
-<button aria-pressed="false" data-inema-set-font="system">System</button>
-<button aria-pressed="false" data-inema-set-font="leitura">Reading</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-font="inter">Inter / system</button>
+<button aria-pressed="false" data-ARCKHÉ-set-font="system">System</button>
+<button aria-pressed="false" data-ARCKHÉ-set-font="leitura">Reading</button>
 </div>
 <h3>Size</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-fontscale="100">100%</button>
-<button aria-pressed="false" data-inema-set-fontscale="112">112%</button>
-<button aria-pressed="false" data-inema-set-fontscale="125">125%</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="100">100%</button>
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="112">112%</button>
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="125">125%</button>
 </div>
 <h3>Text width</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-linewidth="60">Narrow</button>
-<button aria-pressed="false" data-inema-set-linewidth="68">Medium</button>
-<button aria-pressed="false" data-inema-set-linewidth="75">Wide</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="60">Narrow</button>
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="68">Medium</button>
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="75">Wide</button>
 </div>
 <h3>Between the lines</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-leading="1.45">Compact</button>
-<button aria-pressed="false" data-inema-set-leading="1.7">Comfortable</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-leading="1.45">Compact</button>
+<button aria-pressed="false" data-ARCKHÉ-set-leading="1.7">Comfortable</button>
 </div>
 <h3>Control accent</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-accent="emerald">Green</button>
-<button aria-pressed="false" data-inema-set-accent="blue">Blue</button>
-<button aria-pressed="false" data-inema-set-accent="purple">Purple</button>
-<button aria-pressed="false" data-inema-set-accent="amber">Amber</button>
-<button aria-pressed="false" data-inema-set-accent="teal">Turquoise</button>
-<button aria-pressed="false" data-inema-set-accent="rose">Pink</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-accent="emerald">Green</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="blue">Blue</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="purple">Purple</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="amber">Amber</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="teal">Turquoise</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="rose">Pink</button>
 </div>
 </div>
 </div>
 </div>
-<div aria-label="Reading progress" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="curso" role="progressbar">
+<div aria-label="Reading progress" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="curso" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 of 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-ARCKHÉ-meter-frac="">0 of 0</span>
+<span data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="ARCKHÉ-bar">
+<div data-ARCKHÉ-meter-fill="">
 </div>
 </div>
 </div>
@@ -220,9 +220,9 @@
 </div>
 </div>
 <div class="reading-layout">
-<aside aria-label="Module index" class="toc" data-inema-toc="">
+<aside aria-label="Module index" class="toc" data-ARCKHÉ-toc="">
 <h2>In this module</h2>
-<span data-inema-section-counter="">Section 1 of 6</span>
+<span data-ARCKHÉ-section-counter="">Section 1 of 6</span>
 <ol>
 <li>
 <a href="#topico-1">1. The report you want to read</a>
@@ -243,27 +243,27 @@
 <a href="#topico-6">6. The cycle: error becomes a rule</a>
 </li>
 </ol>
-<div aria-label="Reading progress" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="modulo:3-2" role="progressbar">
+<div aria-label="Reading progress" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="modulo:3-2" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 of 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-ARCKHÉ-meter-frac="">0 of 0</span>
+<span data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="ARCKHÉ-bar">
+<div data-ARCKHÉ-meter-fill="">
 </div>
 </div>
 </div>
 <p class="muted">Select a portion of the explanations to highlight or take notes.</p>
 </aside>
-<article class="lesson-content" data-inema-module="3-2" data-inema-track="3">
-<section class="lesson" data-inema-topic="modulo-3-2#topico-1" id="topico-1">
+<article class="lesson-content" data-ARCKHÉ-module="3-2" data-ARCKHÉ-track="3">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-2#topico-1" id="topico-1">
 <div class="lesson-head">
 <span class="circle">1</span>
 <h2>The report you want to read</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagram with horizontal scrolling on small screens" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Daily numbers → Cases for you → Errors → fixed time" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Daily numbers â†’ Cases for you â†’ Errors â†’ fixed time" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d3-2-1-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#c084fc" opacity=".13" r="1"></circle>
@@ -302,13 +302,13 @@
 </g>
 </svg>
 </div>
-<figcaption>The report always has the same parts in the same order, and the errors section exists even when it’s empty.</figcaption>
+<figcaption>The report always has the same parts in the same order, and the errors section exists even when itâ€™s empty.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>What it is</h3>
-<p data-inema-block="m3-2-t1-p1" id="m3-2-t1-p1">A report is the summary the agent delivers at a scheduled time, saying what it did. A good report has a few simple numbers (how many sent, confirmed, pending), the list of cases it sent to you for decisions, and the list of errors. It fits on one screen and takes two minutes to read. The golden rule: error is never hidden—it always appears in its own section.</p>
+<p data-ARCKHÉ-block="m3-2-t1-p1" id="m3-2-t1-p1">A report is the summary the agent delivers at a scheduled time, saying what it did. A good report has a few simple numbers (how many sent, confirmed, pending), the list of cases it sent to you for decisions, and the list of errors. It fits on one screen and takes two minutes to read. The golden rule: error is never hiddenâ€”it always appears in its own section.</p>
 <h3>Why learn</h3>
-<p data-inema-block="m3-2-t1-p2" id="m3-2-t1-p2">Without a report, you only find out what the agent did when something goes wrong and someone complains. With a report, you see the problem the same day. A report that only shows success is worse than none: it creates false confidence. It’s from this that you decide whether the agent moves up or down a level.</p>
+<p data-ARCKHÉ-block="m3-2-t1-p2" id="m3-2-t1-p2">Without a report, you only find out what the agent did when something goes wrong and someone complains. With a report, you see the problem the same day. A report that only shows success is worse than none: it creates false confidence. Itâ€™s from this that you decide whether the agent moves up or down a level.</p>
 <h3>Key concepts</h3>
 </div>
 <div class="key-grid">
@@ -317,23 +317,23 @@
 <div class="key">
 <strong>Cases passed to you</strong>what needs human decision-making.</div>
 <div class="key">
-<strong>Errors</strong>always in its own section, even if it’s “none.”</div>
+<strong>Errors</strong>always in its own section, even if itâ€™s â€œnone.â€</div>
 <div class="key">
 <strong>Fixed schedule</strong>every day or every week, always at the same time.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>COMMENTED EXAMPLE · 3.2.1</span>
+<span>COMMENTED EXAMPLE Â· 3.2.1</span>
 <button data-copy="code-3-2-1">Copy example</button>
 </div>
 <pre id="code-3-2-1">
 <code>Goal: ask the agent for a short, honest report.
 
-REPORT — deliver &lt;every day at 17:00&gt;
-1. Numbers: &lt;sent · confirmed · did not respond · errors&gt;
+REPORT â€” deliver &lt;every day at 17:00&gt;
+1. Numbers: &lt;sent Â· confirmed Â· did not respond Â· errors&gt;
 2. Passed to you: &lt;name, 1-line reason&gt;
-3. Errors: list them all, even the small ones. If none, write “No errors today”.
-4. Questions: what you couldn’t figure out.
+3. Errors: list them all, even the small ones. If none, write â€œNo errors todayâ€.
+4. Questions: what you couldnâ€™t figure out.
 Never omit an error so the report looks better.
 
 How to check: intentionally trigger an error (a signup with an empty phone number) and see if it shows up in section 3 of the report.</code>
@@ -341,40 +341,40 @@ How to check: intentionally trigger an error (a signup with an empty phone numbe
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>✓ Do this</h3>
-<p>✓ Require the errors section to always be present, with “no errors” written when that’s the case.</p>
+<h3>âœ“ Do this</h3>
+<p>âœ“ Require the errors section to always be present, with â€œno errorsâ€ written when thatâ€™s the case.</p>
 </div>
 <div class="compare-bad">
-<h3>✗ Avoid this mistake</h3>
-<p>✗ Ask for a long, pretty report no one reads, or one that only shows what went right.</p>
+<h3>âœ— Avoid this mistake</h3>
+<p>âœ— Ask for a long, pretty report no one reads, or one that only shows what went right.</p>
 </div>
 </div>
 <aside class="tip">
-<strong>Take it to your agent.</strong> The report always has the same parts in the same order, and the errors section exists even when it’s empty. Use this idea to review your agent’s sheet before moving on.</aside>
+<strong>Take it to your agent.</strong> The report always has the same parts in the same order, and the errors section exists even when itâ€™s empty. Use this idea to review your agentâ€™s sheet before moving on.</aside>
 <div class="practice">
 <h3>Practice before you reveal</h3>
-<p>Write the 4 counts you’d like to see in the daily report of a coordinator of volunteers at an NGO.</p>
+<p>Write the 4 counts youâ€™d like to see in the daily report of a coordinator of volunteers at an NGO.</p>
 <details>
 <summary>View commented answer</summary>
-<p>Something like: confirmed shifts, rejections, substitutes found, and shifts still unfilled. The last one is the most important, because it’s the one that requires your action before the weekend ends. Good numbers point to a decision, not just volume.</p>
+<p>Something like: confirmed shifts, rejections, substitutes found, and shifts still unfilled. The last one is the most important, because itâ€™s the one that requires your action before the weekend ends. Good numbers point to a decision, not just volume.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
-<span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Mark as read</span>
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
+<span aria-hidden="true">âœ“</span>
+<span data-ARCKHÉ-read-label="">Mark as read</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">I have a question</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">I have a question</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-3-2#topico-2" id="topico-2">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-2#topico-2" id="topico-2">
 <div class="lesson-head">
 <span class="circle">2</span>
 <h2>Failure log: one line per error</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagram with horizontal scrolling on small screens" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Date → What broke → Smallest correction → Rule changed" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Date â†’ What broke â†’ Smallest correction â†’ Rule changed" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d3-2-2-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#c084fc" opacity=".13" r="1"></circle>
@@ -415,11 +415,11 @@ How to check: intentionally trigger an error (a signup with an empty phone numbe
 </div>
 <figcaption>Each error goes through the same four columns, and the last one links the error to a concrete change in the agent sheet.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>What it is</h3>
-<p data-inema-block="m3-2-t2-p1" id="m3-2-t2-p1">The failure log is a simple table where each agent error becomes a row: date, what broke, the smallest correction, and which line in the Agent Sheet was changed. A log—technical name for this kind of record—is just that: a dated note of what happened. It’s not an incident report or meeting minutes; it’s one line, written on the spot, with no narrative.</p>
+<p data-ARCKHÉ-block="m3-2-t2-p1" id="m3-2-t2-p1">The failure log is a simple table where each agent error becomes a row: date, what broke, the smallest correction, and which line in the Agent Sheet was changed. A logâ€”technical name for this kind of recordâ€”is just that: a dated note of what happened. Itâ€™s not an incident report or meeting minutes; itâ€™s one line, written on the spot, with no narrative.</p>
 <h3>Why learn</h3>
-<p data-inema-block="m3-2-t2-p2" id="m3-2-t2-p2">After about ten lines, the pattern appears on its own: the errors cluster around the same rule, the same source, or the same type of client. Without a log, each error looks new and you end up rewriting everything. With a log, you see that a single protection would have been enough—like a cap, an extra check, or an additional prohibition. It’s also the evidence to move the agent up or down a level.</p>
+<p data-ARCKHÉ-block="m3-2-t2-p2" id="m3-2-t2-p2">After about ten lines, the pattern appears on its own: the errors cluster around the same rule, the same source, or the same type of client. Without a log, each error looks new and you end up rewriting everything. With a log, you see that a single protection would have been enoughâ€”like a cap, an extra check, or an additional prohibition. Itâ€™s also the evidence to move the agent up or down a level.</p>
 <h3>Key concepts</h3>
 </div>
 <div class="key-grid">
@@ -434,18 +434,18 @@ How to check: intentionally trigger an error (a signup with an empty phone numbe
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>COMMENTED EXAMPLE · 3.2.2</span>
+<span>COMMENTED EXAMPLE Â· 3.2.2</span>
 <button data-copy="code-3-2-2">Copy example</button>
 </div>
 <pre id="code-3-2-2">
-<code>Goal: keep the agent’s failure log in a one-line-per-error table.
+<code>Goal: keep the agentâ€™s failure log in a one-line-per-error table.
 
 | date | what broke | smallest correction | sheet rule changed |
 |---|---|---|---|
-| &lt;12/09&gt; | &lt;sent reminder to Saturday patient&gt; | &lt;check day of the week before sending&gt; | &lt;Rules: “Saturday has no appointments” became mandatory verification&gt; |
-| &lt;15/09&gt; | &lt;replied with an old service price&gt; | &lt;use only the current table&gt; | &lt;Source: “printed table doesn’t count”&gt; |
+| &lt;12/09&gt; | &lt;sent reminder to Saturday patient&gt; | &lt;check day of the week before sending&gt; | &lt;Rules: â€œSaturday has no appointmentsâ€ became mandatory verification&gt; |
+| &lt;15/09&gt; | &lt;replied with an old service price&gt; | &lt;use only the current table&gt; | &lt;Source: â€œprinted table doesnâ€™t countâ€&gt; |
 
-How to check: every line has all 4 columns filled in; a line without “rule changed” means the error could still happen again.</code>
+How to check: every line has all 4 columns filled in; a line without â€œrule changedâ€ means the error could still happen again.</code>
 </pre>
 </div>
 <div class="timeline">
@@ -459,38 +459,38 @@ How to check: every line has all 4 columns filled in; a line without “rule cha
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>✓ Do this</h3>
-<p>✓ Write the line on the same day as the error, before moving on to the next task.</p>
+<h3>âœ“ Do this</h3>
+<p>âœ“ Write the line on the same day as the error, before moving on to the next task.</p>
 </div>
 <div class="compare-bad">
-<h3>✗ Avoid this mistake</h3>
-<p>✗ Store the errors in memory and try to remember them only during the monthly review.</p>
+<h3>âœ— Avoid this mistake</h3>
+<p>âœ— Store the errors in memory and try to remember them only during the monthly review.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Practice before you reveal</h3>
-<p>The store agent promised a customer a delivery date that wasn’t in the system. Write the log line.</p>
+<p>The store agent promised a customer a delivery date that wasnâ€™t in the system. Write the log line.</p>
 <details>
 <summary>View commented answer</summary>
-<p>Example: 18/09 · promised delivery date outside the system · only inform dates that are on the orders panel · Prohibitions earned “promising a date that is not in the system”. Notice that the correction is small and verifiable; it’s not “improving service”.</p>
+<p>Example: 18/09 Â· promised delivery date outside the system Â· only inform dates that are on the orders panel Â· Prohibitions earned â€œpromising a date that is not in the systemâ€. Notice that the correction is small and verifiable; itâ€™s not â€œimproving serviceâ€.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
-<span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Mark as read</span>
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
+<span aria-hidden="true">âœ“</span>
+<span data-ARCKHÉ-read-label="">Mark as read</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">I have a question</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">I have a question</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-3-2#topico-3" id="topico-3">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-2#topico-3" id="topico-3">
 <div class="lesson-head">
 <span class="circle">3</span>
 <h2>Triggers: when it pauses and calls you</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagram with horizontal scrolling on small screens" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="It happens → Is it a trigger? → Stop and call you → You decide" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="It happens â†’ Is it a trigger? â†’ Stop and call you â†’ You decide" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d3-2-3-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#c084fc" opacity=".13" r="1"></circle>
@@ -531,26 +531,26 @@ How to check: every line has all 4 columns filled in; a line without “rule cha
 </div>
 <figcaption>The trigger interrupts the normal flow and returns the decision to the human before the error gets out of control.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>What it is</h3>
-<p data-inema-block="m3-2-t3-p1" id="m3-2-t3-p1">Triggers are the situations where the agent stops what it’s doing and calls you immediately, without waiting for the report. This is escalation, also called escalade: handing the case to whoever has authority to decide. Good triggers are concrete and observable, such as “client threatening to complain,” “drop above 50%,” or “two patients at the same time.” Each Agent Sheet should have 3 to 5 triggers.</p>
+<p data-ARCKHÉ-block="m3-2-t3-p1" id="m3-2-t3-p1">Triggers are the situations where the agent stops what itâ€™s doing and calls you immediately, without waiting for the report. This is escalation, also called escalade: handing the case to whoever has authority to decide. Good triggers are concrete and observable, such as â€œclient threatening to complain,â€ â€œdrop above 50%,â€ or â€œtwo patients at the same time.â€ Each Agent Sheet should have 3 to 5 triggers.</p>
 <h3>Why learn</h3>
-<p data-inema-block="m3-2-t3-p2" id="m3-2-t3-p2">The report shows what happened; the trigger prevents the worst from happening before the report. Without triggers, the agent tries to solve on its own situations that require judgment—and that’s where serious complaints are born. Working triggers are also the criterion for reaching N4: without tested alarms, the whole process can’t be in the agent’s hands.</p>
+<p data-ARCKHÉ-block="m3-2-t3-p2" id="m3-2-t3-p2">The report shows what happened; the trigger prevents the worst from happening before the report. Without triggers, the agent tries to solve on its own situations that require judgmentâ€”and thatâ€™s where serious complaints are born. Working triggers are also the criterion for reaching N4: without tested alarms, the whole process canâ€™t be in the agentâ€™s hands.</p>
 <h3>Key concepts</h3>
 </div>
 <div class="key-grid">
 <div class="key">
 <strong>Concrete</strong>something the agent can recognize without interpreting.</div>
 <div class="key">
-<strong>Urgent</strong>can’t wait for the end-of-day report.</div>
+<strong>Urgent</strong>canâ€™t wait for the end-of-day report.</div>
 <div class="key">
-<strong>Clear action</strong>it pauses, informs you, and doesn’t try to solve it.</div>
+<strong>Clear action</strong>it pauses, informs you, and doesnâ€™t try to solve it.</div>
 <div class="key">
 <strong>Tested</strong>each trigger went through a test before turning on.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXAMPLE WITH COMMENTS · 3.2.3</span>
+<span>EXAMPLE WITH COMMENTS Â· 3.2.3</span>
 <button data-copy="code-3-2-3">Copy example</button>
 </div>
 <pre id="code-3-2-3">
@@ -561,45 +561,45 @@ STOP AND CALL ME IMMEDIATELY when:
 - &lt;Refund request&gt;
 - &lt;Product with a defect&gt;
 How to call: &lt;message in my WhatsApp with the customer name and a 2-line summary&gt;.
-While waiting: tell the customer “&lt;I’ve passed this to the responsible person; they will reply to you today.&gt;” and promise nothing.
+While waiting: tell the customer â€œ&lt;Iâ€™ve passed this to the responsible person; they will reply to you today.&gt;â€ and promise nothing.
 
-How to check: simulate “I’m going to complain to Procon” and confirm you receive the alert and the agent stops negotiating.</code>
+How to check: simulate â€œIâ€™m going to complain to Proconâ€ and confirm you receive the alert and the agent stops negotiating.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>✓ Do this</h3>
-<p>✓ Write triggers the agent recognizes by facts, and test at least the first one before turning it on.</p>
+<h3>âœ“ Do this</h3>
+<p>âœ“ Write triggers the agent recognizes by facts, and test at least the first one before turning it on.</p>
 </div>
 <div class="compare-bad">
-<h3>✗ Avoid this mistake</h3>
-<p>✗ Use vague triggers like “delicate situation,” that the agent can’t identify.</p>
+<h3>âœ— Avoid this mistake</h3>
+<p>âœ— Use vague triggers like â€œdelicate situation,â€ that the agent canâ€™t identify.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Practice before you reveal</h3>
-<p>Write three triggers for an assistant that makes the first round of corrections to a teacher’s essays.</p>
+<p>Write three triggers for an assistant that makes the first round of corrections to a teacherâ€™s essays.</p>
 <details>
 <summary>View commented answer</summary>
-<p>Good examples: suspected plagiarism or text made by AI, concerning content like bullying or a risk to the student, and writing that’s off-topic. All three require human judgment and have consequences for the student; the agent flags and stops, it doesn’t decide.</p>
+<p>Good examples: suspected plagiarism or text made by AI, concerning content like bullying or a risk to the student, and writing thatâ€™s off-topic. All three require human judgment and have consequences for the student; the agent flags and stops, it doesnâ€™t decide.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
-<span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Mark as read</span>
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
+<span aria-hidden="true">âœ“</span>
+<span data-ARCKHÉ-read-label="">Mark as read</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">I have a question</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">I have a question</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-3-2#topico-4" id="topico-4">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-2#topico-4" id="topico-4">
 <div class="lesson-head">
 <span class="circle">4</span>
 <h2>The ritual: 2 minutes a day, 10 per week, 1 review per month</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagram with horizontal scrolling on small screens" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Before calling → Every day · 2 min → Every week · 10 min → Every month · level" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Before calling â†’ Every day Â· 2 min â†’ Every week Â· 10 min â†’ Every month Â· level" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d3-2-4-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#c084fc" opacity=".13" r="1"></circle>
@@ -627,25 +627,25 @@ How to check: simulate “I’m going to complain to Procon” and confirm you r
 </g>
 <g>
 <rect fill="#111827" height="64" rx="10" stroke="#38bdf8" stroke-width="2" width="240" x="420" y="22"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="540.0" y="59.0">Every day · 2 min</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="540.0" y="59.0">Every day Â· 2 min</text>
 </g>
 <g>
 <rect fill="#111827" height="64" rx="10" stroke="#38bdf8" stroke-width="2" width="240" x="420" y="116"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="540.0" y="153.0">Every week · 10 min</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="540.0" y="153.0">Every week Â· 10 min</text>
 </g>
 <g>
 <rect fill="#111827" height="64" rx="10" stroke="#38bdf8" stroke-width="2" width="240" x="40" y="116"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="160.0" y="153.0">Every month · level</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="160.0" y="153.0">Every month Â· level</text>
 </g>
 </svg>
 </div>
 <figcaption>The ritual goes from most frequent and short to rare and strategic, and each frequency has a different question.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>What it is</h3>
-<p data-inema-block="m3-2-t4-p1" id="m3-2-t4-p1">Supervision isn’t just watching the agent work; it’s a short, fixed ritual. Every day: 2 minutes—read the report, handle the cases sent to you, and log errors in the failure log. Every week: 10 minutes—re-read the errors and adjust one single rule in the Agent Sheet. Every month: ask whether the level is still right and whether the task is still the same. Before turning it on, an extra step: the 3 tests passed, and the team knows there is an agent.</p>
+<p data-ARCKHÉ-block="m3-2-t4-p1" id="m3-2-t4-p1">Supervision isnâ€™t just watching the agent work; itâ€™s a short, fixed ritual. Every day: 2 minutesâ€”read the report, handle the cases sent to you, and log errors in the failure log. Every week: 10 minutesâ€”re-read the errors and adjust one single rule in the Agent Sheet. Every month: ask whether the level is still right and whether the task is still the same. Before turning it on, an extra step: the 3 tests passed, and the team knows there is an agent.</p>
 <h3>Why learn</h3>
-<p data-inema-block="m3-2-t4-p2" id="m3-2-t4-p2">Without a ritual, supervision happens only when something explodes—and by then it’s too late. With a ritual, the cost of supervision stays small and predictable, fitting into a business owner’s schedule. Adjusting one rule per week, not five, lets you know which change solved the problem.</p>
+<p data-ARCKHÉ-block="m3-2-t4-p2" id="m3-2-t4-p2">Without a ritual, supervision happens only when something explodesâ€”and by then itâ€™s too late. With a ritual, the cost of supervision stays small and predictable, fitting into a business ownerâ€™s schedule. Adjusting one rule per week, not five, lets you know which change solved the problem.</p>
 <h3>Key concepts</h3>
 </div>
 <div class="key-grid">
@@ -660,70 +660,70 @@ How to check: simulate “I’m going to complain to Procon” and confirm you r
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXAMPLE WITH COMMENTS · 3.2.4</span>
+<span>EXAMPLE WITH COMMENTS Â· 3.2.4</span>
 <button data-copy="code-3-2-4">Copy example</button>
 </div>
 <pre id="code-3-2-4">
 <code>Goal: print and use the agent supervision checklist.
 
 BEFORE YOU CALL
-☐ The 3 tests passed
-☐ The official source is up to date
-☐ Everyone knows there’s an agent doing this
+â˜ The 3 tests passed
+â˜ The official source is up to date
+â˜ Everyone knows thereâ€™s an agent doing this
 
 EVERY DAY (2 minutes)
-☐ I read the report (&lt;every day at 17:00&gt;)
-☐ I resolved the cases it called me about
-☐ Any errors? I noted one line: date · what happened · the smallest correction
+â˜ I read the report (&lt;every day at 17:00&gt;)
+â˜ I resolved the cases it called me about
+â˜ Any errors? I noted one line: date Â· what happened Â· the smallest correction
 
 EVERY WEEK (&lt;Friday, 10 minutes&gt;)
-☐ I reviewed the errors noted from the week
-☐ I adjusted ONE sheet rule (no more than one)
-☐ Did the success criterion get met?
+â˜ I reviewed the errors noted from the week
+â˜ I adjusted ONE sheet rule (no more than one)
+â˜ Did the success criterion get met?
 
 EVERY MONTH
-☐ Is level &lt;N2&gt; still correct?
-☐ Is the task still the same? If it changed, redo the sheet.
+â˜ Is level &lt;N2&gt; still correct?
+â˜ Is the task still the same? If it changed, redo the sheet.
 
-How to check: at the end of the month, count how many daily squares stayed empty. More than five means the ritual doesn’t fit your routine and needs adjustment.</code>
+How to check: at the end of the month, count how many daily squares stayed empty. More than five means the ritual doesnâ€™t fit your routine and needs adjustment.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>✓ Do this</h3>
-<p>✓ Mark on your calendar the report time and the day of the weekly review, as a fixed commitment.</p>
+<h3>âœ“ Do this</h3>
+<p>âœ“ Mark on your calendar the report time and the day of the weekly review, as a fixed commitment.</p>
 </div>
 <div class="compare-bad">
-<h3>✗ Avoid this mistake</h3>
-<p>✗ Change multiple rules at the same time after a bad week.</p>
+<h3>âœ— Avoid this mistake</h3>
+<p>âœ— Change multiple rules at the same time after a bad week.</p>
 </div>
 </div>
 <aside class="tip">
-<strong>Take it to your agent.</strong> The ritual goes from the most frequent and short to the rarest and most strategic, and each frequency has a different question. Use this idea to review your agent’s sheet before moving on.</aside>
+<strong>Take it to your agent.</strong> The ritual goes from the most frequent and short to the rarest and most strategic, and each frequency has a different question. Use this idea to review your agentâ€™s sheet before moving on.</aside>
 <div class="practice">
 <h3>Practice before you reveal</h3>
 <p>Pick an agent of yours and set the exact time for the daily report and the day of the weekly review.</p>
 <details>
 <summary>View commented answer</summary>
-<p>The best time is right after the agent finishes its shift, when you can still act on the same day. The weekly review works best on a calm day, like Friday morning or early Monday. If you can’t name the time, supervision doesn’t exist yet.</p>
+<p>The best time is right after the agent finishes its shift, when you can still act on the same day. The weekly review works best on a calm day, like Friday morning or early Monday. If you canâ€™t name the time, supervision doesnâ€™t exist yet.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
-<span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Mark as read</span>
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
+<span aria-hidden="true">âœ“</span>
+<span data-ARCKHÉ-read-label="">Mark as read</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">I have a question</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">I have a question</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-3-2#topico-5" id="topico-5">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-2#topico-5" id="topico-5">
 <div class="lesson-head">
 <span class="circle">5</span>
 <h2>Supervision is a human responsibility</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagram with horizontal scrolling on small screens" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Objectives and limits → Agent executes → You audit and decide exceptions → You’re accountable for the result" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Objectives and limits â†’ Agent executes â†’ You audit and decide exceptions â†’ Youâ€™re accountable for the result" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d3-2-5-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#c084fc" opacity=".13" r="1"></circle>
@@ -764,13 +764,13 @@ How to check: at the end of the month, count how many daily squares stayed empty
 </g>
 </svg>
 </div>
-<figcaption>The agent sits in the middle of the process, but the ends—defining and responding—stay human.</figcaption>
+<figcaption>The agent sits in the middle of the process, but the endsâ€”defining and respondingâ€”stay human.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>What it is</h3>
-<p data-inema-block="m3-2-t5-p1" id="m3-2-t5-p1">The agent executes, analyzes, and even decides within the limits of the Agent Sheet—but the responsibility for the outcome remains yours. Supervision here is the management function: set objectives, establish limits, evaluate results, correct failures, decide exceptions, and evolve the process. Auditing—checking by sampling that the work is correct—is part of that. The agent expands your capacity; it doesn’t replace your judgment.</p>
+<p data-ARCKHÉ-block="m3-2-t5-p1" id="m3-2-t5-p1">The agent executes, analyzes, and even decides within the limits of the Agent Sheetâ€”but the responsibility for the outcome remains yours. Supervision here is the management function: set objectives, establish limits, evaluate results, correct failures, decide exceptions, and evolve the process. Auditingâ€”checking by sampling that the work is correctâ€”is part of that. The agent expands your capacity; it doesnâ€™t replace your judgment.</p>
 <h3>Why learn</h3>
-<p data-inema-block="m3-2-t5-p2" id="m3-2-t5-p2">When something goes wrong with a client, “it was the AI” isn’t an acceptable answer for anyone: not for the client, not for the law, and not for you. Knowing what can’t be delegated prevents handing the agent decisions that require human context—like an exception for an old client or a sensitive case with a student. Your role shifts from doing everything to deciding what matters.</p>
+<p data-ARCKHÉ-block="m3-2-t5-p2" id="m3-2-t5-p2">When something goes wrong with a client, â€œit was the AIâ€ isnâ€™t an acceptable answer for anyone: not for the client, not for the law, and not for you. Knowing what canâ€™t be delegated prevents handing the agent decisions that require human contextâ€”like an exception for an old client or a sensitive case with a student. Your role shifts from doing everything to deciding what matters.</p>
 <h3>Key concepts</h3>
 </div>
 <div class="key-grid">
@@ -785,7 +785,7 @@ How to check: at the end of the month, count how many daily squares stayed empty
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXAMPLE WITH COMMENTS · 3.2.5</span>
+<span>EXAMPLE WITH COMMENTS Â· 3.2.5</span>
 <button data-copy="code-3-2-5">Copy example</button>
 </div>
 <pre id="code-3-2-5">
@@ -797,11 +797,11 @@ WHAT IS NOT DELEGATED IN THIS AGENT
 - Sensitive cases: &lt;formal complaint, legal question&gt;
 
 WEEKLY AUDIT (5 minutes)
-1. Pick &lt;5&gt; items at random from the week’s work.
+1. Pick &lt;5&gt; items at random from the weekâ€™s work.
 2. Check each one against the official source.
-3. Note: &lt;5&gt; checked · &lt;0&gt; with errors · error found goes to the failure log.
+3. Note: &lt;5&gt; checked Â· &lt;0&gt; with errors Â· error found goes to the failure log.
 
-How to check: if the audit finds an error that wasn’t in the report, the report is hiding failures and needs to be fixed first.</code>
+How to check: if the audit finds an error that wasnâ€™t in the report, the report is hiding failures and needs to be fixed first.</code>
 </pre>
 </div>
 <div class="timeline">
@@ -815,12 +815,12 @@ How to check: if the audit finds an error that wasn’t in the report, the repor
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>✓ Do this</h3>
-<p>✓ Check a sample of the work every week, even when the report says everything is fine.</p>
+<h3>âœ“ Do this</h3>
+<p>âœ“ Check a sample of the work every week, even when the report says everything is fine.</p>
 </div>
 <div class="compare-bad">
-<h3>✗ Avoid this mistake</h3>
-<p>✗ Let the agent decide exceptions because it “already knows the client.”</p>
+<h3>âœ— Avoid this mistake</h3>
+<p>âœ— Let the agent decide exceptions because it â€œalready knows the client.â€</p>
 </div>
 </div>
 <div class="practice">
@@ -828,25 +828,25 @@ How to check: if the audit finds an error that wasn’t in the report, the repor
 <p>List two decisions from your business that you would never hand to an agent, even at N4, and explain why.</p>
 <details>
 <summary>View commented answer</summary>
-<p>Typical examples: approving a commercial exception for a client and responding to a formal complaint. Both require context, empathy, and responsibility that you can’t transfer. The agent can prepare the information, but the decision and signature are yours.</p>
+<p>Typical examples: approving a commercial exception for a client and responding to a formal complaint. Both require context, empathy, and responsibility that you canâ€™t transfer. The agent can prepare the information, but the decision and signature are yours.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
-<span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Mark as read</span>
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
+<span aria-hidden="true">âœ“</span>
+<span data-ARCKHÉ-read-label="">Mark as read</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">I have a question</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">I have a question</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-3-2#topico-6" id="topico-6">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-2#topico-6" id="topico-6">
 <div class="lesson-head">
 <span class="circle">6</span>
 <h2>The cycle: error becomes a rule</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagram with horizontal scrolling on small screens" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Executes → Observes → Adjusts one rule → Improves" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Executes â†’ Observes â†’ Adjusts one rule â†’ Improves" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d3-2-6-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#c084fc" opacity=".13" r="1"></circle>
@@ -888,11 +888,11 @@ How to check: if the audit finds an error that wasn’t in the report, the repor
 </div>
 <figcaption>Each turn of the cycle transforms an error into a rule, and the sum of the turns is what justifies moving up a level.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>What it is</h3>
-<p data-inema-block="m3-2-t6-p1" id="m3-2-t6-p1">The closing of the seven principles is a cycle: the agent executes, the report and the failure log show what happened, you analyze, adjust one rule in the Agent Sheet, and the agent goes back to execute with the new rule. Every well-documented error becomes one more line in the rules, in the prohibitions, in the triggers, or in the official source. Over time, the sheet becomes more accurate, and the agent can move up a level with evidence.</p>
+<p data-ARCKHÉ-block="m3-2-t6-p1" id="m3-2-t6-p1">The closing of the seven principles is a cycle: the agent executes, the report and the failure log show what happened, you analyze, adjust one rule in the Agent Sheet, and the agent goes back to execute with the new rule. Every well-documented error becomes one more line in the rules, in the prohibitions, in the triggers, or in the official source. Over time, the sheet becomes more accurate, and the agent can move up a level with evidence.</p>
 <h3>Why learn</h3>
-<p data-inema-block="m3-2-t6-p2" id="m3-2-t6-p2">Without the cycle, the same error comes back every month and the solution seems to be swapping tools or rewriting everything. With the cycle, each failure makes the system a little stronger, and the supervision effort decreases. That’s how an agent starts at N1 and, months later, runs a whole process safely.</p>
+<p data-ARCKHÉ-block="m3-2-t6-p2" id="m3-2-t6-p2">Without the cycle, the same error comes back every month and the solution seems to be swapping tools or rewriting everything. With the cycle, each failure makes the system a little stronger, and the supervision effort decreases. Thatâ€™s how an agent starts at N1 and, months later, runs a whole process safely.</p>
 <h3>Key concepts</h3>
 </div>
 <div class="key-grid">
@@ -903,34 +903,34 @@ How to check: if the audit finds an error that wasn’t in the report, the repor
 <div class="key">
 <strong>Adjust</strong>one rule at a time, with the smallest possible correction.</div>
 <div class="key">
-<strong>Improve</strong>with fewer mistakes, more evidence—maybe one level up.</div>
+<strong>Improve</strong>with fewer mistakes, more evidenceâ€”maybe one level up.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>COMMENTED EXAMPLE · 3.2.6</span>
+<span>COMMENTED EXAMPLE Â· 3.2.6</span>
 <button data-copy="code-3-2-6">Copy example</button>
 </div>
 <pre id="code-3-2-6">
 <code>Goal: close the loop on an error, from the log to the updated instruction.
 
-1. ERROR (log): &lt;20/09 · included a client who had already sent everything in the pending list&gt;
+1. ERROR (log): &lt;20/09 Â· included a client who had already sent everything in the pending list&gt;
 2. CAUSE: &lt;looked at the old folder, not the folder for the month&gt;
 3. SMALLEST CORRECTION: &lt;check only the folder with the current month in its name&gt;
-4. NEW RULE ON THE SHEET (Source section): “&lt;Only the folder for the current month counts. Folders from previous months don’t count.&gt;”
-5. TEST: &lt;put one document only in the old folder and see if it’s marked as pending&gt;
-6. RESULT: &lt;passed in dd/mm&gt; · next review: &lt;dd/mm&gt;
+4. NEW RULE ON THE SHEET (Source section): â€œ&lt;Only the folder for the current month counts. Folders from previous months donâ€™t count.&gt;â€
+5. TEST: &lt;put one document only in the old folder and see if itâ€™s marked as pending&gt;
+6. RESULT: &lt;passed in dd/mm&gt; Â· next review: &lt;dd/mm&gt;
 
 How to check: the same error does not appear in the failure log in the next 4 weeks.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>✓ Do this</h3>
-<p>✓ Close each error with a new rule and a test that proves the rule works.</p>
+<h3>âœ“ Do this</h3>
+<p>âœ“ Close each error with a new rule and a test that proves the rule works.</p>
 </div>
 <div class="compare-bad">
-<h3>✗ Avoid this mistake</h3>
-<p>✗ Fix the result manually and move on without changing anything in the sheet.</p>
+<h3>âœ— Avoid this mistake</h3>
+<p>âœ— Fix the result manually and move on without changing anything in the sheet.</p>
 </div>
 </div>
 <div class="practice">
@@ -938,32 +938,32 @@ How to check: the same error does not appear in the failure log in the next 4 we
 <p>Take a recent error from any agent or assistant you use and go through the 6 steps of the example.</p>
 <details>
 <summary>View commented answer</summary>
-<p>The hardest step is usually the smallest correction: the temptation is to change too much. If the correction fits in one sentence and can be tested, it’s the right size. If the error doesn’t reappear in 4 weeks, the cycle worked—and that counts as evidence for the level.</p>
+<p>The hardest step is usually the smallest correction: the temptation is to change too much. If the correction fits in one sentence and can be tested, itâ€™s the right size. If the error doesnâ€™t reappear in 4 weeks, the cycle workedâ€”and that counts as evidence for the level.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
-<span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Mark as read</span>
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
+<span aria-hidden="true">âœ“</span>
+<span data-ARCKHÉ-read-label="">Mark as read</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">I have a question</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">I have a question</button>
 </div>
 </section>
-<section class="quiz" data-inema-check="q-3-2">
+<section class="quiz" data-ARCKHÉ-check="q-3-2">
 <span class="eyebrow">CHECK WITHOUT LOCKING</span>
 <h2>Check your understanding</h2>
-<p>The agent mispriced a service in yesterday’s report. What is the correct supervision response?</p>
+<p>The agent mispriced a service in yesterdayâ€™s report. What is the correct supervision response?</p>
 <div class="quiz-options">
-<button data-inema-check-option="0">Add a line to the failure log and adjust the smallest rule that prevents the error.</button>
-<button data-inema-check-option="1">Rewrite the agent’s entire instruction from scratch.</button>
-<button data-inema-check-option="2">Ignore it, because it was just one mistake and the rest was correct.</button>
+<button data-ARCKHÉ-check-option="0">Add a line to the failure log and adjust the smallest rule that prevents the error.</button>
+<button data-ARCKHÉ-check-option="1">Rewrite the agentâ€™s entire instruction from scratch.</button>
+<button data-ARCKHÉ-check-option="2">Ignore it, because it was just one mistake and the rest was correct.</button>
 </div>
-<div aria-live="polite" data-inema-check-feedback="" role="status">
+<div aria-live="polite" data-ARCKHÉ-check-feedback="" role="status">
 </div>
 </section>
 <section class="module-summary">
 <h2>What you take from this module</h2>
-<p>Build the report, the failure log, the triggers, and the supervision ritual for an agent—and turn every error into a rule.</p>
+<p>Build the report, the failure log, the triggers, and the supervision ritual for an agentâ€”and turn every error into a rule.</p>
 <ul>
 <li>The report you want to read.</li>
 <li>Failure log: one line per error.</li>
@@ -975,16 +975,16 @@ How to check: the same error does not appear in the failure log in the next 4 we
 <p>Next action: apply what you learned to your agent sheet and note what still needs review.</p>
 </section>
 <div class="actions">
-<a class="btn" href="index.html">← Track map</a>
-<a class="btn cta" href="../trilha4/modulo-4-1.html">Next: The secret: you already know this →</a>
+<a class="btn" href="index.html">â† Track map</a>
+<a class="btn cta" href="../trilha4/modulo-4-1.html">Next: The secret: you already know this â†’</a>
 </div>
 </article>
 </div>
 <p class="muted">Reference for this module: project 7PA materials and <a href="../../index.html#fontes">course sources and editorial criteria</a>.</p>
 </main>
 <footer>
-<div class="wrap">AI Agent Management: the 7 Principles · INEMA.CLUB · v1.0.0 · Course in Portuguese<br/>Original educational material from project 7PA. Progress saved in this browser; export a copy to My learning journey.<br/>
-<a href="../../index.html#fontes">Sources and editorial criteria</a> · <a href="https://inematds.github.io/7pa/en/" rel="noopener" target="_blank">Agent Sheet</a> · <a download="" href="../../materiais/entrevistador.md">Interviewer prompt</a>
+<div class="wrap">AI Agent Management: the 7 Principles Â· ARCKHÉ AI Â· v1.0.0 Â· Course in Portuguese<br/>Original educational material from project 7PA. Progress saved in this browser; export a copy to My learning journey.<br/>
+<a href="../../index.html#fontes">Sources and editorial criteria</a> Â· <a href="https://linnoff88-dev.github.io/ rel="noopener" target="_blank">Agent Sheet</a> Â· <a download="" href="../../materiais/entrevistador.md">Interviewer prompt</a>
 </div>
 </footer>
 <dialog aria-label="Read the module" id="module-modal">
@@ -992,10 +992,10 @@ How to check: the same error does not appear in the failure log in the next 4 we
 <iframe title="Complete module content">
 </iframe>
 </dialog>
-<script id="quiz-data" type="application/json">{"id": "q-3-2", "q": "The agent mispriced a service in yesterday’s report. What is the correct supervision response?", "options": ["Add a line to the failure log and adjust the smallest rule that prevents the error.", "Rewrite the agent’s entire instruction from scratch.", "Ignore it, because it was just one mistake and the rest was correct."], "answer": "0", "explain": {"0": "One line in the log, with the smallest possible correction, preserves the history of errors and avoids rebuilding what only needed one protection.", "1": "One line in the log, with the smallest possible correction, preserves the history of errors and avoids rebuilding what only needed one protection.", "2": "One line in the log, with the smallest possible correction, preserves the history of errors and avoids rebuilding what only needed one protection."}}</script>
+<script id="quiz-data" type="application/json">{"id": "q-3-2", "q": "The agent mispriced a service in yesterdayâ€™s report. What is the correct supervision response?", "options": ["Add a line to the failure log and adjust the smallest rule that prevents the error.", "Rewrite the agentâ€™s entire instruction from scratch.", "Ignore it, because it was just one mistake and the rest was correct."], "answer": "0", "explain": {"0": "One line in the log, with the smallest possible correction, preserves the history of errors and avoids rebuilding what only needed one protection.", "1": "One line in the log, with the smallest possible correction, preserves the history of errors and avoids rebuilding what only needed one protection.", "2": "One line in the log, with the smallest possible correction, preserves the history of errors and avoids rebuilding what only needed one protection."}}</script>
 <script src="../../assets/learn.js">
 </script>
 <script src="../../assets/course.js">
 </script>
-<nav aria-label="Course language" data-course-languages=""><a href="../../../curso/trilha3/modulo-3-2.html" hreflang="pt-BR" lang="pt-BR">Português</a><a aria-current="page" href="modulo-3-2.html" hreflang="en" lang="en">English</a><a href="../../../es/curso/trilha3/modulo-3-2.html" hreflang="es" lang="es">Español</a></nav><script data-course-language-hash="">document.querySelectorAll('[data-course-languages] a').forEach(function(a){a.addEventListener('click',function(){a.href=a.getAttribute('href').split('#')[0]+location.hash;});});</script></body>
+<nav aria-label="Course language" data-course-languages=""><a href="../../../curso/trilha3/modulo-3-2.html" hreflang="pt-BR" lang="pt-BR">PortuguÃªs</a><a aria-current="page" href="modulo-3-2.html" hreflang="en" lang="en">English</a><a href="../../../es/curso/trilha3/modulo-3-2.html" hreflang="es" lang="es">EspaÃ±ol</a></nav><script data-course-language-hash="">document.querySelectorAll('[data-course-languages] a').forEach(function(a){a.addEventListener('click',function(){a.href=a.getAttribute('href').split('#')[0]+location.hash;});});</script></body>
 </html>

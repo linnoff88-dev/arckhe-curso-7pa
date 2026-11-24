@@ -11,18 +11,18 @@ def key(s):return hashlib.sha256((VERSION+'\0'+s).encode()).hexdigest()[:24]
 def unit(s,setter,markup=False,markdown=False):
  if not s:return
  lead=re.match(r'^\s*',s).group();tail=re.search(r'\s*$',s).group();v=s.strip();protected=[]
- def mask(m):protected.append(m.group());return '⟪P'+str(len(protected)-1)+'⟫'
+ def mask(m):protected.append(m.group());return 'âŸªP'+str(len(protected)-1)+'âŸ«'
  if markup:v=re.sub(r'<(?:code|pre)\b[^>]*>.*?</(?:code|pre)>|<[^>]*>',mask,v,flags=re.S)
  if markdown:v=re.sub(r'```.*?```|`[^`\n]+`|(?<=\]\()[^)]+(?=\))',mask,v,flags=re.S)
  v=re.sub(r'https?://[^\s<>]+|\b(?:CLAUDE|AGENTS|README)\.md\b',mask,v)
  v=re.sub(r'(?<![\w])(?:[~.]?/)?(?:[\w.-]+/)+[\w.*-]*|\b[\w.-]+\.(?:md|csv|json|py|html|yaml|toml|js|zip)\b|\$[a-z][a-z0-9-]+|\bSKILL\.md\b',mask,v)
  v=html.unescape(v) if markup else v
- if not re.search(r'[A-Za-zÀ-ÿ]',re.sub(r'⟪P\d+⟫','',v)):return
- if v in ['INEMA.CLUB','INEMA.PRO','INEMA','Laya','Jev','TypeSafe','Python','JSON','HTML','API','GitHub','Claude','Codex']:return
+ if not re.search(r'[A-Za-zÃ€-Ã¿]',re.sub(r'âŸªP\d+âŸ«','',v)):return
+ if v in ['ARCKHÉ AI','ARCKHÉ.PRO','ARCKHÉ','Laya','Jev','TypeSafe','Python','JSON','HTML','API','GitHub','Claude','Codex']:return
  k=key(v);CAT[k]=v
  def apply(value):
   if markup:value=html.escape(html.unescape(value),quote=False)
-  for i,t in enumerate(protected):value=value.replace('⟪P'+str(i)+'⟫',t)
+  for i,t in enumerate(protected):value=value.replace('âŸªP'+str(i)+'âŸ«',t)
   setter(lead+value+tail)
  ACTIONS.append((k,apply))
 def json_units(obj):
@@ -47,10 +47,10 @@ def code_or_prose(text,setter):
  for i,line in enumerate(lines):
   m=re.match(r'^(\s*# ?)([^!].*?)(\n?)$',line)
   if m:unit(m[2],lambda t,i=i,m=m:lines.__setitem__(i,m[1]+t+m[3]));continue
-  # Blocos mistos (comandos + texto): traduz as linhas que não são comando; comandos, URLs e caminhos ficam literais.
+  # Blocos mistos (comandos + texto): traduz as linhas que nÃ£o sÃ£o comando; comandos, URLs e caminhos ficam literais.
   if re.match(r'^\s*(?:git|mkdir|ln|cd|npm|npx|node|python3|curl|source|export|from|import|def|return)\b',line):continue
   m=re.match(r'^(\s*)(.*?)(\n?)$',line)
-  if m and re.search(r'[A-Za-zÀ-ÿ]{3}',m[2]):unit(m[2],lambda t,i=i,m=m:lines.__setitem__(i,m[1]+t+m[3]))
+  if m and re.search(r'[A-Za-zÃ€-Ã¿]{3}',m[2]):unit(m[2],lambda t,i=i,m=m:lines.__setitem__(i,m[1]+t+m[3]))
  ACTIONS.append((None,lambda _:setter(''.join(lines))))
 def soup_units(s):
  selected=set()
@@ -81,10 +81,10 @@ def pages(root):
  return [root/x for x in json.loads((root/'i18n/config.json').read_text())['pages']]
 def langnav(s,root,rel,lang):
  for e in s.select('[data-course-languages],#course-language-css,script[data-course-language-hash],link[rel="canonical"],link[rel="alternate"][hreflang]'):e.decompose()
- base='https://inematds.github.io/'+root.name+'/'
+ base='https://linnoff88-dev.github.io/
  current=root/(lang if lang!='pt' else '')/rel
  nav=s.new_tag('nav',attrs={'data-course-languages':'','aria-label':{'pt':'Idioma do curso','en':'Course language','es':'Idioma del curso'}[lang]})
- for code,label in [('pt','Português'),('en','English'),('es','Español')]:
+ for code,label in [('pt','PortuguÃªs'),('en','English'),('es','EspaÃ±ol')]:
   folder='' if code=='pt' else code+'/'
   url=base+folder+rel.as_posix();loc='pt-BR' if code=='pt' else code
   s.head.append(s.new_tag('link',rel='alternate',hreflang=loc,href=url))
@@ -128,17 +128,17 @@ def collect(root,lang):
   if lang!='pt':
    labels={'en':{'todas':'all','yellow':'yellow','green':'green','blue':'blue','pink':'pink','doubt':'question'},'es':{'todas':'todos','yellow':'amarillo','green':'verde','blue':'azul','pink':'rosa','doubt':'duda'}}[lang]
    src=src.replace('o.textContent = c;', 'o.textContent = '+json.dumps(labels)+'[c] || c;')
-   src=src.replace("'inema-journey__tag', 'duvida'","'inema-journey__tag', "+json.dumps('question' if lang=='en' else 'duda'))
+   src=src.replace("'ARCKHÉ-journey__tag', 'duvida'","'ARCKHÉ-journey__tag', "+json.dumps('question' if lang=='en' else 'duda'))
    src=src.replace("courseId:'jev-curso'","courseId:'jev-curso-"+lang+"'")
    src=src.replace("toLocaleString('pt-BR'","toLocaleString('"+lang+"'")
   outputs[Path(rel)]=src
  return outputs
 def local_urls(text,lang):
- # Ferramentas do 7PA têm versões /en/ e /es/: aponte para o idioma da página.
- text=re.sub(r'(inematds\.github\.io/7pa/(?:guia|galeria))(?![/\w-])',r'\g<1>/',text)
- text=re.sub(r'(inematds\.github\.io/7pa-segredo/)(?!en/|es/)',r'\g<1>'+lang+'/',text)
- text=re.sub(r'(inematds\.github\.io/7pa/(?:guia|galeria)/)(?!en/|es/)',r'\g<1>'+lang+'/',text)
- text=re.sub(r'(inematds\.github\.io/7pa/)(?!guia/|galeria/|en/|es/|data/)',r'\g<1>'+lang+'/',text)
+ # Ferramentas do 7PA tÃªm versÃµes /en/ e /es/: aponte para o idioma da pÃ¡gina.
+ text=re.sub(r'(linnoff88-dev\.github\.io/7pa/(?:guia|galeria))(?![/\w-])',r'\g<1>/',text)
+ text=re.sub(r'(linnoff88-dev\.github\.io/7pa-segredo/)(?!en/|es/)',r'\g<1>'+lang+'/',text)
+ text=re.sub(r'(linnoff88-dev\.github\.io/7pa/(?:guia|galeria)/)(?!en/|es/)',r'\g<1>'+lang+'/',text)
+ text=re.sub(r'(linnoff88-dev\.github\.io/7pa/)(?!guia/|galeria/|en/|es/|data/)',r'\g<1>'+lang+'/',text)
  return text
 def build(root,lang):
  outputs=collect(root,lang);cache=json.loads((root/f'i18n/{lang}.json').read_text())
@@ -151,21 +151,21 @@ def build(root,lang):
  for rel in cfg['copy']:
   p=dst/rel;p.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(root/rel,p)
   if rel == 'assets/patches.css':
-   hint={'en':' On mobile, swipe the diagram to see every step.','es':' En el móvil, desliza el diagrama para ver todas las etapas.'}[lang]
+   hint={'en':' On mobile, swipe the diagram to see every step.','es':' En el mÃ³vil, desliza el diagrama para ver todas las etapas.'}[lang]
    p.write_text(p.read_text().replace(' No celular, deslize o diagrama para ver todas as etapas.',hint))
  for rel,obj in outputs.items():
   if isinstance(obj,BeautifulSoup):
    obj.html['lang']=lang
-   meta=obj.select_one('meta[name="inema-course"],meta[name="curso"]')
+   meta=obj.select_one('meta[name="ARCKHÉ-course"],meta[name="curso"]')
    if meta:meta['content']=meta['content']+'-'+lang
-   tag=obj.select_one('[data-inema-manifest]')
+   tag=obj.select_one('[data-ARCKHÉ-manifest]')
    if tag:
     o=json.loads(tag.string)
     if isinstance(o.get('course'),str):o['course']+='-'+lang
     elif isinstance(o.get('course'),dict):o['course']['id']+='-'+lang
     tag.string=json.dumps(o,ensure_ascii=False)
    for e in obj.select('[onclick]'):
-    if 'openModal(' in e['onclick']:e['onclick']=e['onclick'].replace('Módulo ', 'Module ' if lang=='en' else 'Módulo ')
+    if 'openModal(' in e['onclick']:e['onclick']=e['onclick'].replace('MÃ³dulo ', 'Module ' if lang=='en' else 'MÃ³dulo ')
    langnav(obj,root,rel,lang)
    obj=local_urls(re.sub(r"(?i)(<!doctype html>)\s*",r"\1\n",str(obj)),lang)
   elif isinstance(obj,list):obj=local_urls(''.join(obj),lang)

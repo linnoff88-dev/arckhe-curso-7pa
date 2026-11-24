@@ -1,4 +1,4 @@
-﻿# ðŸ§­ GestÃ£o de Agentes de IA: os 7 PrincÃ­pios
+# ðŸ§­ GestÃ£o de Agentes de IA: os 7 PrincÃ­pios
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,12 +6,12 @@
 </div>
 
 
-[![GestÃ£o de Agentes de IA: os 7 PrincÃ­pios](capa/capa.png)](https://inematds.github.io/curso-7pa/)
+[![GestÃ£o de Agentes de IA: os 7 PrincÃ­pios](capa/capa.png)](https://linnoff88-dev.github.io/
 
 > **NÃ£o basta criar agentes. Ã‰ preciso gerenciÃ¡-los.**
-> Curso INEMA (formato v2) para delegar trabalho Ã  IA com objetivo claro, limites certos e supervisÃ£o que cabe na sua semana.
+> Curso ARCKHÉ (formato v2) para delegar trabalho Ã  IA com objetivo claro, limites certos e supervisÃ£o que cabe na sua semana.
 
-**Curso:** [PortuguÃªs](https://inematds.github.io/curso-7pa/) Â· [English](https://inematds.github.io/curso-7pa/en/) Â· [EspaÃ±ol](https://inematds.github.io/curso-7pa/es/)
+**Curso:** [PortuguÃªs](https://linnoff88-dev.github.io/ Â· [English](https://linnoff88-dev.github.io/ Â· [EspaÃ±ol](https://linnoff88-dev.github.io/
 
 ## Percurso â€” 4 trilhas Â· 8 mÃ³dulos Â· 48 tÃ³picos Â· 6â€“8 h
 
@@ -24,10 +24,10 @@
 
 Cada tÃ³pico tem diagrama SVG, â€œO que Ã© / Por que aprender / Conceitos-chaveâ€, exemplo pronto para copiar (com objetivo e como verificar), faÃ§a/evite, exercÃ­cio com resposta comentada, e cada mÃ³dulo termina com uma checagem. Camada de aprendizagem v2: marcar lido, dÃºvidas, grifos e notas, Minha jornada, export/import e 5 temas de leitura.
 
-## Ferramentas usadas no curso (projeto [7PA](https://github.com/inematds/7pa))
+## Ferramentas usadas no curso (projeto [7PA](https://github.com/linnoff88-dev/7pa))
 
-- [Ficha do Agente](https://inematds.github.io/7pa/) â€” 7 perguntas, nÃ­vel de autonomia calculado, instruÃ§Ã£o pronta, testes e checklist
-- [Galeria com 10 fichas prontas](https://inematds.github.io/7pa/galeria/) Â· [Guia dos 7 princÃ­pios](https://inematds.github.io/7pa/guia/) Â· [O Segredo dos 7 PrincÃ­pios](https://inematds.github.io/7pa-segredo/)
+- [Ficha do Agente](https://linnoff88-dev.github.io/ â€” 7 perguntas, nÃ­vel de autonomia calculado, instruÃ§Ã£o pronta, testes e checklist
+- [Galeria com 10 fichas prontas](https://linnoff88-dev.github.io/ Â· [Guia dos 7 princÃ­pios](https://linnoff88-dev.github.io/ Â· [O Segredo dos 7 PrincÃ­pios](https://linnoff88-dev.github.io/
 - `materiais/entrevistador.md` (prompt para conversar com o ChatGPT/Claude) e `materiais/ficha-agente-SKILL.md` (skill `/ficha-agente` para Claude Code)
 
 ## Como Ã© gerado
@@ -45,15 +45,15 @@ node scripts/verify_locales.mjs                 # PT/EN/ES
 
 ---
 
-[INEMA.CLUB](https://inema.club) Â· [INEMA.PRO](https://inema.pro)
+[ARCKHÉ AI](https://ARCKHÉ AI) Â· [ARCKHÉ.PRO](https://ARCKHÉ.pro)
 
-<!-- inema-backlink:v1 -->
-## Mais no INEMA.CLUB
+<!-- ARCKHÉ-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/282-gestao-de-agentes-de-ia-os-7-principios/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
-<!-- /inema-backlink:v1 -->
+- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/282-gestao-de-agentes-de-ia-os-7-principios/)
+- [Guia: como aprender inteligÃªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
+<!-- /ARCKHÉ-backlink:v1 -->
 
 ---
 

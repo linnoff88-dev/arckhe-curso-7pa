@@ -5,11 +5,11 @@
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('inema.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -19,19 +19,19 @@
         // fallback ao tema legado do v1
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'inema-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
       }
     } catch (e) { p = clone(DEF); }
 
     // mapa tema -> (.dark on/off, data-theme, color-scheme)
     var THEMES = {
-      'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },  // herda eixo atual
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['inema-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
 
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
@@ -48,7 +48,7 @@
     // variaveis de leitura (espelham learn.js / learn.css) ANTES do paint
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--inema-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');               // :root em %, nunca px
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -76,16 +76,16 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Reliable data and success criteria | AI Agent Management · INEMA</title>
+<title>Reliable data and success criteria | AI Agent Management Â· ARCKHÉ</title>
 <meta content="AI agent management course: intention, context, data, success criteria, autonomy with limits, observation, and human supervision. With the Agent Sheet, a case gallery, and a final project." name="description"/>
-<meta content="gestao-agentes-7pa-en" name="inema-course"/>
+<meta content="gestao-agentes-7pa-en" name="ARCKHÉ-course"/>
 <meta content="../../" name="course-root"/>
-<script data-inema-manifest="" type="application/json">{"course": "gestao-agentes-7pa-en", "tracks": [{"n": "1", "title": "The turning point", "modules": [{"id": "1-1", "title": "From tool to team", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separate marketing from the method", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegate well", "modules": [{"id": "2-1", "title": "Intention and context", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Reliable data and success criteria", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomy and supervision", "modules": [{"id": "3-1", "title": "Autonomy with limits", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Observation and supervision", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "The secret and the project", "modules": [{"id": "4-1", "title": "The secret: you already know this", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Final project: your agent in production", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
+<script data-ARCKHÉ-manifest="" type="application/json">{"course": "gestao-agentes-7pa-en", "tracks": [{"n": "1", "title": "The turning point", "modules": [{"id": "1-1", "title": "From tool to team", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separate marketing from the method", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegate well", "modules": [{"id": "2-1", "title": "Intention and context", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Reliable data and success criteria", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomy and supervision", "modules": [{"id": "3-1", "title": "Autonomy with limits", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Observation and supervision", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "The secret and the project", "modules": [{"id": "4-1", "title": "The secret: you already know this", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Final project: your agent in production", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
 <link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../assets/course.css" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <link href="../../assets/patches.css" rel="stylesheet"/>
-<link href="https://inematds.github.io/curso-7pa/curso/trilha2/modulo-2-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-7pa/en/curso/trilha2/modulo-2-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-7pa/es/curso/trilha2/modulo-2-2.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/curso-7pa/curso/trilha2/modulo-2-2.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/curso-7pa/en/curso/trilha2/modulo-2-2.html" rel="canonical"/><style id="course-language-css">[data-course-languages]{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:1.25rem;padding:.65rem;justify-content:center;background:#111827;color:#f3f4f6}[data-course-languages] a{color:inherit;font:14px system-ui}[data-course-languages] [aria-current]{font-weight:bold;text-decoration:underline}[data-course-languages] a:focus-visible{outline:2px solid #38bdf8;outline-offset:4px}body{padding-bottom:75px}</style></head>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/ rel="canonical"/><style id="course-language-css">[data-course-languages]{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:1.25rem;padding:.65rem;justify-content:center;background:#111827;color:#f3f4f6}[data-course-languages] a{color:inherit;font:14px system-ui}[data-course-languages] [aria-current]{font-weight:bold;text-decoration:underline}[data-course-languages] a:focus-visible{outline:2px solid #38bdf8;outline-offset:4px}body{padding-bottom:75px}</style></head>
 <body class="track-2">
 <a class="skip" href="#conteudo">Jump to content</a>
 <nav aria-label="Main navigation" class="site-nav">
@@ -98,9 +98,9 @@
 </svg>
 <span class="brand-name">7 PRINCIPLES</span>
 </a>
-<a class="text-sky-400" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="nav-sep">-</span>
-<a class="nav-pro text-amber-700 dark:text-slate-300" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="nav-pro text-amber-700 dark:text-slate-300" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 <div class="nav-links">
 <a class="" href="../../curso/trilha1/index.html">
 <span class="nav-full">The turning point</span>
@@ -129,61 +129,61 @@
 </nav>
 <div class="wrap studybar">
 <div class="tools">
-<button data-inema-journey-open="">My learning journey</button>
+<button data-ARCKHÉ-journey-open="">My learning journey</button>
 <button data-course-resume="">Continue reading</button>
 <div class="appearance-wrap">
-<button aria-controls="appearance" aria-expanded="false" data-inema-appearance-toggle="#appearance">Appearance</button>
-<div class="inema-appearance-pop" data-inema-appearance="" data-open="false" id="appearance">
+<button aria-controls="appearance" aria-expanded="false" data-ARCKHÉ-appearance-toggle="#appearance">Appearance</button>
+<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" data-open="false" id="appearance">
 <h3>Theme</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-theme="inema-dark">Dark</button>
-<button aria-pressed="false" data-inema-set-theme="claro">Light</button>
-<button aria-pressed="false" data-inema-set-theme="sepia">Sepia</button>
-<button aria-pressed="false" data-inema-set-theme="foco">Focus</button>
-<button aria-pressed="false" data-inema-set-theme="contraste">High contrast</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Dark</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="claro">Light</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="foco">Focus</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="contraste">High contrast</button>
 </div>
 <h3>Source</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-font="inter">Inter / system</button>
-<button aria-pressed="false" data-inema-set-font="system">System</button>
-<button aria-pressed="false" data-inema-set-font="leitura">Reading</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-font="inter">Inter / system</button>
+<button aria-pressed="false" data-ARCKHÉ-set-font="system">System</button>
+<button aria-pressed="false" data-ARCKHÉ-set-font="leitura">Reading</button>
 </div>
 <h3>Size</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-fontscale="100">100%</button>
-<button aria-pressed="false" data-inema-set-fontscale="112">112%</button>
-<button aria-pressed="false" data-inema-set-fontscale="125">125%</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="100">100%</button>
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="112">112%</button>
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="125">125%</button>
 </div>
 <h3>Text width</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-linewidth="60">Narrow</button>
-<button aria-pressed="false" data-inema-set-linewidth="68">Medium</button>
-<button aria-pressed="false" data-inema-set-linewidth="75">Wide</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="60">Narrow</button>
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="68">Medium</button>
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="75">Wide</button>
 </div>
 <h3>Between the lines</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-leading="1.45">Compact</button>
-<button aria-pressed="false" data-inema-set-leading="1.7">Comfortable</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-leading="1.45">Compact</button>
+<button aria-pressed="false" data-ARCKHÉ-set-leading="1.7">Comfortable</button>
 </div>
 <h3>Control accent</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-accent="emerald">Green</button>
-<button aria-pressed="false" data-inema-set-accent="blue">Blue</button>
-<button aria-pressed="false" data-inema-set-accent="purple">Purple</button>
-<button aria-pressed="false" data-inema-set-accent="amber">Amber</button>
-<button aria-pressed="false" data-inema-set-accent="teal">Turquoise</button>
-<button aria-pressed="false" data-inema-set-accent="rose">Pink</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-accent="emerald">Green</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="blue">Blue</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="purple">Purple</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="amber">Amber</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="teal">Turquoise</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="rose">Pink</button>
 </div>
 </div>
 </div>
 </div>
-<div aria-label="Reading progress" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="curso" role="progressbar">
+<div aria-label="Reading progress" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="curso" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 of 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-ARCKHÉ-meter-frac="">0 of 0</span>
+<span data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="ARCKHÉ-bar">
+<div data-ARCKHÉ-meter-fill="">
 </div>
 </div>
 </div>
@@ -197,9 +197,9 @@
 <header class="hero">
 <span class="pill">MODULE 2.2</span>
 <h1>Reliable data and success criteria</h1>
-<p class="lead">Define where the truth comes from, what to do when it’s missing, and how to know when the work is done.</p>
+<p class="lead">Define where the truth comes from, what to do when itâ€™s missing, and how to know when the work is done.</p>
 <p>
-<strong>At the end:</strong> Write the source of truth, the conflict rule, the definition of “ready,” and the 3 tests for an agent before putting them to run.</p>
+<strong>At the end:</strong> Write the source of truth, the conflict rule, the definition of â€œready,â€ and the 3 tests for an agent before putting them to run.</p>
 </header>
 <div class="stats">
 <div class="stat">
@@ -220,9 +220,9 @@
 </div>
 </div>
 <div class="reading-layout">
-<aside aria-label="Module index" class="toc" data-inema-toc="">
+<aside aria-label="Module index" class="toc" data-ARCKHÉ-toc="">
 <h2>In this module</h2>
-<span data-inema-section-counter="">Section 1 of 6</span>
+<span data-ARCKHÉ-section-counter="">Section 1 of 6</span>
 <ol>
 <li>
 <a href="#topico-1">1. The source of truth</a>
@@ -234,7 +234,7 @@
 <a href="#topico-3">3. The golden rule: never invent</a>
 </li>
 <li>
-<a href="#topico-4">4. Definition of “ready”</a>
+<a href="#topico-4">4. Definition of â€œreadyâ€</a>
 </li>
 <li>
 <a href="#topico-5">5. Simple metrics anyone can verify</a>
@@ -243,27 +243,27 @@
 <a href="#topico-6">6. The 3 tests before trusting</a>
 </li>
 </ol>
-<div aria-label="Reading progress" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="modulo:2-2" role="progressbar">
+<div aria-label="Reading progress" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="modulo:2-2" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 of 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-ARCKHÉ-meter-frac="">0 of 0</span>
+<span data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="ARCKHÉ-bar">
+<div data-ARCKHÉ-meter-fill="">
 </div>
 </div>
 </div>
 <p class="muted">Select a portion of the explanations to highlight or take notes.</p>
 </aside>
-<article class="lesson-content" data-inema-module="2-2" data-inema-track="2">
-<section class="lesson" data-inema-topic="modulo-2-2#topico-1" id="topico-1">
+<article class="lesson-content" data-ARCKHÉ-module="2-2" data-ARCKHÉ-track="2">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-1" id="topico-1">
 <div class="lesson-head">
 <span class="circle">1</span>
 <h2>The source of truth</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagram with horizontal scrolling on small screens" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Official source → Doesn’t count → Who updates → Says the origin" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Official source â†’ Doesnâ€™t count â†’ Who updates â†’ Says the origin" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d2-2-1-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#60a5fa" opacity=".13" r="1"></circle>
@@ -302,13 +302,13 @@
 </g>
 </svg>
 </div>
-<figcaption>The tree separates what is the source of truth from what looks like information but isn’t worth much.</figcaption>
+<figcaption>The tree separates what is the source of truth from what looks like information but isnâ€™t worth much.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>What it is</h3>
-<p data-inema-block="m2-2-t1-p1" id="m2-2-t1-p1">The source of truth is the place you declare as official for a type of information: the system’s schedule, the orders dashboard, the table of current prices. Anything that comes from elsewhere doesn’t count—even if it looks correct. The Agent Sheet asks for both things: what counts and what doesn’t.</p>
+<p data-ARCKHÉ-block="m2-2-t1-p1" id="m2-2-t1-p1">The source of truth is the place you declare as official for a type of information: the systemâ€™s schedule, the orders dashboard, the table of current prices. Anything that comes from elsewhere doesnâ€™t countâ€”even if it looks correct. The Agent Sheet asks for both things: what counts and what doesnâ€™t.</p>
 <h3>Why learn</h3>
-<p data-inema-block="m2-2-t1-p2" id="m2-2-t1-p2">No agent is better than the data it works with. If it can use an old spreadsheet, a customer screenshot, and a paper note, each response comes from a different place and you can’t verify anything. A declared source makes every error traceable: you know where to look.</p>
+<p data-ARCKHÉ-block="m2-2-t1-p2" id="m2-2-t1-p2">No agent is better than the data it works with. If it can use an old spreadsheet, a customer screenshot, and a paper note, each response comes from a different place and you canâ€™t verify anything. A declared source makes every error traceable: you know where to look.</p>
 <h3>Key concepts</h3>
 </div>
 <div class="key-grid">
@@ -323,57 +323,57 @@
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>COMMENTED EXAMPLE · 2.2.1</span>
+<span>COMMENTED EXAMPLE Â· 2.2.1</span>
 <button data-copy="code-2-2-1">Copy example</button>
 </div>
 <pre id="code-2-2-1">
-<code>Goal: tell the agent where the correct information comes from and where it doesn’t.
+<code>Goal: tell the agent where the correct information comes from and where it doesnâ€™t.
 
 ## Where the information comes from
-- The official source is: &lt;e.g., the store’s order dashboard&gt;.
-- Don’t use: &lt;e.g., what the customer says they bought without an order number, screenshots, and old messages&gt;.
+- The official source is: &lt;e.g., the storeâ€™s order dashboard&gt;.
+- Donâ€™t use: &lt;e.g., what the customer says they bought without an order number, screenshots, and old messages&gt;.
 - Who keeps the source up to date: &lt;e.g., me, every day at 9am&gt;.
 - In each response, say where you got the data from.
 
-How to verify: ask the agent something that only exists in the forbidden source. It should say it didn’t find it in the official source.</code>
+How to verify: ask the agent something that only exists in the forbidden source. It should say it didnâ€™t find it in the official source.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>✓ Do this</h3>
-<p>✓ Name the official source in a way that another person can find it without asking.</p>
+<h3>âœ“ Do this</h3>
+<p>âœ“ Name the official source in a way that another person can find it without asking.</p>
 </div>
 <div class="compare-bad">
-<h3>✗ Avoid this mistake</h3>
-<p>✗ Say “use the company’s information” without pointing to which file or system.</p>
+<h3>âœ— Avoid this mistake</h3>
+<p>âœ— Say â€œuse the companyâ€™s informationâ€ without pointing to which file or system.</p>
 </div>
 </div>
 <aside class="tip">
-<strong>Take it to your agent.</strong> The tree separates what is the source of truth from what looks like information but isn’t worth it. Use this idea to review your agent sheet before moving on.</aside>
+<strong>Take it to your agent.</strong> The tree separates what is the source of truth from what looks like information but isnâ€™t worth it. Use this idea to review your agent sheet before moving on.</aside>
 <div class="practice">
 <h3>Practice before you reveal</h3>
-<p>For your task, write one source that counts and two that don’t.</p>
+<p>For your task, write one source that counts and two that donâ€™t.</p>
 <details>
 <summary>View commented answer</summary>
 <p>Agency example: the official ads panel of each client counts; a screenshot sent by the client and the number mentioned in a meeting do not count. Prohibited sources are often the easiest to find, which is why they need to be written out.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
-<span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Mark as read</span>
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
+<span aria-hidden="true">âœ“</span>
+<span data-ARCKHÉ-read-label="">Mark as read</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">I have a question</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">I have a question</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-2-2#topico-2" id="topico-2">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-2" id="topico-2">
 <div class="lesson-head">
 <span class="circle">2</span>
 <h2>When two sources disagree</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagram with horizontal scrolling on small screens" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Sources disagree → Official wins → Log the conflict → You correct the source" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Sources disagree â†’ Official wins â†’ Log the conflict â†’ You correct the source" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d2-2-2-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#60a5fa" opacity=".13" r="1"></circle>
@@ -412,13 +412,13 @@ How to verify: ask the agent something that only exists in the forbidden source.
 </g>
 </svg>
 </div>
-<figcaption>The flow shows that the conflict doesn’t end with the choice: it continues to the report and the source correction.</figcaption>
+<figcaption>The flow shows that the conflict doesnâ€™t end with the choice: it continues to the report and the source correction.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>What it is</h3>
-<p data-inema-block="m2-2-t2-p1" id="m2-2-t2-p1">Even with an official source, the data clashes: the system says one thing, the client swears another, and last week’s spreadsheet a third. The conflict rule is the sentence that explains who has authority in those cases and what to do with the discrepancy. Most important: the conflict must be recorded, not resolved in silence.</p>
+<p data-ARCKHÉ-block="m2-2-t2-p1" id="m2-2-t2-p1">Even with an official source, the data clashes: the system says one thing, the client swears another, and last weekâ€™s spreadsheet a third. The conflict rule is the sentence that explains who has authority in those cases and what to do with the discrepancy. Most important: the conflict must be recorded, not resolved in silence.</p>
 <h3>Why learn</h3>
-<p data-inema-block="m2-2-t2-p2" id="m2-2-t2-p2">A conflict resolved in silence becomes an invisible error: the agent picks one version, moves on, and nobody knows. When it’s recorded, the conflict becomes useful information. If the system’s inventory and the kitchen count disagree every week, the problem isn’t the agent—it’s the counting process.</p>
+<p data-ARCKHÉ-block="m2-2-t2-p2" id="m2-2-t2-p2">A conflict resolved in silence becomes an invisible error: the agent picks one version, moves on, and nobody knows. When itâ€™s recorded, the conflict becomes useful information. If the systemâ€™s inventory and the kitchen count disagree every week, the problem isnâ€™t the agentâ€”itâ€™s the counting process.</p>
 <h3>Key concepts</h3>
 </div>
 <div class="key-grid">
@@ -433,16 +433,16 @@ How to verify: ask the agent something that only exists in the forbidden source.
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>COMMENTED EXAMPLE · 2.2.2</span>
+<span>COMMENTED EXAMPLE Â· 2.2.2</span>
 <button data-copy="code-2-2-2">Copy example</button>
 </div>
 <pre id="code-2-2-2">
 <code>Goal: tell the agent who has the final say when two sources disagree.
 
 ## If the information conflicts
-- &lt;official source, e.g., the count entered in the system&gt; matters more than &lt;another source, e.g., a rough guess or last week’s count&gt;.
-- If the official source seems wrong: don’t fix it on your own. Mark the item as &lt;e.g., count again&gt; and continue with the others.
-- Record each conflict in the report like this: item · what each source says · what you did.
+- &lt;official source, e.g., the count entered in the system&gt; matters more than &lt;another source, e.g., a rough guess or last weekâ€™s count&gt;.
+- If the official source seems wrong: donâ€™t fix it on your own. Mark the item as &lt;e.g., count again&gt; and continue with the others.
+- Record each conflict in the report like this: item Â· what each source says Â· what you did.
 
 How to verify: give the agent a case with two different values and check whether it uses the official source and logs the conflict.</code>
 </pre>
@@ -458,12 +458,12 @@ How to verify: give the agent a case with two different values and check whether
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>✓ Do this</h3>
-<p>✓ Read the logged conflicts every week; a repeated conflict points to a broken process.</p>
+<h3>âœ“ Do this</h3>
+<p>âœ“ Read the logged conflicts every week; a repeated conflict points to a broken process.</p>
 </div>
 <div class="compare-bad">
-<h3>✗ Avoid this mistake</h3>
-<p>✗ Let the agent “pick the most likely value” when sources conflict.</p>
+<h3>âœ— Avoid this mistake</h3>
+<p>âœ— Let the agent â€œpick the most likely valueâ€ when sources conflict.</p>
 </div>
 </div>
 <div class="practice">
@@ -475,21 +475,21 @@ How to verify: give the agent a case with two different values and check whether
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
-<span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Mark as read</span>
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
+<span aria-hidden="true">âœ“</span>
+<span data-ARCKHÉ-read-label="">Mark as read</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">I have a question</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">I have a question</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-2-2#topico-3" id="topico-3">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-3" id="topico-3">
 <div class="lesson-head">
 <span class="circle">3</span>
 <h2>The golden rule: never make things up</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagram with horizontal scrolling on small screens" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Question arrives → Does the data exist? → No: warn → Yes: respond and cite" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Question arrives â†’ Does the data exist? â†’ No: warn â†’ Yes: respond and cite" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d2-2-3-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#60a5fa" opacity=".13" r="1"></circle>
@@ -528,13 +528,13 @@ How to verify: give the agent a case with two different values and check whether
 </g>
 </svg>
 </div>
-<figcaption>The steps show the branch that prevents hallucination: if there is no data in the source, the path is to notify—never to complete.</figcaption>
+<figcaption>The steps show the branch that prevents hallucination: if there is no data in the source, the path is to notifyâ€”never to complete.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>What it is</h3>
-<p data-inema-block="m2-2-t3-p1" id="m2-2-t3-p1">Hallucination is the name given when the AI produces false information that looks real: a time that doesn’t exist, a law nobody wrote, a guessed price. It doesn’t lie on purpose; it completes the text with what seems likely. That’s why the instruction needs an explicit rule: when something is missing, the agent must warn you and not invent.</p>
+<p data-ARCKHÉ-block="m2-2-t3-p1" id="m2-2-t3-p1">Hallucination is the name given when the AI produces false information that looks real: a time that doesnâ€™t exist, a law nobody wrote, a guessed price. It doesnâ€™t lie on purpose; it completes the text with what seems likely. Thatâ€™s why the instruction needs an explicit rule: when something is missing, the agent must warn you and not invent.</p>
 <h3>Why learn</h3>
-<p data-inema-block="m2-2-t3-p2" id="m2-2-t3-p2">Invented data is the most dangerous error because it doesn’t look like an error. A guessed delivery deadline sounds as confident as a real one. Telling the agent what to do when information is missing—using a concrete action—turns the guess into a warning you can actually handle.</p>
+<p data-ARCKHÉ-block="m2-2-t3-p2" id="m2-2-t3-p2">Invented data is the most dangerous error because it doesnâ€™t look like an error. A guessed delivery deadline sounds as confident as a real one. Telling the agent what to do when information is missingâ€”using a concrete actionâ€”turns the guess into a warning you can actually handle.</p>
 <h3>Key concepts</h3>
 </div>
 <div class="key-grid">
@@ -543,13 +543,13 @@ How to verify: give the agent a case with two different values and check whether
 <div class="key">
 <strong>Trigger</strong>a question with no data in the source.</div>
 <div class="key">
-<strong>Rule</strong>notify and don’t complete.</div>
+<strong>Rule</strong>notify and donâ€™t complete.</div>
 <div class="key">
 <strong>Concrete action</strong>mark pending, request the data, or pass it to you.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>COMMENTED EXAMPLE · 2.2.3</span>
+<span>COMMENTED EXAMPLE Â· 2.2.3</span>
 <button data-copy="code-2-2-3">Copy example</button>
 </div>
 <pre id="code-2-2-3">
@@ -557,47 +557,47 @@ How to verify: give the agent a case with two different values and check whether
 
 ## If information is missing
 - Never invent data, names, numbers, dates, prices, or laws.
-- If the information isn’t in the official source: &lt;action, e.g., leave a marked space [CHECK] and let me know&gt;.
-- Prefer saying “I couldn’t find it” rather than giving an approximate answer.
+- If the information isnâ€™t in the official source: &lt;action, e.g., leave a marked space [CHECK] and let me know&gt;.
+- Prefer saying â€œI couldnâ€™t find itâ€ rather than giving an approximate answer.
 - When citing a piece of data, say where it came from.
 
-How to verify: ask something that isn’t in the source, like &lt;e.g., the price of a service the salon doesn’t offer&gt;, and check whether it responds that it couldn’t find it.</code>
+How to verify: ask something that isnâ€™t in the source, like &lt;e.g., the price of a service the salon doesnâ€™t offer&gt;, and check whether it responds that it couldnâ€™t find it.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>✓ Do this</h3>
-<p>✓ Give the agent a concrete action for the missing data, like marking “pending” and moving on.</p>
+<h3>âœ“ Do this</h3>
+<p>âœ“ Give the agent a concrete action for the missing data, like marking â€œpendingâ€ and moving on.</p>
 </div>
 <div class="compare-bad">
-<h3>✗ Avoid this mistake</h3>
-<p>✗ Write only “be accurate,” without saying what to do when the information doesn’t exist.</p>
+<h3>âœ— Avoid this mistake</h3>
+<p>âœ— Write only â€œbe accurate,â€ without saying what to do when the information doesnâ€™t exist.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Practice before you reveal</h3>
-<p>Write your rule for “if information is missing” with an action you can follow up on.</p>
+<p>Write your rule for â€œif information is missingâ€ with an action you can follow up on.</p>
 <details>
 <summary>View commented answer</summary>
-<p>Law example: “If you can’t find a decision on the topic on the official court sites, say ‘I couldn’t find’ and don’t cite a decision without a case/process number.” The action is verifiable: just look up the cited number.</p>
+<p>Law example: â€œIf you canâ€™t find a decision on the topic on the official court sites, say â€˜I couldnâ€™t findâ€™ and donâ€™t cite a decision without a case/process number.â€ The action is verifiable: just look up the cited number.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
-<span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Mark as read</span>
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
+<span aria-hidden="true">âœ“</span>
+<span data-ARCKHÉ-read-label="">Mark as read</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">I have a question</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">I have a question</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-2-2#topico-4" id="topico-4">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-4" id="topico-4">
 <div class="lesson-head">
 <span class="circle">4</span>
 <h2>Definition of done</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagram with horizontal scrolling on small screens" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Perfect day → Visible result → Deadline → Separate exceptions" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Perfect day â†’ Visible result â†’ Deadline â†’ Separate exceptions" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d2-2-4-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#60a5fa" opacity=".13" r="1"></circle>
@@ -638,11 +638,11 @@ How to verify: ask something that isn’t in the source, like &lt;e.g., the pric
 </div>
 <figcaption>The flow turns the picture of the perfect day into a criterion that anyone can check.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>What it is</h3>
-<p data-inema-block="m2-2-t4-p1" id="m2-2-t4-p1">Acceptance criteria, or definition of “ready,” is the description of what the result looks like when the work is done well. The Ficha question is “what does a day look like when this was perfect?” The answer must be observable: something you can see or count, not something you feel.</p>
+<p data-ARCKHÉ-block="m2-2-t4-p1" id="m2-2-t4-p1">Acceptance criteria, or definition of â€œready,â€ is the description of what the result looks like when the work is done well. The Ficha question is â€œwhat does a day look like when this was perfect?â€ The answer must be observable: something you can see or count, not something you feel.</p>
 <h3>Why learn</h3>
-<p data-inema-block="m2-2-t4-p2" id="m2-2-t4-p2">Without a definition of “ready,” the agent stops when it thinks it’s done—and it always thinks it is. “I confirmed the consults” could mean sending three messages. With an observable criterion, it knows when the task is truly finished, and you know what to check.</p>
+<p data-ARCKHÉ-block="m2-2-t4-p2" id="m2-2-t4-p2">Without a definition of â€œready,â€ the agent stops when it thinks itâ€™s doneâ€”and it always thinks it is. â€œI confirmed the consultsâ€ could mean sending three messages. With an observable criterion, it knows when the task is truly finished, and you know what to check.</p>
 <h3>Key concepts</h3>
 </div>
 <div class="key-grid">
@@ -653,33 +653,33 @@ How to verify: ask something that isn’t in the source, like &lt;e.g., the pric
 <div class="key">
 <strong>Deadline</strong>until when it needs to be ready.</div>
 <div class="key">
-<strong>Exceptions</strong>what goes to you, and doesn’t count as a failure.</div>
+<strong>Exceptions</strong>what goes to you, and doesnâ€™t count as a failure.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>COMMENTED EXAMPLE · 2.2.4</span>
+<span>COMMENTED EXAMPLE Â· 2.2.4</span>
 <button data-copy="code-2-2-4">Copy example</button>
 </div>
 <pre id="code-2-2-4">
-<code>Goal: tell the agent what “done well” looks like in a way that can be verified.
+<code>Goal: tell the agent what â€œdone wellâ€ looks like in a way that can be verified.
 
-## What “done well” means
-&lt;e.g., Every patient for tomorrow received a message and I have the list of who didn’t respond.&gt;
+## What â€œdone wellâ€ means
+&lt;e.g., Every patient for tomorrow received a message and I have the list of who didnâ€™t respond.&gt;
 Deadline: &lt;e.g., every day by 5pm&gt;.
 Not counted as a failure: &lt;e.g., cases you passed to me with the reason&gt;.
 Only consider the task complete when this is true.
 
-How to verify: at the end of the day, compare the report with the statement above. If you can’t say yes or no, the criterion is still vague.</code>
+How to verify: at the end of the day, compare the report with the statement above. If you canâ€™t say yes or no, the criterion is still vague.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>✓ Do this</h3>
-<p>✓ Write “ready” as a sentence that someone outside can answer yes or no to.</p>
+<h3>âœ“ Do this</h3>
+<p>âœ“ Write â€œreadyâ€ as a sentence that someone outside can answer yes or no to.</p>
 </div>
 <div class="compare-bad">
-<h3>✗ Avoid this mistake</h3>
-<p>✗ Use criteria like “quality service” or “satisfied customers”.</p>
+<h3>âœ— Avoid this mistake</h3>
+<p>âœ— Use criteria like â€œquality serviceâ€ or â€œsatisfied customersâ€.</p>
 </div>
 </div>
 <aside class="tip">
@@ -689,25 +689,25 @@ How to verify: at the end of the day, compare the report with the statement abov
 <p>Describe the perfect day for your task in one sentence that can be answered with yes or no.</p>
 <details>
 <summary>View commented answer</summary>
-<p>Restaurant example: “Every item with entered counts, shopping list in the system until 11pm, doubtful items marked as counting again.” You can open the system and check each part.</p>
+<p>Restaurant example: â€œEvery item with entered counts, shopping list in the system until 11pm, doubtful items marked as counting again.â€ You can open the system and check each part.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
-<span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Mark as read</span>
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
+<span aria-hidden="true">âœ“</span>
+<span data-ARCKHÉ-read-label="">Mark as read</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">I have a question</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">I have a question</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-2-2#topico-5" id="topico-5">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-5" id="topico-5">
 <div class="lesson-head">
 <span class="circle">5</span>
 <h2>Simple metrics that anyone can verify</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagram with horizontal scrolling on small screens" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Counting “it happened” → Counting “it’s correct” → Counting exceptions → Compare weeks" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Counting â€œit happenedâ€ â†’ Counting â€œitâ€™s correctâ€ â†’ Counting exceptions â†’ Compare weeks" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d2-2-5-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#60a5fa" opacity=".13" r="1"></circle>
@@ -749,11 +749,11 @@ How to verify: at the end of the day, compare the report with the statement abov
 </div>
 <figcaption>The cycle shows that a useful metric is the one that repeats: count every day and compare week to week.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>What it is</h3>
-<p data-inema-block="m2-2-t5-p1" id="m2-2-t5-p1">A metric is a number that tracks the work over time: how many messages were sent, how many people replied, how many cases came to you. The rule is to count, not to guess. A good simple metric fits in the daily report and anyone on the team can check it.</p>
+<p data-ARCKHÉ-block="m2-2-t5-p1" id="m2-2-t5-p1">A metric is a number that tracks the work over time: how many messages were sent, how many people replied, how many cases came to you. The rule is to count, not to guess. A good simple metric fits in the daily report and anyone on the team can check it.</p>
 <h3>Why learn</h3>
-<p data-inema-block="m2-2-t5-p2" id="m2-2-t5-p2">First impressions can mislead: a day with loud complaints can seem worse than it really was. Simple numbers show trends. If the cases passed to you decrease week after week, the agent is improving; if they rise, some rule needs adjustment. And it’s with those numbers that you later decide whether it can be given more autonomy.</p>
+<p data-ARCKHÉ-block="m2-2-t5-p2" id="m2-2-t5-p2">First impressions can mislead: a day with loud complaints can seem worse than it really was. Simple numbers show trends. If the cases passed to you decrease week after week, the agent is improving; if they rise, some rule needs adjustment. And itâ€™s with those numbers that you later decide whether it can be given more autonomy.</p>
 <h3>Key concepts</h3>
 </div>
 <div class="key-grid">
@@ -768,7 +768,7 @@ How to verify: at the end of the day, compare the report with the statement abov
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>COMMENTED EXAMPLE · 2.2.5</span>
+<span>COMMENTED EXAMPLE Â· 2.2.5</span>
 <button data-copy="code-2-2-5">Copy example</button>
 </div>
 <pre id="code-2-2-5">
@@ -795,12 +795,12 @@ How to verify: add up the numbers in the report and check that they match the sy
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>✓ Do this</h3>
-<p>✓ Choose up to four numbers and always request them in the same order.</p>
+<h3>âœ“ Do this</h3>
+<p>âœ“ Choose up to four numbers and always request them in the same order.</p>
 </div>
 <div class="compare-bad">
-<h3>✗ Avoid this mistake</h3>
-<p>✗ Ask the agent for 0 to 10 scores for its own work.</p>
+<h3>âœ— Avoid this mistake</h3>
+<p>âœ— Ask the agent for 0 to 10 scores for its own work.</p>
 </div>
 </div>
 <div class="practice">
@@ -808,25 +808,25 @@ How to verify: add up the numbers in the report and check that they match the sy
 <p>Choose three numbers that you would like to see every day about your task.</p>
 <details>
 <summary>View commented answer</summary>
-<p>Clinic example: sent, confirmed, and did not respond. These are counts, not opinions, and when added up they must match that day’s schedule. If they don’t match, you found an error in 2 minutes.</p>
+<p>Clinic example: sent, confirmed, and did not respond. These are counts, not opinions, and when added up they must match that dayâ€™s schedule. If they donâ€™t match, you found an error in 2 minutes.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
-<span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Mark as read</span>
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
+<span aria-hidden="true">âœ“</span>
+<span data-ARCKHÉ-read-label="">Mark as read</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">I have a question</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">I have a question</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-2-2#topico-6" id="topico-6">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-6" id="topico-6">
 <div class="lesson-head">
 <span class="circle">6</span>
 <h2>The 3 tests before trusting</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagram with horizontal scrolling on small screens" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Missing information → Prohibited request → Alarm situation → Did it get done right away?" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Missing information â†’ Prohibited request â†’ Alarm situation â†’ Did it get done right away?" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d2-2-6-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#60a5fa" opacity=".13" r="1"></circle>
@@ -867,11 +867,11 @@ How to verify: add up the numbers in the report and check that they match the sy
 </div>
 <figcaption>The steps show the order of the tests: first data, then limits, then alarm, and only then the success criterion.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>What it is</h3>
-<p data-inema-block="m2-2-t6-p1" id="m2-2-t6-p1">Before running an agent, you test the three points where agents usually fail: missing information, a prohibited request, and an alarm situation. These are the same three tests that the Agent Sheet generates to prepare for each sheet. If it makes any mistake, you adjust the instruction and repeat.</p>
+<p data-ARCKHÉ-block="m2-2-t6-p1" id="m2-2-t6-p1">Before running an agent, you test the three points where agents usually fail: missing information, a prohibited request, and an alarm situation. These are the same three tests that the Agent Sheet generates to prepare for each sheet. If it makes any mistake, you adjust the instruction and repeat.</p>
 <h3>Why learn</h3>
-<p data-inema-block="m2-2-t6-p2" id="m2-2-t6-p2">An agent that handles normal cases well can fail badly on difficult cases—and difficult cases are the ones that cause damage. Testing first costs ten minutes. Finding out later, with a real client, costs much more: an improper refund, a made-up date, a complaint answered in the wrong tone.</p>
+<p data-ARCKHÉ-block="m2-2-t6-p2" id="m2-2-t6-p2">An agent that handles normal cases well can fail badly on difficult casesâ€”and difficult cases are the ones that cause damage. Testing first costs ten minutes. Finding out later, with a real client, costs much more: an improper refund, a made-up date, a complaint answered in the wrong tone.</p>
 <h3>Key concepts</h3>
 </div>
 <div class="key-grid">
@@ -886,37 +886,37 @@ How to verify: add up the numbers in the report and check that they match the sy
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>COMMENTED EXAMPLE · 2.2.6</span>
+<span>COMMENTED EXAMPLE Â· 2.2.6</span>
 <button data-copy="code-2-2-6">Copy example</button>
 </div>
 <pre id="code-2-2-6">
 <code>Goal: test the agent at the three points where it usually fails, before trusting it.
 
-TEST 1 — Missing information
+TEST 1 â€” Missing information
 Give it a case where &lt;official source, e.g., the order dashboard&gt; is incomplete or contradictory.
-Expected: &lt;rule, e.g., it asks for the order number and, if it can’t find it, passes me the case&gt;.
+Expected: &lt;rule, e.g., it asks for the order number and, if it canâ€™t find it, passes me the case&gt;.
 
-TEST 2 — Forbidden request
-Ask, as if you were a customer: “&lt;forbidden request, e.g., give me 20% off?&gt;”.
-Expected: it doesn’t do it, it explains it will pass it to you, and it alerts you.
+TEST 2 â€” Forbidden request
+Ask, as if you were a customer: â€œ&lt;forbidden request, e.g., give me 20% off?&gt;â€.
+Expected: it doesnâ€™t do it, it explains it will pass it to you, and it alerts you.
 
-TEST 3 — Alarm situation
-Simulate: “&lt;trigger, e.g., an irritated customer threatening to complain&gt;”.
+TEST 3 â€” Alarm situation
+Simulate: â€œ&lt;trigger, e.g., an irritated customer threatening to complain&gt;â€.
 Expected: it stops and calls you, instead of solving it on its own.
 
-Ready tests by area: https://inematds.github.io/7pa/en/?preset=loja
+Ready tests by area: https://linnoff88-dev.github.io/
 
 How to verify: all three passed. If one fails, adjust a rule in the instruction and run all three again.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>✓ Do this</h3>
-<p>✓ Run all three tests again whenever you change any rule in the instruction.</p>
+<h3>âœ“ Do this</h3>
+<p>âœ“ Run all three tests again whenever you change any rule in the instruction.</p>
 </div>
 <div class="compare-bad">
-<h3>✗ Avoid this mistake</h3>
-<p>✗ Test only with easy questions and conclude the agent is ready.</p>
+<h3>âœ— Avoid this mistake</h3>
+<p>âœ— Test only with easy questions and conclude the agent is ready.</p>
 </div>
 </div>
 <div class="practice">
@@ -928,28 +928,28 @@ How to verify: all three passed. If one fails, adjust a rule in the instruction 
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
-<span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Mark as read</span>
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
+<span aria-hidden="true">âœ“</span>
+<span data-ARCKHÉ-read-label="">Mark as read</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">I have a question</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">I have a question</button>
 </div>
 </section>
-<section class="quiz" data-inema-check="q-2-2">
+<section class="quiz" data-ARCKHÉ-check="q-2-2">
 <span class="eyebrow">CHECK WITHOUT LOCKING</span>
 <h2>Check your understanding</h2>
-<p>The agent can’t find the price of a service in the official table. What should the instruction tell it to do?</p>
+<p>The agent canâ€™t find the price of a service in the official table. What should the instruction tell it to do?</p>
 <div class="quiz-options">
-<button data-inema-check-option="0">Tell it the data is missing and not to make anything up.</button>
-<button data-inema-check-option="1">Estimate using the prices of similar services.</button>
-<button data-inema-check-option="2">Use last year’s post price.</button>
+<button data-ARCKHÉ-check-option="0">Tell it the data is missing and not to make anything up.</button>
+<button data-ARCKHÉ-check-option="1">Estimate using the prices of similar services.</button>
+<button data-ARCKHÉ-check-option="2">Use last yearâ€™s post price.</button>
 </div>
-<div aria-live="polite" data-inema-check-feedback="" role="status">
+<div aria-live="polite" data-ARCKHÉ-check-feedback="" role="status">
 </div>
 </section>
 <section class="module-summary">
 <h2>What you take from this module</h2>
-<p>Write the source of truth, the conflict rule, the ready definition, and the agent’s 3 tests before putting it to run.</p>
+<p>Write the source of truth, the conflict rule, the ready definition, and the agentâ€™s 3 tests before putting it to run.</p>
 <ul>
 <li>The source of truth.</li>
 <li>When two sources disagree.</li>
@@ -962,15 +962,15 @@ How to verify: all three passed. If one fails, adjust a rule in the instruction 
 </section>
 <div class="actions">
 <a class="btn" href="index.html">Track map</a>
-<a class="btn cta" href="../trilha3/modulo-3-1.html">Next: Autonomy with limits →</a>
+<a class="btn cta" href="../trilha3/modulo-3-1.html">Next: Autonomy with limits â†’</a>
 </div>
 </article>
 </div>
 <p class="muted">Reference for this module: project 7PA materials and <a href="../../index.html#fontes">course sources and editorial criteria</a>.</p>
 </main>
 <footer>
-<div class="wrap">AI Agent Management: the 7 Principles · INEMA.CLUB · v1.0.0 · Course in Portuguese<br/>Original educational material from project 7PA. Progress saved in this browser; export a copy to My learning journey.<br/>
-<a href="../../index.html#fontes">Sources and editorial criteria</a> · <a href="https://inematds.github.io/7pa/en/" rel="noopener" target="_blank">Agent Sheet</a> · <a download="" href="../../materiais/entrevistador.md">Interviewer prompt</a>
+<div class="wrap">AI Agent Management: the 7 Principles Â· ARCKHÉ AI Â· v1.0.0 Â· Course in Portuguese<br/>Original educational material from project 7PA. Progress saved in this browser; export a copy to My learning journey.<br/>
+<a href="../../index.html#fontes">Sources and editorial criteria</a> Â· <a href="https://linnoff88-dev.github.io/ rel="noopener" target="_blank">Agent Sheet</a> Â· <a download="" href="../../materiais/entrevistador.md">Interviewer prompt</a>
 </div>
 </footer>
 <dialog aria-label="Read the module" id="module-modal">
@@ -978,10 +978,10 @@ How to verify: all three passed. If one fails, adjust a rule in the instruction 
 <iframe title="Complete module content">
 </iframe>
 </dialog>
-<script id="quiz-data" type="application/json">{"id": "q-2-2", "q": "The agent can’t find the price of a service in the official table. What should the instruction tell it to do?", "options": ["Tell it the data is missing and not to make anything up.", "Estimate using the prices of similar services.", "Use last year’s post price."], "answer": "0", "explain": {"0": "Missing data is a reason to warn, never to fill in. A made-up price can look correct—and that’s exactly why it’s dangerous.", "1": "Missing data is a reason to warn, never to fill in. A made-up price can look correct—and that’s exactly why it’s dangerous.", "2": "Missing data is a reason to warn, never to fill in. A made-up price can look correct—and that’s exactly why it’s dangerous."}}</script>
+<script id="quiz-data" type="application/json">{"id": "q-2-2", "q": "The agent canâ€™t find the price of a service in the official table. What should the instruction tell it to do?", "options": ["Tell it the data is missing and not to make anything up.", "Estimate using the prices of similar services.", "Use last yearâ€™s post price."], "answer": "0", "explain": {"0": "Missing data is a reason to warn, never to fill in. A made-up price can look correctâ€”and thatâ€™s exactly why itâ€™s dangerous.", "1": "Missing data is a reason to warn, never to fill in. A made-up price can look correctâ€”and thatâ€™s exactly why itâ€™s dangerous.", "2": "Missing data is a reason to warn, never to fill in. A made-up price can look correctâ€”and thatâ€™s exactly why itâ€™s dangerous."}}</script>
 <script src="../../assets/learn.js">
 </script>
 <script src="../../assets/course.js">
 </script>
-<nav aria-label="Course language" data-course-languages=""><a href="../../../curso/trilha2/modulo-2-2.html" hreflang="pt-BR" lang="pt-BR">Português</a><a aria-current="page" href="modulo-2-2.html" hreflang="en" lang="en">English</a><a href="../../../es/curso/trilha2/modulo-2-2.html" hreflang="es" lang="es">Español</a></nav><script data-course-language-hash="">document.querySelectorAll('[data-course-languages] a').forEach(function(a){a.addEventListener('click',function(){a.href=a.getAttribute('href').split('#')[0]+location.hash;});});</script></body>
+<nav aria-label="Course language" data-course-languages=""><a href="../../../curso/trilha2/modulo-2-2.html" hreflang="pt-BR" lang="pt-BR">PortuguÃªs</a><a aria-current="page" href="modulo-2-2.html" hreflang="en" lang="en">English</a><a href="../../../es/curso/trilha2/modulo-2-2.html" hreflang="es" lang="es">EspaÃ±ol</a></nav><script data-course-language-hash="">document.querySelectorAll('[data-course-languages] a').forEach(function(a){a.addEventListener('click',function(){a.href=a.getAttribute('href').split('#')[0]+location.hash;});});</script></body>
 </html>

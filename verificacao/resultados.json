@@ -1,11 +1,11 @@
 {
   "results": [
     {
-      "name": "13 páginas; links locais, IDs, manifesto e desktop",
+      "name": "13 pÃ¡ginas; links locais, IDs, manifesto e desktop",
       "passed": true
     },
     {
-      "name": "53 SVG e 48 tópicos",
+      "name": "53 SVG e 48 tÃ³picos",
       "passed": true
     },
     {
@@ -33,7 +33,7 @@
       "passed": true
     },
     {
-      "name": "Jornada tem diálogo",
+      "name": "Jornada tem diÃ¡logo",
       "passed": true
     },
     {
@@ -49,15 +49,15 @@
       "passed": true
     },
     {
-      "name": "Aparência pela interface",
+      "name": "AparÃªncia pela interface",
       "passed": true
     },
     {
-      "name": "JSON válido",
+      "name": "JSON vÃ¡lido",
       "passed": true
     },
     {
-      "name": "Import inválido no-op",
+      "name": "Import invÃ¡lido no-op",
       "passed": true
     },
     {
@@ -65,15 +65,15 @@
       "passed": true
     },
     {
-      "name": "Import estruturalmente inválido no-op",
+      "name": "Import estruturalmente invÃ¡lido no-op",
       "passed": true
     },
     {
-      "name": "Retomada entre páginas por âncora",
+      "name": "Retomada entre pÃ¡ginas por Ã¢ncora",
       "passed": true
     },
     {
-      "name": "Contraste de texto nos cinco temas ≥ 4,5",
+      "name": "Contraste de texto nos cinco temas â‰¥ 4,5",
       "passed": true
     },
     {
@@ -137,7 +137,7 @@
       "passed": true
     },
     {
-      "name": "Storage bloqueado mantém leitura e estado em memória",
+      "name": "Storage bloqueado mantÃ©m leitura e estado em memÃ³ria",
       "passed": true
     },
     {
@@ -145,7 +145,7 @@
       "passed": true
     },
     {
-      "name": "Sem exceções JavaScript",
+      "name": "Sem exceÃ§Ãµes JavaScript",
       "passed": true
     }
   ],
@@ -154,12 +154,12 @@
   "topics": 48,
   "contrast": [
     {
-      "theme": "inema-dark",
+      "theme": "ARCKHÉ-dark",
       "key": "text",
       "ratio": 14.21370226439167
     },
     {
-      "theme": "inema-dark",
+      "theme": "ARCKHÉ-dark",
       "key": "muted",
       "ratio": 9.073664171316018
     },
