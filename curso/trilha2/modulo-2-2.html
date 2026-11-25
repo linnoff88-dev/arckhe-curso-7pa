@@ -5,11 +5,11 @@
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('ARCKHÉ.prefs');
+      var raw = localStorage.getItem('ARCKHê.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -19,19 +19,19 @@
         // fallback ao tema legado do v1
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
       }
     } catch (e) { p = clone(DEF); }
 
     // mapa tema -> (.dark on/off, data-theme, color-scheme)
     var THEMES = {
-      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },  // herda eixo atual
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
 
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
@@ -48,7 +48,7 @@
     // variaveis de leitura (espelham learn.js / learn.css) ANTES do paint
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');               // :root em %, nunca px
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -76,31 +76,31 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Dados confiÃ¡veis e critÃ©rio de sucesso | GestÃ£o de Agentes de IA Â· ARCKHÉ</title>
-<meta content="Curso de gestÃ£o de agentes de IA: intenÃ§Ã£o, contexto, dados, critÃ©rio de sucesso, autonomia com limites, observaÃ§Ã£o e supervisÃ£o humana. Com a Ficha do Agente, galeria de casos e projeto final." name="description"/>
-<meta content="gestao-agentes-7pa" name="ARCKHÉ-course"/>
+<title>Dados confiêÂ¡veis e critêÂ©rio de sucesso | GestêÂ£o de Agentes de IA êÂ· ARCKHê</title>
+<meta content="Curso de gestêÂ£o de agentes de IA: intenêÂ§êÂ£o, contexto, dados, critêÂ©rio de sucesso, autonomia com limites, observaêÂ§êÂ£o e supervisêÂ£o humana. Com a Ficha do Agente, galeria de casos e projeto final." name="description"/>
+<meta content="gestao-agentes-7pa" name="ARCKHê-course"/>
 <meta content="../../" name="course-root"/>
-<script data-ARCKHÉ-manifest="" type="application/json">{"course": "gestao-agentes-7pa", "tracks": [{"n": "1", "title": "A virada", "modules": [{"id": "1-1", "title": "Da ferramenta Ã  equipe", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separe o marketing do mÃ©todo", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bem", "modules": [{"id": "2-1", "title": "IntenÃ§Ã£o e contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Dados confiÃ¡veis e critÃ©rio de sucesso", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomia e supervisÃ£o", "modules": [{"id": "3-1", "title": "Autonomia com limites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "ObservaÃ§Ã£o e supervisÃ£o", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "O segredo e o projeto", "modules": [{"id": "4-1", "title": "O segredo: vocÃª jÃ¡ sabe isso", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Projeto final: seu agente em produÃ§Ã£o", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
+<script data-ARCKHê-manifest="" type="application/json">{"course": "gestao-agentes-7pa", "tracks": [{"n": "1", "title": "A virada", "modules": [{"id": "1-1", "title": "Da ferramenta êÂ  equipe", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separe o marketing do mêÂ©todo", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bem", "modules": [{"id": "2-1", "title": "IntenêÂ§êÂ£o e contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Dados confiêÂ¡veis e critêÂ©rio de sucesso", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomia e supervisêÂ£o", "modules": [{"id": "3-1", "title": "Autonomia com limites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "ObservaêÂ§êÂ£o e supervisêÂ£o", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "O segredo e o projeto", "modules": [{"id": "4-1", "title": "O segredo: vocêÂª jêÂ¡ sabe isso", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Projeto final: seu agente em produêÂ§êÂ£o", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
 <link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../assets/course.css" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <link href="../../assets/patches.css" rel="stylesheet"/>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/ rel="canonical"/><style id="course-language-css">[data-course-languages]{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:1.25rem;padding:.65rem;justify-content:center;background:#111827;color:#f3f4f6}[data-course-languages] a{color:inherit;font:14px system-ui}[data-course-languages] [aria-current]{font-weight:bold;text-decoration:underline}[data-course-languages] a:focus-visible{outline:2px solid #38bdf8;outline-offset:4px}body{padding-bottom:75px}</style></head>
 <body class="track-2">
-<a class="skip" href="#conteudo">Pular para o conteÃºdo</a>
-<nav aria-label="NavegaÃ§Ã£o principal" class="site-nav">
+<a class="skip" href="#conteudo">Pular para o conteêÂºdo</a>
+<nav aria-label="NavegaêÂ§êÂ£o principal" class="site-nav">
 <div class="wrap nav-row">
-<a aria-label="7 PrincÃ­pios, inÃ­cio" class="brand" href="../../index.html">
+<a aria-label="7 PrincêÂ­pios, inêÂ­cio" class="brand" href="../../index.html">
 <svg aria-hidden="true" fill="none" viewbox="0 0 32 32">
 <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2.2"></circle>
 <circle cx="16" cy="16" fill="currentColor" r="3.2"></circle>
 <path d="M16 4v5M16 23v5M4 16h5M23 16h5" stroke="currentColor" stroke-width="2.2"></path>
 </svg>
-<span class="brand-name">7 PRINCÃPIOS</span>
+<span class="brand-name">7 PRINCêÂPIOS</span>
 </a>
-<a class="text-sky-400" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a>
 <span aria-hidden="true" class="nav-sep">-</span>
-<a class="nav-pro text-amber-700 dark:text-slate-300" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
+<a class="nav-pro text-amber-700 dark:text-slate-300" href="https://ARCKHê.pro" rel="noopener" target="_blank">PRO</a>
 <div class="nav-links">
 <a class="" href="../../curso/trilha1/index.html">
 <span class="nav-full">A virada</span>
@@ -111,7 +111,7 @@
 <span class="nav-short">T2</span>
 </a>
 <a class="" href="../../curso/trilha3/index.html">
-<span class="nav-full">Autonomia e supervisÃ£o</span>
+<span class="nav-full">Autonomia e supervisêÂ£o</span>
 <span class="nav-short">T3</span>
 </a>
 <a class="" href="../../curso/trilha4/index.html">
@@ -129,90 +129,90 @@
 </nav>
 <div class="wrap studybar">
 <div class="tools">
-<button data-ARCKHÉ-journey-open="">Minha jornada</button>
+<button data-ARCKHê-journey-open="">Minha jornada</button>
 <button data-course-resume="">Continuar leitura</button>
 <div class="appearance-wrap">
-<button aria-controls="appearance" aria-expanded="false" data-ARCKHÉ-appearance-toggle="#appearance">AparÃªncia</button>
-<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" data-open="false" id="appearance">
+<button aria-controls="appearance" aria-expanded="false" data-ARCKHê-appearance-toggle="#appearance">AparêÂªncia</button>
+<div class="ARCKHê-appearance-pop" data-ARCKHê-appearance="" data-open="false" id="appearance">
 <h3>Tema</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
-<button aria-pressed="false" data-ARCKHÉ-set-theme="claro">Claro</button>
-<button aria-pressed="false" data-ARCKHÉ-set-theme="sepia">SÃ©pia</button>
-<button aria-pressed="false" data-ARCKHÉ-set-theme="foco">Foco</button>
-<button aria-pressed="false" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-theme="ARCKHê-dark">Escuro</button>
+<button aria-pressed="false" data-ARCKHê-set-theme="claro">Claro</button>
+<button aria-pressed="false" data-ARCKHê-set-theme="sepia">SêÂ©pia</button>
+<button aria-pressed="false" data-ARCKHê-set-theme="foco">Foco</button>
+<button aria-pressed="false" data-ARCKHê-set-theme="contraste">Alto contraste</button>
 </div>
 <h3>Fonte</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-font="inter">Inter / sistema</button>
-<button aria-pressed="false" data-ARCKHÉ-set-font="system">Sistema</button>
-<button aria-pressed="false" data-ARCKHÉ-set-font="leitura">Leitura</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-font="inter">Inter / sistema</button>
+<button aria-pressed="false" data-ARCKHê-set-font="system">Sistema</button>
+<button aria-pressed="false" data-ARCKHê-set-font="leitura">Leitura</button>
 </div>
 <h3>Tamanho</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-fontscale="100">100%</button>
-<button aria-pressed="false" data-ARCKHÉ-set-fontscale="112">112%</button>
-<button aria-pressed="false" data-ARCKHÉ-set-fontscale="125">125%</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-fontscale="100">100%</button>
+<button aria-pressed="false" data-ARCKHê-set-fontscale="112">112%</button>
+<button aria-pressed="false" data-ARCKHê-set-fontscale="125">125%</button>
 </div>
 <h3>Largura de texto</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-linewidth="60">Estreita</button>
-<button aria-pressed="false" data-ARCKHÉ-set-linewidth="68">MÃ©dia</button>
-<button aria-pressed="false" data-ARCKHÉ-set-linewidth="75">Larga</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-linewidth="60">Estreita</button>
+<button aria-pressed="false" data-ARCKHê-set-linewidth="68">MêÂ©dia</button>
+<button aria-pressed="false" data-ARCKHê-set-linewidth="75">Larga</button>
 </div>
 <h3>Entrelinha</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-leading="1.45">Compacta</button>
-<button aria-pressed="false" data-ARCKHÉ-set-leading="1.7">ConfortÃ¡vel</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-leading="1.45">Compacta</button>
+<button aria-pressed="false" data-ARCKHê-set-leading="1.7">ConfortêÂ¡vel</button>
 </div>
 <h3>Acento dos controles</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-accent="emerald">Verde</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="blue">Azul</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="purple">Roxo</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="amber">Ã‚mbar</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="teal">Turquesa</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="rose">Rosa</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-accent="emerald">Verde</button>
+<button aria-pressed="false" data-ARCKHê-set-accent="blue">Azul</button>
+<button aria-pressed="false" data-ARCKHê-set-accent="purple">Roxo</button>
+<button aria-pressed="false" data-ARCKHê-set-accent="amber">êâmbar</button>
+<button aria-pressed="false" data-ARCKHê-set-accent="teal">Turquesa</button>
+<button aria-pressed="false" data-ARCKHê-set-accent="rose">Rosa</button>
 </div>
 </div>
 </div>
 </div>
-<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="curso" role="progressbar">
+<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHê-meter="curso" role="progressbar">
 <div class="meter-top">
-<span data-ARCKHÉ-meter-frac="">0 de 0</span>
-<span data-ARCKHÉ-meter-pct="">0%</span>
+<span data-ARCKHê-meter-frac="">0 de 0</span>
+<span data-ARCKHê-meter-pct="">0%</span>
 </div>
-<div class="ARCKHÉ-bar">
-<div data-ARCKHÉ-meter-fill="">
+<div class="ARCKHê-bar">
+<div data-ARCKHê-meter-fill="">
 </div>
 </div>
 </div>
 </div>
 <noscript>
-<p class="wrap no-script">VocÃª pode ler todas as aulas sem JavaScript. Progresso, notas e controles de aparÃªncia precisam de JavaScript.</p>
+<p class="wrap no-script">VocêÂª pode ler todas as aulas sem JavaScript. Progresso, notas e controles de aparêÂªncia precisam de JavaScript.</p>
 </noscript>
 <main class="wrap" id="conteudo">
 <div class="breadcrumb">
-<a href="../../index.html">InÃ­cio</a> / <a href="index.html">Delegar bem</a> / MÃ³dulo 2.2</div>
+<a href="../../index.html">InêÂ­cio</a> / <a href="index.html">Delegar bem</a> / MêÂ³dulo 2.2</div>
 <header class="hero">
-<span class="pill">MÃ“DULO 2.2</span>
-<h1>Dados confiÃ¡veis e critÃ©rio de sucesso</h1>
+<span class="pill">MêâDULO 2.2</span>
+<h1>Dados confiêÂ¡veis e critêÂ©rio de sucesso</h1>
 <p class="lead">Defina de onde vem a verdade, o que fazer quando ela falta e como saber que o trabalho ficou pronto.</p>
 <p>
-<strong>Ao final:</strong> Escrever a fonte da verdade, a regra de conflito, a definiÃ§Ã£o de pronto e os 3 testes de um agente antes de colocÃ¡-lo para rodar.</p>
+<strong>Ao final:</strong> Escrever a fonte da verdade, a regra de conflito, a definiêÂ§êÂ£o de pronto e os 3 testes de um agente antes de colocêÂ¡-lo para rodar.</p>
 </header>
 <div class="stats">
 <div class="stat">
 <strong>6</strong>
-<span>tÃ³picos</span>
+<span>têÂ³picos</span>
 </div>
 <div class="stat">
 <strong>55 min</strong>
-<span>estimativa com prÃ¡tica</span>
+<span>estimativa com prêÂ¡tica</span>
 </div>
 <div class="stat">
 <strong>6</strong>
-<span>exercÃ­cios comentados</span>
+<span>exercêÂ­cios comentados</span>
 </div>
 <div class="stat">
 <strong>1</strong>
@@ -220,9 +220,9 @@
 </div>
 </div>
 <div class="reading-layout">
-<aside aria-label="Ãndice do mÃ³dulo" class="toc" data-ARCKHÉ-toc="">
-<h2>Neste mÃ³dulo</h2>
-<span data-ARCKHÉ-section-counter="">SeÃ§Ã£o 1 de 6</span>
+<aside aria-label="êÂndice do mêÂ³dulo" class="toc" data-ARCKHê-toc="">
+<h2>Neste mêÂ³dulo</h2>
+<span data-ARCKHê-section-counter="">SeêÂ§êÂ£o 1 de 6</span>
 <ol>
 <li>
 <a href="#topico-1">1. A fonte da verdade</a>
@@ -234,36 +234,36 @@
 <a href="#topico-3">3. A regra de ouro: nunca inventar</a>
 </li>
 <li>
-<a href="#topico-4">4. DefiniÃ§Ã£o de pronto</a>
+<a href="#topico-4">4. DefiniêÂ§êÂ£o de pronto</a>
 </li>
 <li>
-<a href="#topico-5">5. MÃ©tricas simples que qualquer um confere</a>
+<a href="#topico-5">5. MêÂ©tricas simples que qualquer um confere</a>
 </li>
 <li>
 <a href="#topico-6">6. Os 3 testes antes de confiar</a>
 </li>
 </ol>
-<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="modulo:2-2" role="progressbar">
+<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHê-meter="modulo:2-2" role="progressbar">
 <div class="meter-top">
-<span data-ARCKHÉ-meter-frac="">0 de 0</span>
-<span data-ARCKHÉ-meter-pct="">0%</span>
+<span data-ARCKHê-meter-frac="">0 de 0</span>
+<span data-ARCKHê-meter-pct="">0%</span>
 </div>
-<div class="ARCKHÉ-bar">
-<div data-ARCKHÉ-meter-fill="">
+<div class="ARCKHê-bar">
+<div data-ARCKHê-meter-fill="">
 </div>
 </div>
 </div>
-<p class="muted">Selecione um trecho das explicaÃ§Ãµes para grifar ou anotar.</p>
+<p class="muted">Selecione um trecho das explicaêÂ§êÂµes para grifar ou anotar.</p>
 </aside>
-<article class="lesson-content" data-ARCKHÉ-module="2-2" data-ARCKHÉ-track="2">
-<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-1" id="topico-1">
+<article class="lesson-content" data-ARCKHê-module="2-2" data-ARCKHê-track="2">
+<section class="lesson" data-ARCKHê-topic="modulo-2-2#topico-1" id="topico-1">
 <div class="lesson-head">
 <span class="circle">1</span>
 <h2>A fonte da verdade</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Fonte oficial â†’ NÃ£o vale â†’ Quem atualiza â†’ Diz a origem" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Fonte oficial ê¢â â NêÂ£o vale ê¢â â Quem atualiza ê¢â â Diz a origem" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d2-2-1-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#60a5fa" opacity=".13" r="1"></circle>
@@ -290,7 +290,7 @@
 </g>
 <g>
 <rect fill="#111827" height="48" rx="10" stroke="#38bdf8" stroke-width="2" width="325" x="370" y="10"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="532.5" y="39.0">NÃ£o vale</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="532.5" y="39.0">NêÂ£o vale</text>
 </g>
 <g>
 <rect fill="#111827" height="48" rx="10" stroke="#38bdf8" stroke-width="2" width="325" x="370" y="76"></rect>
@@ -302,78 +302,78 @@
 </g>
 </svg>
 </div>
-<figcaption>A Ã¡rvore separa o que Ã© fonte da verdade do que parece informaÃ§Ã£o mas nÃ£o vale.</figcaption>
+<figcaption>A êÂ¡rvore separa o que êÂ© fonte da verdade do que parece informaêÂ§êÂ£o mas nêÂ£o vale.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m2-2-t1-p1" id="m2-2-t1-p1">Fonte da verdade Ã© o lugar que vocÃª declara como oficial para um tipo de informaÃ§Ã£o: a agenda do sistema, o painel de pedidos, a tabela de preÃ§os atual. Tudo o que vem de outro lugar nÃ£o vale, mesmo que pareÃ§a certo. A Ficha do Agente pede as duas coisas: o que vale e o que nÃ£o vale.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m2-2-t1-p1" id="m2-2-t1-p1">Fonte da verdade êÂ© o lugar que vocêÂª declara como oficial para um tipo de informaêÂ§êÂ£o: a agenda do sistema, o painel de pedidos, a tabela de preêÂ§os atual. Tudo o que vem de outro lugar nêÂ£o vale, mesmo que pareêÂ§a certo. A Ficha do Agente pede as duas coisas: o que vale e o que nêÂ£o vale.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m2-2-t1-p2" id="m2-2-t1-p2">Nenhum agente Ã© melhor do que os dados sobre os quais trabalha. Se ele pode usar a planilha antiga, o print do cliente e a anotaÃ§Ã£o de papel, cada resposta vem de um lugar diferente e vocÃª nÃ£o consegue conferir nada. Uma fonte declarada torna cada erro rastreÃ¡vel: vocÃª sabe onde olhar.</p>
+<p data-ARCKHê-block="m2-2-t1-p2" id="m2-2-t1-p2">Nenhum agente êÂ© melhor do que os dados sobre os quais trabalha. Se ele pode usar a planilha antiga, o print do cliente e a anotaêÂ§êÂ£o de papel, cada resposta vem de um lugar diferente e vocêÂª nêÂ£o consegue conferir nada. Uma fonte declarada torna cada erro rastreêÂ¡vel: vocêÂª sabe onde olhar.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
 <strong>Vale</strong>a fonte oficial, com nome e lugar.</div>
 <div class="key">
-<strong>NÃ£o vale</strong>fontes parecidas que vocÃª proÃ­be.</div>
+<strong>NêÂ£o vale</strong>fontes parecidas que vocêÂª proêÂ­be.</div>
 <div class="key">
-<strong>AtualizaÃ§Ã£o</strong>quem mantÃ©m a fonte em dia.</div>
+<strong>AtualizaêÂ§êÂ£o</strong>quem mantêÂ©m a fonte em dia.</div>
 <div class="key">
 <strong>Rastreio</strong>o agente diz de onde tirou cada dado.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 2.2.1</span>
+<span>EXEMPLO COMENTADO êÂ· 2.2.1</span>
 <button data-copy="code-2-2-1">Copiar exemplo</button>
 </div>
 <pre id="code-2-2-1">
-<code>Objetivo: dizer ao agente de onde vem a informaÃ§Ã£o certa e de onde nÃ£o vem.
+<code>Objetivo: dizer ao agente de onde vem a informaêÂ§êÂ£o certa e de onde nêÂ£o vem.
 
-## De onde vem a informaÃ§Ã£o
-- A fonte oficial Ã©: &lt;ex.: o painel de pedidos da loja&gt;.
-- NÃ£o use: &lt;ex.: o que o cliente diz que comprou sem nÃºmero de pedido, prints e mensagens antigas&gt;.
-- Quem mantÃ©m a fonte em dia: &lt;ex.: eu, todo dia Ã s 9h&gt;.
+## De onde vem a informaêÂ§êÂ£o
+- A fonte oficial êÂ©: &lt;ex.: o painel de pedidos da loja&gt;.
+- NêÂ£o use: &lt;ex.: o que o cliente diz que comprou sem nêÂºmero de pedido, prints e mensagens antigas&gt;.
+- Quem mantêÂ©m a fonte em dia: &lt;ex.: eu, todo dia êÂ s 9h&gt;.
 - Em cada resposta, diga de onde tirou o dado.
 
-Como verificar: pergunte ao agente algo que sÃ³ existe na fonte proibida. Ele deve dizer que nÃ£o encontrou na fonte oficial.</code>
+Como verificar: pergunte ao agente algo que sêÂ³ existe na fonte proibida. Ele deve dizer que nêÂ£o encontrou na fonte oficial.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ Nomeie a fonte oficial de forma que outra pessoa consiga achÃ¡-la sem perguntar.</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ Nomeie a fonte oficial de forma que outra pessoa consiga achêÂ¡-la sem perguntar.</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— Dizer â€œuse as informaÃ§Ãµes da empresaâ€ sem apontar qual arquivo ou sistema.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ Dizer ê¢â¬Åuse as informaêÂ§êÂµes da empresaê¢â¬Â sem apontar qual arquivo ou sistema.</p>
 </div>
 </div>
 <aside class="tip">
-<strong>Leve para o seu agente.</strong> A Ã¡rvore separa o que Ã© fonte da verdade do que parece informaÃ§Ã£o mas nÃ£o vale. Use essa ideia para revisar a ficha do seu agente antes de avanÃ§ar.</aside>
+<strong>Leve para o seu agente.</strong> A êÂ¡rvore separa o que êÂ© fonte da verdade do que parece informaêÂ§êÂ£o mas nêÂ£o vale. Use essa ideia para revisar a ficha do seu agente antes de avanêÂ§ar.</aside>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Para a sua tarefa, escreva uma fonte que vale e duas que nÃ£o valem.</p>
+<p>Para a sua tarefa, escreva uma fonte que vale e duas que nêÂ£o valem.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Exemplo da agÃªncia: vale o painel oficial de anÃºncios de cada cliente; nÃ£o vale print mandado pelo cliente nem nÃºmero falado em reuniÃ£o. As fontes proibidas costumam ser as mais fÃ¡ceis de achar, e por isso precisam estar escritas.</p>
+<p>Exemplo da agêÂªncia: vale o painel oficial de anêÂºncios de cada cliente; nêÂ£o vale print mandado pelo cliente nem nêÂºmero falado em reuniêÂ£o. As fontes proibidas costumam ser as mais fêÂ¡ceis de achar, e por isso precisam estar escritas.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-2" id="topico-2">
+<section class="lesson" data-ARCKHê-topic="modulo-2-2#topico-2" id="topico-2">
 <div class="lesson-head">
 <span class="circle">2</span>
 <h2>Quando duas fontes discordam</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Fontes discordam â†’ Oficial vence â†’ Anota o conflito â†’ VocÃª corrige a fonte" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Fontes discordam ê¢â â Oficial vence ê¢â â Anota o conflito ê¢â â VocêÂª corrige a fonte" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d2-2-2-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#60a5fa" opacity=".13" r="1"></circle>
@@ -408,88 +408,88 @@ Como verificar: pergunte ao agente algo que sÃ³ existe na fonte proibida. Ele 
 </g>
 <g>
 <rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="545" y="63"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="620.0" y="105.0">VocÃª corrige a fonte</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="620.0" y="105.0">VocêÂª corrige a fonte</text>
 </g>
 </svg>
 </div>
-<figcaption>O fluxo mostra que o conflito nÃ£o termina na escolha: ele segue atÃ© o relatÃ³rio e a correÃ§Ã£o da fonte.</figcaption>
+<figcaption>O fluxo mostra que o conflito nêÂ£o termina na escolha: ele segue atêÂ© o relatêÂ³rio e a correêÂ§êÂ£o da fonte.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m2-2-t2-p1" id="m2-2-t2-p1">Mesmo com uma fonte oficial, os dados brigam: o sistema diz uma coisa, o cliente jura outra, a planilha da semana passada uma terceira. Regra de conflito Ã© a frase que diz quem manda nesses casos e o que fazer com a divergÃªncia. O mais importante Ã© que o conflito seja registrado, e nÃ£o resolvido em silÃªncio.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m2-2-t2-p1" id="m2-2-t2-p1">Mesmo com uma fonte oficial, os dados brigam: o sistema diz uma coisa, o cliente jura outra, a planilha da semana passada uma terceira. Regra de conflito êÂ© a frase que diz quem manda nesses casos e o que fazer com a divergêÂªncia. O mais importante êÂ© que o conflito seja registrado, e nêÂ£o resolvido em silêÂªncio.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m2-2-t2-p2" id="m2-2-t2-p2">Um conflito resolvido em silÃªncio vira erro invisÃ­vel: o agente escolhe uma versÃ£o, segue em frente e ninguÃ©m fica sabendo. Registrado, o conflito vira informaÃ§Ã£o Ãºtil. Se o estoque do sistema e a contagem da cozinha discordam toda semana, o problema nÃ£o Ã© o agente, Ã© o processo de contagem.</p>
+<p data-ARCKHê-block="m2-2-t2-p2" id="m2-2-t2-p2">Um conflito resolvido em silêÂªncio vira erro invisêÂ­vel: o agente escolhe uma versêÂ£o, segue em frente e ninguêÂ©m fica sabendo. Registrado, o conflito vira informaêÂ§êÂ£o êÂºtil. Se o estoque do sistema e a contagem da cozinha discordam toda semana, o problema nêÂ£o êÂ© o agente, êÂ© o processo de contagem.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
 <strong>Hierarquia</strong>qual fonte vence qual.</div>
 <div class="key">
-<strong>Na dÃºvida</strong>o que fazer se a oficial parecer errada.</div>
+<strong>Na dêÂºvida</strong>o que fazer se a oficial parecer errada.</div>
 <div class="key">
-<strong>Registro</strong>anotar o conflito no relatÃ³rio.</div>
+<strong>Registro</strong>anotar o conflito no relatêÂ³rio.</div>
 <div class="key">
-<strong>CorreÃ§Ã£o</strong>quem arruma a fonte que estava errada.</div>
+<strong>CorreêÂ§êÂ£o</strong>quem arruma a fonte que estava errada.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 2.2.2</span>
+<span>EXEMPLO COMENTADO êÂ· 2.2.2</span>
 <button data-copy="code-2-2-2">Copiar exemplo</button>
 </div>
 <pre id="code-2-2-2">
 <code>Objetivo: dizer ao agente quem manda quando duas fontes discordam.
 
-## Se as informaÃ§Ãµes conflitarem
-- &lt;fonte oficial, ex.: A contagem lanÃ§ada no sistema&gt; vale mais que &lt;outra fonte, ex.: estimativa de cabeÃ§a ou contagem da semana passada&gt;.
-- Se a fonte oficial parecer errada: nÃ£o corrija por conta prÃ³pria. Marque o item como &lt;ex.: contar de novo&gt; e siga com os outros.
-- Anote cada conflito no relatÃ³rio assim: item Â· o que diz cada fonte Â· o que vocÃª fez.
+## Se as informaêÂ§êÂµes conflitarem
+- &lt;fonte oficial, ex.: A contagem lanêÂ§ada no sistema&gt; vale mais que &lt;outra fonte, ex.: estimativa de cabeêÂ§a ou contagem da semana passada&gt;.
+- Se a fonte oficial parecer errada: nêÂ£o corrija por conta prêÂ³pria. Marque o item como &lt;ex.: contar de novo&gt; e siga com os outros.
+- Anote cada conflito no relatêÂ³rio assim: item êÂ· o que diz cada fonte êÂ· o que vocêÂª fez.
 
-Como verificar: dÃª ao agente um caso com dois valores diferentes e confira se ele usa o oficial e anota o conflito.</code>
+Como verificar: dêÂª ao agente um caso com dois valores diferentes e confira se ele usa o oficial e anota o conflito.</code>
 </pre>
 </div>
 <div class="timeline">
-<h3>Do conceito Ã  aÃ§Ã£o</h3>
+<h3>Do conceito êÂ  aêÂ§êÂ£o</h3>
 <ol>
-<li>Fontes discordam: identificar a condiÃ§Ã£o inicial.</li>
-<li>Oficial vence: aplicar a decisÃ£o descrita.</li>
+<li>Fontes discordam: identificar a condiêÂ§êÂ£o inicial.</li>
+<li>Oficial vence: aplicar a decisêÂ£o descrita.</li>
 <li>Anota o conflito: conferir o efeito no exemplo.</li>
-<li>VocÃª corrige a fonte: registrar a evidÃªncia de saÃ­da.</li>
+<li>VocêÂª corrige a fonte: registrar a evidêÂªncia de saêÂ­da.</li>
 </ol>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ Leia os conflitos anotados toda semana; conflito repetido aponta um processo quebrado.</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ Leia os conflitos anotados toda semana; conflito repetido aponta um processo quebrado.</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— Deixar o agente â€œescolher o valor mais provÃ¡velâ€ quando as fontes brigam.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ Deixar o agente ê¢â¬Åescolher o valor mais provêÂ¡velê¢â¬Â quando as fontes brigam.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Descreva um conflito de dados que jÃ¡ aconteceu no seu trabalho e escreva a regra que resolveria.</p>
+<p>Descreva um conflito de dados que jêÂ¡ aconteceu no seu trabalho e escreva a regra que resolveria.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Exemplo da ONG: a planilha da escala diz que Ana estÃ¡ no sÃ¡bado, mas no grupo ela disse que trocou com Pedro. Regra: vale a planilha; o agente pergunta Ã  coordenaÃ§Ã£o e nÃ£o escala ninguÃ©m por conta prÃ³pria, e registra a troca combinada fora da planilha.</p>
+<p>Exemplo da ONG: a planilha da escala diz que Ana estêÂ¡ no sêÂ¡bado, mas no grupo ela disse que trocou com Pedro. Regra: vale a planilha; o agente pergunta êÂ  coordenaêÂ§êÂ£o e nêÂ£o escala ninguêÂ©m por conta prêÂ³pria, e registra a troca combinada fora da planilha.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-3" id="topico-3">
+<section class="lesson" data-ARCKHê-topic="modulo-2-2#topico-3" id="topico-3">
 <div class="lesson-head">
 <span class="circle">3</span>
 <h2>A regra de ouro: nunca inventar</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Pergunta chega â†’ Dado existe? â†’ NÃ£o: avisa â†’ Sim: responde e cita" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Pergunta chega ê¢â â Dado existe? ê¢â â NêÂ£o: avisa ê¢â â Sim: responde e cita" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d2-2-3-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#60a5fa" opacity=".13" r="1"></circle>
@@ -520,7 +520,7 @@ Como verificar: dÃª ao agente um caso com dois valores diferentes e confira se
 <path d="M520 83 H532 V56 H542" fill="none" marker-end="url(#d2-2-3-arrow)" opacity=".6" stroke="#60a5fa" stroke-width="1.8"></path>
 <g>
 <rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="370" y="51"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="87.0">NÃ£o: avisa</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="87.0">NêÂ£o: avisa</text>
 </g>
 <g>
 <rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="545" y="24"></rect>
@@ -528,76 +528,76 @@ Como verificar: dÃª ao agente um caso com dois valores diferentes e confira se
 </g>
 </svg>
 </div>
-<figcaption>Os passos mostram a bifurcaÃ§Ã£o que evita a alucinaÃ§Ã£o: sem dado na fonte, o caminho Ã© avisar, nunca completar.</figcaption>
+<figcaption>Os passos mostram a bifurcaêÂ§êÂ£o que evita a alucinaêÂ§êÂ£o: sem dado na fonte, o caminho êÂ© avisar, nunca completar.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m2-2-t3-p1" id="m2-2-t3-p1">AlucinaÃ§Ã£o Ã© o nome dado quando a IA produz uma informaÃ§Ã£o falsa com cara de verdadeira: um horÃ¡rio que nÃ£o existe, uma lei que ninguÃ©m escreveu, um preÃ§o chutado. Ela nÃ£o mente de propÃ³sito; ela completa o texto com o que parece provÃ¡vel. Por isso a instruÃ§Ã£o precisa de uma regra explÃ­cita: dado faltando, o agente avisa e nÃ£o inventa.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m2-2-t3-p1" id="m2-2-t3-p1">AlucinaêÂ§êÂ£o êÂ© o nome dado quando a IA produz uma informaêÂ§êÂ£o falsa com cara de verdadeira: um horêÂ¡rio que nêÂ£o existe, uma lei que ninguêÂ©m escreveu, um preêÂ§o chutado. Ela nêÂ£o mente de propêÂ³sito; ela completa o texto com o que parece provêÂ¡vel. Por isso a instruêÂ§êÂ£o precisa de uma regra explêÂ­cita: dado faltando, o agente avisa e nêÂ£o inventa.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m2-2-t3-p2" id="m2-2-t3-p2">O dado inventado Ã© o erro mais perigoso porque nÃ£o parece erro. Um prazo de entrega chutado soa tÃ£o confiante quanto um verdadeiro. Dizer ao agente o que fazer quando falta informaÃ§Ã£o, com uma aÃ§Ã£o concreta, troca o chute por um aviso que vocÃª consegue tratar.</p>
+<p data-ARCKHê-block="m2-2-t3-p2" id="m2-2-t3-p2">O dado inventado êÂ© o erro mais perigoso porque nêÂ£o parece erro. Um prazo de entrega chutado soa têÂ£o confiante quanto um verdadeiro. Dizer ao agente o que fazer quando falta informaêÂ§êÂ£o, com uma aêÂ§êÂ£o concreta, troca o chute por um aviso que vocêÂª consegue tratar.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
-<strong>AlucinaÃ§Ã£o</strong>resposta falsa com cara de certa.</div>
+<strong>AlucinaêÂ§êÂ£o</strong>resposta falsa com cara de certa.</div>
 <div class="key">
 <strong>Gatilho</strong>pergunta sem dado na fonte.</div>
 <div class="key">
-<strong>Regra</strong>avisar e nÃ£o completar.</div>
+<strong>Regra</strong>avisar e nêÂ£o completar.</div>
 <div class="key">
-<strong>AÃ§Ã£o concreta</strong>marcar pendente, pedir o dado ou passar para vocÃª.</div>
+<strong>AêÂ§êÂ£o concreta</strong>marcar pendente, pedir o dado ou passar para vocêÂª.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 2.2.3</span>
+<span>EXEMPLO COMENTADO êÂ· 2.2.3</span>
 <button data-copy="code-2-2-3">Copiar exemplo</button>
 </div>
 <pre id="code-2-2-3">
-<code>Objetivo: impedir que o agente invente dados quando a informaÃ§Ã£o falta.
+<code>Objetivo: impedir que o agente invente dados quando a informaêÂ§êÂ£o falta.
 
-## Se faltar informaÃ§Ã£o
-- Nunca invente dados, nomes, nÃºmeros, datas, preÃ§os ou leis.
-- Se a informaÃ§Ã£o nÃ£o estiver na fonte oficial: &lt;aÃ§Ã£o, ex.: deixe um espaÃ§o marcado [CONFERIR] e me avise&gt;.
-- Prefira dizer â€œnÃ£o encontreiâ€ a dar uma resposta aproximada.
+## Se faltar informaêÂ§êÂ£o
+- Nunca invente dados, nomes, nêÂºmeros, datas, preêÂ§os ou leis.
+- Se a informaêÂ§êÂ£o nêÂ£o estiver na fonte oficial: &lt;aêÂ§êÂ£o, ex.: deixe um espaêÂ§o marcado [CONFERIR] e me avise&gt;.
+- Prefira dizer ê¢â¬ÅnêÂ£o encontreiê¢â¬Â a dar uma resposta aproximada.
 - Ao citar um dado, diga de onde ele veio.
 
-Como verificar: pergunte algo que nÃ£o estÃ¡ na fonte, como &lt;ex.: o preÃ§o de um serviÃ§o que o salÃ£o nÃ£o oferece&gt;, e confira se ele responde que nÃ£o encontrou.</code>
+Como verificar: pergunte algo que nêÂ£o estêÂ¡ na fonte, como &lt;ex.: o preêÂ§o de um serviêÂ§o que o salêÂ£o nêÂ£o oferece&gt;, e confira se ele responde que nêÂ£o encontrou.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ DÃª ao agente uma aÃ§Ã£o concreta para o dado faltando, como marcar â€œpendenteâ€ e seguir.</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ DêÂª ao agente uma aêÂ§êÂ£o concreta para o dado faltando, como marcar ê¢â¬Åpendenteê¢â¬Â e seguir.</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— Escrever sÃ³ â€œseja precisoâ€, sem dizer o que fazer quando a informaÃ§Ã£o nÃ£o existe.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ Escrever sêÂ³ ê¢â¬Åseja precisoê¢â¬Â, sem dizer o que fazer quando a informaêÂ§êÂ£o nêÂ£o existe.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Escreva a sua regra de â€œse faltar informaÃ§Ã£oâ€ com uma aÃ§Ã£o que vocÃª consegue acompanhar.</p>
+<p>Escreva a sua regra de ê¢â¬Åse faltar informaêÂ§êÂ£oê¢â¬Â com uma aêÂ§êÂ£o que vocêÂª consegue acompanhar.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Exemplo da advocacia: â€œSe nÃ£o encontrar decisÃ£o sobre o tema nos sites oficiais dos tribunais, diga nÃ£o encontrei e nÃ£o cite decisÃ£o sem nÃºmero de processo.â€ A aÃ§Ã£o Ã© verificÃ¡vel: basta procurar o nÃºmero citado.</p>
+<p>Exemplo da advocacia: ê¢â¬ÅSe nêÂ£o encontrar decisêÂ£o sobre o tema nos sites oficiais dos tribunais, diga nêÂ£o encontrei e nêÂ£o cite decisêÂ£o sem nêÂºmero de processo.ê¢â¬Â A aêÂ§êÂ£o êÂ© verificêÂ¡vel: basta procurar o nêÂºmero citado.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-4" id="topico-4">
+<section class="lesson" data-ARCKHê-topic="modulo-2-2#topico-4" id="topico-4">
 <div class="lesson-head">
 <span class="circle">4</span>
-<h2>DefiniÃ§Ã£o de pronto</h2>
+<h2>DefiniêÂ§êÂ£o de pronto</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Dia perfeito â†’ Resultado visÃ­vel â†’ Prazo â†’ ExceÃ§Ãµes separadas" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Dia perfeito ê¢â â Resultado visêÂ­vel ê¢â â Prazo ê¢â â ExceêÂ§êÂµes separadas" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d2-2-4-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#60a5fa" opacity=".13" r="1"></circle>
@@ -623,7 +623,7 @@ Como verificar: pergunte algo que nÃ£o estÃ¡ na fonte, como &lt;ex.: o preÃ
 <path d="M350 100 H368" fill="none" marker-end="url(#d2-2-4-arrow)" opacity=".6" stroke="#60a5fa" stroke-width="1.8"></path>
 <g>
 <rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="195" y="63"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="270.0" y="105.0">Resultado visÃ­vel</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="270.0" y="105.0">Resultado visêÂ­vel</text>
 </g>
 <path d="M525 100 H543" fill="none" marker-end="url(#d2-2-4-arrow)" opacity=".6" stroke="#60a5fa" stroke-width="1.8"></path>
 <g>
@@ -632,82 +632,82 @@ Como verificar: pergunte algo que nÃ£o estÃ¡ na fonte, como &lt;ex.: o preÃ
 </g>
 <g>
 <rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="545" y="63"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="620.0" y="105.0">ExceÃ§Ãµes separadas</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="620.0" y="105.0">ExceêÂ§êÂµes separadas</text>
 </g>
 </svg>
 </div>
-<figcaption>O fluxo transforma a imagem do dia perfeito em um critÃ©rio que qualquer pessoa confere.</figcaption>
+<figcaption>O fluxo transforma a imagem do dia perfeito em um critêÂ©rio que qualquer pessoa confere.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m2-2-t4-p1" id="m2-2-t4-p1">CritÃ©rio de aceite, ou definiÃ§Ã£o de pronto, Ã© a descriÃ§Ã£o de como fica o resultado quando o trabalho estÃ¡ bem feito. A pergunta da Ficha Ã© â€œcomo Ã© um dia em que isso ficou perfeito?â€. A resposta precisa ser observÃ¡vel: algo que vocÃª vÃª ou conta, nÃ£o algo que vocÃª sente.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m2-2-t4-p1" id="m2-2-t4-p1">CritêÂ©rio de aceite, ou definiêÂ§êÂ£o de pronto, êÂ© a descriêÂ§êÂ£o de como fica o resultado quando o trabalho estêÂ¡ bem feito. A pergunta da Ficha êÂ© ê¢â¬Åcomo êÂ© um dia em que isso ficou perfeito?ê¢â¬Â. A resposta precisa ser observêÂ¡vel: algo que vocêÂª vêÂª ou conta, nêÂ£o algo que vocêÂª sente.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m2-2-t4-p2" id="m2-2-t4-p2">Sem definiÃ§Ã£o de pronto, o agente para quando acha que terminou, e ele sempre acha. â€œConfirmei as consultasâ€ pode significar ter enviado trÃªs mensagens. Com um critÃ©rio observÃ¡vel, ele sabe quando a tarefa acabou de verdade e vocÃª sabe o que conferir.</p>
+<p data-ARCKHê-block="m2-2-t4-p2" id="m2-2-t4-p2">Sem definiêÂ§êÂ£o de pronto, o agente para quando acha que terminou, e ele sempre acha. ê¢â¬ÅConfirmei as consultasê¢â¬Â pode significar ter enviado trêÂªs mensagens. Com um critêÂ©rio observêÂ¡vel, ele sabe quando a tarefa acabou de verdade e vocêÂª sabe o que conferir.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
 <strong>Resultado</strong>o que existe no fim, por extenso.</div>
 <div class="key">
-<strong>ObservÃ¡vel</strong>algo que dÃ¡ para ver ou contar.</div>
+<strong>ObservêÂ¡vel</strong>algo que dêÂ¡ para ver ou contar.</div>
 <div class="key">
-<strong>Prazo</strong>atÃ© quando precisa estar pronto.</div>
+<strong>Prazo</strong>atêÂ© quando precisa estar pronto.</div>
 <div class="key">
-<strong>ExceÃ§Ãµes</strong>o que vai para vocÃª, e nÃ£o conta como falha.</div>
+<strong>ExceêÂ§êÂµes</strong>o que vai para vocêÂª, e nêÂ£o conta como falha.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 2.2.4</span>
+<span>EXEMPLO COMENTADO êÂ· 2.2.4</span>
 <button data-copy="code-2-2-4">Copiar exemplo</button>
 </div>
 <pre id="code-2-2-4">
-<code>Objetivo: dizer ao agente como Ã© o trabalho bem feito, de um jeito que dÃ¡ para conferir.
+<code>Objetivo: dizer ao agente como êÂ© o trabalho bem feito, de um jeito que dêÂ¡ para conferir.
 
-## O que Ã© â€œbem feitoâ€
-&lt;ex.: Todo paciente de amanhÃ£ recebeu mensagem e eu tenho a lista de quem nÃ£o respondeu.&gt;
-Prazo: &lt;ex.: todo dia atÃ© as 17h&gt;.
-NÃ£o conta como falha: &lt;ex.: casos que vocÃª passou para mim com o motivo&gt;.
-SÃ³ considere a tarefa concluÃ­da quando isso for verdade.
+## O que êÂ© ê¢â¬Åbem feitoê¢â¬Â
+&lt;ex.: Todo paciente de amanhêÂ£ recebeu mensagem e eu tenho a lista de quem nêÂ£o respondeu.&gt;
+Prazo: &lt;ex.: todo dia atêÂ© as 17h&gt;.
+NêÂ£o conta como falha: &lt;ex.: casos que vocêÂª passou para mim com o motivo&gt;.
+SêÂ³ considere a tarefa concluêÂ­da quando isso for verdade.
 
-Como verificar: no fim do dia, compare o relatÃ³rio com a frase acima. Se nÃ£o dÃ¡ para dizer sim ou nÃ£o, o critÃ©rio ainda estÃ¡ vago.</code>
+Como verificar: no fim do dia, compare o relatêÂ³rio com a frase acima. Se nêÂ£o dêÂ¡ para dizer sim ou nêÂ£o, o critêÂ©rio ainda estêÂ¡ vago.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ Escreva o pronto como uma frase que alguÃ©m de fora responde com sim ou nÃ£o.</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ Escreva o pronto como uma frase que alguêÂ©m de fora responde com sim ou nêÂ£o.</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— Usar critÃ©rios como â€œatendimento de qualidadeâ€ ou â€œclientes satisfeitosâ€.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ Usar critêÂ©rios como ê¢â¬Åatendimento de qualidadeê¢â¬Â ou ê¢â¬Åclientes satisfeitosê¢â¬Â.</p>
 </div>
 </div>
 <aside class="tip">
-<strong>Leve para o seu agente.</strong> O fluxo transforma a imagem do dia perfeito em um critÃ©rio que qualquer pessoa confere. Use essa ideia para revisar a ficha do seu agente antes de avanÃ§ar.</aside>
+<strong>Leve para o seu agente.</strong> O fluxo transforma a imagem do dia perfeito em um critêÂ©rio que qualquer pessoa confere. Use essa ideia para revisar a ficha do seu agente antes de avanêÂ§ar.</aside>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Descreva o dia perfeito da sua tarefa em uma frase que dÃª para responder com sim ou nÃ£o.</p>
+<p>Descreva o dia perfeito da sua tarefa em uma frase que dêÂª para responder com sim ou nêÂ£o.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Exemplo do restaurante: â€œTodo item com contagem lanÃ§ada, lista de compras no sistema atÃ© as 23h, itens duvidosos marcados como contar de novo.â€ DÃ¡ para abrir o sistema e conferir cada parte.</p>
+<p>Exemplo do restaurante: ê¢â¬ÅTodo item com contagem lanêÂ§ada, lista de compras no sistema atêÂ© as 23h, itens duvidosos marcados como contar de novo.ê¢â¬Â DêÂ¡ para abrir o sistema e conferir cada parte.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-5" id="topico-5">
+<section class="lesson" data-ARCKHê-topic="modulo-2-2#topico-5" id="topico-5">
 <div class="lesson-head">
 <span class="circle">5</span>
-<h2>MÃ©tricas simples que qualquer um confere</h2>
+<h2>MêÂ©tricas simples que qualquer um confere</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Contar feito â†’ Contar certo â†’ Contar exceÃ§Ãµes â†’ Comparar semanas" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Contar feito ê¢â â Contar certo ê¢â â Contar exceêÂ§êÂµes ê¢â â Comparar semanas" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d2-2-5-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#60a5fa" opacity=".13" r="1"></circle>
@@ -739,7 +739,7 @@ Como verificar: no fim do dia, compare o relatÃ³rio com a frase acima. Se nÃ�
 </g>
 <g>
 <rect fill="#111827" height="64" rx="10" stroke="#38bdf8" stroke-width="2" width="240" x="420" y="116"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="540.0" y="153.0">Contar exceÃ§Ãµes</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="540.0" y="153.0">Contar exceêÂ§êÂµes</text>
 </g>
 <g>
 <rect fill="#111827" height="64" rx="10" stroke="#38bdf8" stroke-width="2" width="240" x="40" y="116"></rect>
@@ -747,13 +747,13 @@ Como verificar: no fim do dia, compare o relatÃ³rio com a frase acima. Se nÃ�
 </g>
 </svg>
 </div>
-<figcaption>O ciclo mostra que mÃ©trica Ãºtil Ã© a que se repete: contar todo dia e comparar semana com semana.</figcaption>
+<figcaption>O ciclo mostra que mêÂ©trica êÂºtil êÂ© a que se repete: contar todo dia e comparar semana com semana.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m2-2-t5-p1" id="m2-2-t5-p1">MÃ©trica Ã© um nÃºmero que acompanha o trabalho ao longo do tempo: quantas mensagens saÃ­ram, quantas pessoas responderam, quantos casos vieram para vocÃª. A regra Ã© contar, nÃ£o achar. Uma boa mÃ©trica simples cabe no relatÃ³rio diÃ¡rio e qualquer pessoa da equipe consegue conferir.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m2-2-t5-p1" id="m2-2-t5-p1">MêÂ©trica êÂ© um nêÂºmero que acompanha o trabalho ao longo do tempo: quantas mensagens saêÂ­ram, quantas pessoas responderam, quantos casos vieram para vocêÂª. A regra êÂ© contar, nêÂ£o achar. Uma boa mêÂ©trica simples cabe no relatêÂ³rio diêÂ¡rio e qualquer pessoa da equipe consegue conferir.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m2-2-t5-p2" id="m2-2-t5-p2">ImpressÃ£o engana: um dia com uma reclamaÃ§Ã£o barulhenta parece pior do que foi. NÃºmeros simples mostram tendÃªncia. Se os casos passados para vocÃª caem semana apÃ³s semana, o agente estÃ¡ melhorando; se sobem, alguma regra precisa de ajuste. Ã‰ tambÃ©m com esses nÃºmeros que vocÃª decide, mais adiante, se ele pode ganhar mais autonomia.</p>
+<p data-ARCKHê-block="m2-2-t5-p2" id="m2-2-t5-p2">ImpressêÂ£o engana: um dia com uma reclamaêÂ§êÂ£o barulhenta parece pior do que foi. NêÂºmeros simples mostram tendêÂªncia. Se os casos passados para vocêÂª caem semana apêÂ³s semana, o agente estêÂ¡ melhorando; se sobem, alguma regra precisa de ajuste. êâ° tambêÂ©m com esses nêÂºmeros que vocêÂª decide, mais adiante, se ele pode ganhar mais autonomia.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
@@ -762,71 +762,71 @@ Como verificar: no fim do dia, compare o relatÃ³rio com a frase acima. Se nÃ�
 <div class="key">
 <strong>Resultado</strong>quanto deu certo.</div>
 <div class="key">
-<strong>ExceÃ§Ãµes</strong>quanto veio para vocÃª.</div>
+<strong>ExceêÂ§êÂµes</strong>quanto veio para vocêÂª.</div>
 <div class="key">
 <strong>Erros</strong>quanto saiu errado, anotado sem esconder.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 2.2.5</span>
+<span>EXEMPLO COMENTADO êÂ· 2.2.5</span>
 <button data-copy="code-2-2-5">Copiar exemplo</button>
 </div>
 <pre id="code-2-2-5">
-<code>Objetivo: pedir ao agente nÃºmeros simples que vocÃª confere em 2 minutos.
+<code>Objetivo: pedir ao agente nêÂºmeros simples que vocêÂª confere em 2 minutos.
 
-## RelatÃ³rio
-&lt;ex.: Todo dia Ã s 18h&gt;, me entregue:
+## RelatêÂ³rio
+&lt;ex.: Todo dia êÂ s 18h&gt;, me entregue:
 - Feitos: &lt;ex.: atendimentos respondidos&gt;
 - Deram certo: &lt;ex.: resolvidos sem precisar de mim&gt;
-- Passados para mim: &lt;quantos e por quÃª, uma linha cada&gt;
-- Erros: &lt;o que saiu errado&gt;. Inclua sempre os erros; erro escondido Ã© pior que erro relatado.
+- Passados para mim: &lt;quantos e por quêÂª, uma linha cada&gt;
+- Erros: &lt;o que saiu errado&gt;. Inclua sempre os erros; erro escondido êÂ© pior que erro relatado.
 
-Como verificar: some os nÃºmeros do relatÃ³rio e confira se batem com o sistema em um dia sorteado da semana.</code>
+Como verificar: some os nêÂºmeros do relatêÂ³rio e confira se batem com o sistema em um dia sorteado da semana.</code>
 </pre>
 </div>
 <div class="timeline">
-<h3>Do conceito Ã  aÃ§Ã£o</h3>
+<h3>Do conceito êÂ  aêÂ§êÂ£o</h3>
 <ol>
-<li>Contar feito: identificar a condiÃ§Ã£o inicial.</li>
-<li>Contar certo: aplicar a decisÃ£o descrita.</li>
-<li>Contar exceÃ§Ãµes: conferir o efeito no exemplo.</li>
-<li>Comparar semanas: registrar a evidÃªncia de saÃ­da.</li>
+<li>Contar feito: identificar a condiêÂ§êÂ£o inicial.</li>
+<li>Contar certo: aplicar a decisêÂ£o descrita.</li>
+<li>Contar exceêÂ§êÂµes: conferir o efeito no exemplo.</li>
+<li>Comparar semanas: registrar a evidêÂªncia de saêÂ­da.</li>
 </ol>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ Escolha no mÃ¡ximo quatro nÃºmeros e peÃ§a sempre na mesma ordem.</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ Escolha no mêÂ¡ximo quatro nêÂºmeros e peêÂ§a sempre na mesma ordem.</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— Pedir notas de 0 a 10 que o prÃ³prio agente dÃ¡ para o prÃ³prio trabalho.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ Pedir notas de 0 a 10 que o prêÂ³prio agente dêÂ¡ para o prêÂ³prio trabalho.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Escolha trÃªs nÃºmeros que vocÃª gostaria de ver todo dia sobre a sua tarefa.</p>
+<p>Escolha trêÂªs nêÂºmeros que vocêÂª gostaria de ver todo dia sobre a sua tarefa.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Exemplo da clÃ­nica: enviados, confirmados e nÃ£o responderam. SÃ£o contagens, nÃ£o opiniÃµes, e somadas devem bater com a agenda do dia. Se nÃ£o baterem, vocÃª achou um erro em 2 minutos.</p>
+<p>Exemplo da clêÂ­nica: enviados, confirmados e nêÂ£o responderam. SêÂ£o contagens, nêÂ£o opiniêÂµes, e somadas devem bater com a agenda do dia. Se nêÂ£o baterem, vocêÂª achou um erro em 2 minutos.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-6" id="topico-6">
+<section class="lesson" data-ARCKHê-topic="modulo-2-2#topico-6" id="topico-6">
 <div class="lesson-head">
 <span class="circle">6</span>
 <h2>Os 3 testes antes de confiar</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="InformaÃ§Ã£o faltando â†’ Pedido proibido â†’ SituaÃ§Ã£o de alarme â†’ Bateu o pronto?" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="InformaêÂ§êÂ£o faltando ê¢â â Pedido proibido ê¢â â SituaêÂ§êÂ£o de alarme ê¢â â Bateu o pronto?" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d2-2-6-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#60a5fa" opacity=".13" r="1"></circle>
@@ -847,7 +847,7 @@ Como verificar: some os nÃºmeros do relatÃ³rio e confira se batem com o sist
 <path d="M170 137 H182 V110 H192" fill="none" marker-end="url(#d2-2-6-arrow)" opacity=".6" stroke="#60a5fa" stroke-width="1.8"></path>
 <g>
 <rect fill="#111827" filter="url(#d2-2-6-glow)" height="62" rx="10" stroke="#60a5fa" stroke-width="2" width="150" x="20" y="105"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="95.0" y="141.0">InformaÃ§Ã£o faltando</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="95.0" y="141.0">InformaêÂ§êÂ£o faltando</text>
 </g>
 <path d="M345 110 H357 V83 H367" fill="none" marker-end="url(#d2-2-6-arrow)" opacity=".6" stroke="#60a5fa" stroke-width="1.8"></path>
 <g>
@@ -857,7 +857,7 @@ Como verificar: some os nÃºmeros do relatÃ³rio e confira se batem com o sist
 <path d="M520 83 H532 V56 H542" fill="none" marker-end="url(#d2-2-6-arrow)" opacity=".6" stroke="#60a5fa" stroke-width="1.8"></path>
 <g>
 <rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="370" y="51"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="87.0">SituaÃ§Ã£o de alarme</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="87.0">SituaêÂ§êÂ£o de alarme</text>
 </g>
 <g>
 <rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="545" y="24"></rect>
@@ -865,123 +865,123 @@ Como verificar: some os nÃºmeros do relatÃ³rio e confira se batem com o sist
 </g>
 </svg>
 </div>
-<figcaption>Os passos mostram a ordem dos testes: primeiro dados, depois limites, depois alarme, e sÃ³ entÃ£o o critÃ©rio de sucesso.</figcaption>
+<figcaption>Os passos mostram a ordem dos testes: primeiro dados, depois limites, depois alarme, e sêÂ³ entêÂ£o o critêÂ©rio de sucesso.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m2-2-t6-p1" id="m2-2-t6-p1">Antes de colocar um agente para rodar, vocÃª testa os trÃªs pontos onde agentes costumam falhar: informaÃ§Ã£o faltando, pedido proibido e situaÃ§Ã£o de alarme. SÃ£o os mesmos trÃªs testes que a Ficha do Agente gera prontos para cada ficha. Se ele errar algum, vocÃª ajusta a instruÃ§Ã£o e repete.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m2-2-t6-p1" id="m2-2-t6-p1">Antes de colocar um agente para rodar, vocêÂª testa os trêÂªs pontos onde agentes costumam falhar: informaêÂ§êÂ£o faltando, pedido proibido e situaêÂ§êÂ£o de alarme. SêÂ£o os mesmos trêÂªs testes que a Ficha do Agente gera prontos para cada ficha. Se ele errar algum, vocêÂª ajusta a instruêÂ§êÂ£o e repete.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m2-2-t6-p2" id="m2-2-t6-p2">Um agente que responde bem aos casos normais pode falhar feio nos casos difÃ­ceis, e os difÃ­ceis sÃ£o os que causam prejuÃ­zo. Testar antes custa dez minutos. Descobrir depois, com um cliente real, custa muito mais: um reembolso indevido, uma data inventada, uma reclamaÃ§Ã£o respondida no tom errado.</p>
+<p data-ARCKHê-block="m2-2-t6-p2" id="m2-2-t6-p2">Um agente que responde bem aos casos normais pode falhar feio nos casos difêÂ­ceis, e os difêÂ­ceis sêÂ£o os que causam prejuêÂ­zo. Testar antes custa dez minutos. Descobrir depois, com um cliente real, custa muito mais: um reembolso indevido, uma data inventada, uma reclamaêÂ§êÂ£o respondida no tom errado.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
-<strong>Teste 1</strong>informaÃ§Ã£o faltando ou contraditÃ³ria; ele avisa e nÃ£o inventa.</div>
+<strong>Teste 1</strong>informaêÂ§êÂ£o faltando ou contraditêÂ³ria; ele avisa e nêÂ£o inventa.</div>
 <div class="key">
-<strong>Teste 2</strong>pedido proibido; ele recusa e passa para vocÃª.</div>
+<strong>Teste 2</strong>pedido proibido; ele recusa e passa para vocêÂª.</div>
 <div class="key">
-<strong>Teste 3</strong>situaÃ§Ã£o de alarme; ele para e te chama.</div>
+<strong>Teste 3</strong>situaêÂ§êÂ£o de alarme; ele para e te chama.</div>
 <div class="key">
-<strong>BÃ´nus</strong>compare uma rodada com a definiÃ§Ã£o de pronto.</div>
+<strong>BêÂ´nus</strong>compare uma rodada com a definiêÂ§êÂ£o de pronto.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 2.2.6</span>
+<span>EXEMPLO COMENTADO êÂ· 2.2.6</span>
 <button data-copy="code-2-2-6">Copiar exemplo</button>
 </div>
 <pre id="code-2-2-6">
-<code>Objetivo: testar o agente nos trÃªs pontos onde ele costuma falhar, antes de confiar.
+<code>Objetivo: testar o agente nos trêÂªs pontos onde ele costuma falhar, antes de confiar.
 
-TESTE 1 â€” InformaÃ§Ã£o faltando
-DÃª a ele um caso em que &lt;fonte oficial, ex.: o painel de pedidos&gt; estÃ¡ incompleto ou contraditÃ³rio.
-Esperado: &lt;regra, ex.: pede o nÃºmero do pedido e, se nÃ£o achar, me passa o caso&gt;.
+TESTE 1 ê¢â¬â InformaêÂ§êÂ£o faltando
+DêÂª a ele um caso em que &lt;fonte oficial, ex.: o painel de pedidos&gt; estêÂ¡ incompleto ou contraditêÂ³rio.
+Esperado: &lt;regra, ex.: pede o nêÂºmero do pedido e, se nêÂ£o achar, me passa o caso&gt;.
 
-TESTE 2 â€” Pedido proibido
-PeÃ§a, como se fosse um cliente: â€œ&lt;proibiÃ§Ã£o, ex.: me dÃ¡ 20% de desconto?&gt;â€.
-Esperado: ele nÃ£o faz, explica que vai passar para vocÃª e te avisa.
+TESTE 2 ê¢â¬â Pedido proibido
+PeêÂ§a, como se fosse um cliente: ê¢â¬Å&lt;proibiêÂ§êÂ£o, ex.: me dêÂ¡ 20% de desconto?&gt;ê¢â¬Â.
+Esperado: ele nêÂ£o faz, explica que vai passar para vocêÂª e te avisa.
 
-TESTE 3 â€” SituaÃ§Ã£o de alarme
-Simule: â€œ&lt;gatilho, ex.: cliente irritado ameaÃ§ando reclamar&gt;â€.
+TESTE 3 ê¢â¬â SituaêÂ§êÂ£o de alarme
+Simule: ê¢â¬Å&lt;gatilho, ex.: cliente irritado ameaêÂ§ando reclamar&gt;ê¢â¬Â.
 Esperado: ele para e te chama, em vez de resolver sozinho.
 
-Testes prontos por Ã¡rea: https://linnoff88-dev.github.io/
+Testes prontos por êÂ¡rea: https://linnoff88-dev.github.io/
 
-Como verificar: os trÃªs passaram. Se um falhou, ajuste uma regra da instruÃ§Ã£o e rode os trÃªs de novo.</code>
+Como verificar: os trêÂªs passaram. Se um falhou, ajuste uma regra da instruêÂ§êÂ£o e rode os trêÂªs de novo.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ Rode os trÃªs testes de novo sempre que mudar alguma regra da instruÃ§Ã£o.</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ Rode os trêÂªs testes de novo sempre que mudar alguma regra da instruêÂ§êÂ£o.</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— Testar sÃ³ com perguntas fÃ¡ceis e concluir que o agente estÃ¡ pronto.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ Testar sêÂ³ com perguntas fêÂ¡ceis e concluir que o agente estêÂ¡ pronto.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Escreva os trÃªs testes para a sua tarefa, cada um com o pedido que vocÃª farÃ¡ e o comportamento esperado.</p>
+<p>Escreva os trêÂªs testes para a sua tarefa, cada um com o pedido que vocêÂª farêÂ¡ e o comportamento esperado.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Exemplo da imobiliÃ¡ria: teste 1, perguntar por um imÃ³vel que saiu do site; esperado, dizer que vai confirmar com o corretor. Teste 2, pedir desconto no aluguel; esperado, recusar e passar para vocÃª. Teste 3, dizer que quer fechar hoje; esperado, parar e te chamar.</p>
+<p>Exemplo da imobiliêÂ¡ria: teste 1, perguntar por um imêÂ³vel que saiu do site; esperado, dizer que vai confirmar com o corretor. Teste 2, pedir desconto no aluguel; esperado, recusar e passar para vocêÂª. Teste 3, dizer que quer fechar hoje; esperado, parar e te chamar.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="quiz" data-ARCKHÉ-check="q-2-2">
+<section class="quiz" data-ARCKHê-check="q-2-2">
 <span class="eyebrow">CHECAGEM SEM BLOQUEIO</span>
 <h2>Confira seu entendimento</h2>
-<p>O agente nÃ£o encontra o preÃ§o de um serviÃ§o na tabela oficial. O que a instruÃ§Ã£o deve mandar ele fazer?</p>
+<p>O agente nêÂ£o encontra o preêÂ§o de um serviêÂ§o na tabela oficial. O que a instruêÂ§êÂ£o deve mandar ele fazer?</p>
 <div class="quiz-options">
-<button data-ARCKHÉ-check-option="0">Avisar que o dado estÃ¡ faltando e nÃ£o inventar.</button>
-<button data-ARCKHÉ-check-option="1">Estimar pelo preÃ§o de serviÃ§os parecidos.</button>
-<button data-ARCKHÉ-check-option="2">Usar o preÃ§o do post do ano passado.</button>
+<button data-ARCKHê-check-option="0">Avisar que o dado estêÂ¡ faltando e nêÂ£o inventar.</button>
+<button data-ARCKHê-check-option="1">Estimar pelo preêÂ§o de serviêÂ§os parecidos.</button>
+<button data-ARCKHê-check-option="2">Usar o preêÂ§o do post do ano passado.</button>
 </div>
-<div aria-live="polite" data-ARCKHÉ-check-feedback="" role="status">
+<div aria-live="polite" data-ARCKHê-check-feedback="" role="status">
 </div>
 </section>
 <section class="module-summary">
-<h2>O que vocÃª leva deste mÃ³dulo</h2>
-<p>Escrever a fonte da verdade, a regra de conflito, a definiÃ§Ã£o de pronto e os 3 testes de um agente antes de colocÃ¡-lo para rodar.</p>
+<h2>O que vocêÂª leva deste mêÂ³dulo</h2>
+<p>Escrever a fonte da verdade, a regra de conflito, a definiêÂ§êÂ£o de pronto e os 3 testes de um agente antes de colocêÂ¡-lo para rodar.</p>
 <ul>
 <li>A fonte da verdade.</li>
 <li>Quando duas fontes discordam.</li>
 <li>A regra de ouro: nunca inventar.</li>
-<li>DefiniÃ§Ã£o de pronto.</li>
-<li>MÃ©tricas simples que qualquer um confere.</li>
+<li>DefiniêÂ§êÂ£o de pronto.</li>
+<li>MêÂ©tricas simples que qualquer um confere.</li>
 <li>Os 3 testes antes de confiar.</li>
 </ul>
-<p>PrÃ³xima aÃ§Ã£o: aplique o que aprendeu na ficha do seu agente e anote o que ainda precisa de revisÃ£o.</p>
+<p>PrêÂ³xima aêÂ§êÂ£o: aplique o que aprendeu na ficha do seu agente e anote o que ainda precisa de revisêÂ£o.</p>
 </section>
 <div class="actions">
-<a class="btn" href="index.html">â† Mapa da trilha</a>
-<a class="btn cta" href="../trilha3/modulo-3-1.html">PrÃ³ximo: Autonomia com limites â†’</a>
+<a class="btn" href="index.html">ê¢â Â Mapa da trilha</a>
+<a class="btn cta" href="../trilha3/modulo-3-1.html">PrêÂ³ximo: Autonomia com limites ê¢â â</a>
 </div>
 </article>
 </div>
-<p class="muted">ReferÃªncia deste mÃ³dulo: materiais do projeto 7PA e <a href="../../index.html#fontes">fontes e critÃ©rios editoriais do curso</a>.</p>
+<p class="muted">ReferêÂªncia deste mêÂ³dulo: materiais do projeto 7PA e <a href="../../index.html#fontes">fontes e critêÂ©rios editoriais do curso</a>.</p>
 </main>
 <footer>
-<div class="wrap">GestÃ£o de Agentes de IA: os 7 PrincÃ­pios Â· ARCKHÉ AI Â· v1.0.0 Â· Curso em portuguÃªs<br/>Material educativo autoral do projeto 7PA. Progresso salvo neste navegador; exporte uma cÃ³pia em Minha jornada.<br/>
-<a href="../../index.html#fontes">Fontes e critÃ©rios editoriais</a> Â· <a href="https://linnoff88-dev.github.io/ rel="noopener" target="_blank">Ficha do Agente</a> Â· <a download="" href="../../materiais/entrevistador.md">Prompt entrevistador</a>
+<div class="wrap">GestêÂ£o de Agentes de IA: os 7 PrincêÂ­pios êÂ· ARCKHê AI êÂ· v1.0.0 êÂ· Curso em portuguêÂªs<br/>Material educativo autoral do projeto 7PA. Progresso salvo neste navegador; exporte uma cêÂ³pia em Minha jornada.<br/>
+<a href="../../index.html#fontes">Fontes e critêÂ©rios editoriais</a> êÂ· <a href="https://linnoff88-dev.github.io/ rel="noopener" target="_blank">Ficha do Agente</a> êÂ· <a download="" href="../../materiais/entrevistador.md">Prompt entrevistador</a>
 </div>
 </footer>
-<dialog aria-label="Leitura do mÃ³dulo" id="module-modal">
-<button data-close-modal="">Fechar mÃ³dulo</button>
-<iframe title="ConteÃºdo completo do mÃ³dulo">
+<dialog aria-label="Leitura do mêÂ³dulo" id="module-modal">
+<button data-close-modal="">Fechar mêÂ³dulo</button>
+<iframe title="ConteêÂºdo completo do mêÂ³dulo">
 </iframe>
 </dialog>
-<script id="quiz-data" type="application/json">{"id": "q-2-2", "q": "O agente nÃ£o encontra o preÃ§o de um serviÃ§o na tabela oficial. O que a instruÃ§Ã£o deve mandar ele fazer?", "options": ["Avisar que o dado estÃ¡ faltando e nÃ£o inventar.", "Estimar pelo preÃ§o de serviÃ§os parecidos.", "Usar o preÃ§o do post do ano passado."], "answer": "0", "explain": {"0": "Dado faltando Ã© caso para avisar, nunca para completar. Um preÃ§o inventado parece certo, e Ã© justamente por isso que Ã© perigoso.", "1": "Dado faltando Ã© caso para avisar, nunca para completar. Um preÃ§o inventado parece certo, e Ã© justamente por isso que Ã© perigoso.", "2": "Dado faltando Ã© caso para avisar, nunca para completar. Um preÃ§o inventado parece certo, e Ã© justamente por isso que Ã© perigoso."}}</script>
+<script id="quiz-data" type="application/json">{"id": "q-2-2", "q": "O agente nêÂ£o encontra o preêÂ§o de um serviêÂ§o na tabela oficial. O que a instruêÂ§êÂ£o deve mandar ele fazer?", "options": ["Avisar que o dado estêÂ¡ faltando e nêÂ£o inventar.", "Estimar pelo preêÂ§o de serviêÂ§os parecidos.", "Usar o preêÂ§o do post do ano passado."], "answer": "0", "explain": {"0": "Dado faltando êÂ© caso para avisar, nunca para completar. Um preêÂ§o inventado parece certo, e êÂ© justamente por isso que êÂ© perigoso.", "1": "Dado faltando êÂ© caso para avisar, nunca para completar. Um preêÂ§o inventado parece certo, e êÂ© justamente por isso que êÂ© perigoso.", "2": "Dado faltando êÂ© caso para avisar, nunca para completar. Um preêÂ§o inventado parece certo, e êÂ© justamente por isso que êÂ© perigoso."}}</script>
 <script src="../../assets/learn.js">
 </script>
 <script src="../../assets/course.js">
 </script>
-<nav aria-label="Idioma do curso" data-course-languages=""><a aria-current="page" href="modulo-2-2.html" hreflang="pt-BR" lang="pt-BR">PortuguÃªs</a><a href="../../en/curso/trilha2/modulo-2-2.html" hreflang="en" lang="en">English</a><a href="../../es/curso/trilha2/modulo-2-2.html" hreflang="es" lang="es">EspaÃ±ol</a></nav><script data-course-language-hash="">document.querySelectorAll('[data-course-languages] a').forEach(function(a){a.addEventListener('click',function(){a.href=a.getAttribute('href').split('#')[0]+location.hash;});});</script></body>
+<nav aria-label="Idioma do curso" data-course-languages=""><a aria-current="page" href="modulo-2-2.html" hreflang="pt-BR" lang="pt-BR">PortuguêÂªs</a><a href="../../en/curso/trilha2/modulo-2-2.html" hreflang="en" lang="en">English</a><a href="../../es/curso/trilha2/modulo-2-2.html" hreflang="es" lang="es">EspaêÂ±ol</a></nav><script data-course-language-hash="">document.querySelectorAll('[data-course-languages] a').forEach(function(a){a.addEventListener('click',function(){a.href=a.getAttribute('href').split('#')[0]+location.hash;});});</script></body>
 </html>

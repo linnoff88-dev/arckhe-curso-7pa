@@ -5,11 +5,11 @@
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('ARCKHÉ.prefs');
+      var raw = localStorage.getItem('ARCKHê.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -19,19 +19,19 @@
         // fallback ao tema legado do v1
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
       }
     } catch (e) { p = clone(DEF); }
 
     // mapa tema -> (.dark on/off, data-theme, color-scheme)
     var THEMES = {
-      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },  // herda eixo atual
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
 
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
@@ -48,7 +48,7 @@
     // variaveis de leitura (espelham learn.js / learn.css) ANTES do paint
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');               // :root em %, nunca px
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -76,31 +76,31 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Da ferramenta Ã  equipe | GestÃ£o de Agentes de IA Â· ARCKHÉ</title>
-<meta content="Curso de gestÃ£o de agentes de IA: intenÃ§Ã£o, contexto, dados, critÃ©rio de sucesso, autonomia com limites, observaÃ§Ã£o e supervisÃ£o humana. Com a Ficha do Agente, galeria de casos e projeto final." name="description"/>
-<meta content="gestao-agentes-7pa" name="ARCKHÉ-course"/>
+<title>Da ferramenta êÂ  equipe | GestêÂ£o de Agentes de IA êÂ· ARCKHê</title>
+<meta content="Curso de gestêÂ£o de agentes de IA: intenêÂ§êÂ£o, contexto, dados, critêÂ©rio de sucesso, autonomia com limites, observaêÂ§êÂ£o e supervisêÂ£o humana. Com a Ficha do Agente, galeria de casos e projeto final." name="description"/>
+<meta content="gestao-agentes-7pa" name="ARCKHê-course"/>
 <meta content="../../" name="course-root"/>
-<script data-ARCKHÉ-manifest="" type="application/json">{"course": "gestao-agentes-7pa", "tracks": [{"n": "1", "title": "A virada", "modules": [{"id": "1-1", "title": "Da ferramenta Ã  equipe", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separe o marketing do mÃ©todo", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bem", "modules": [{"id": "2-1", "title": "IntenÃ§Ã£o e contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Dados confiÃ¡veis e critÃ©rio de sucesso", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomia e supervisÃ£o", "modules": [{"id": "3-1", "title": "Autonomia com limites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "ObservaÃ§Ã£o e supervisÃ£o", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "O segredo e o projeto", "modules": [{"id": "4-1", "title": "O segredo: vocÃª jÃ¡ sabe isso", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Projeto final: seu agente em produÃ§Ã£o", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
+<script data-ARCKHê-manifest="" type="application/json">{"course": "gestao-agentes-7pa", "tracks": [{"n": "1", "title": "A virada", "modules": [{"id": "1-1", "title": "Da ferramenta êÂ  equipe", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separe o marketing do mêÂ©todo", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bem", "modules": [{"id": "2-1", "title": "IntenêÂ§êÂ£o e contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Dados confiêÂ¡veis e critêÂ©rio de sucesso", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomia e supervisêÂ£o", "modules": [{"id": "3-1", "title": "Autonomia com limites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "ObservaêÂ§êÂ£o e supervisêÂ£o", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "O segredo e o projeto", "modules": [{"id": "4-1", "title": "O segredo: vocêÂª jêÂ¡ sabe isso", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Projeto final: seu agente em produêÂ§êÂ£o", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
 <link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../assets/course.css" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <link href="../../assets/patches.css" rel="stylesheet"/>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/ rel="canonical"/><style id="course-language-css">[data-course-languages]{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:1.25rem;padding:.65rem;justify-content:center;background:#111827;color:#f3f4f6}[data-course-languages] a{color:inherit;font:14px system-ui}[data-course-languages] [aria-current]{font-weight:bold;text-decoration:underline}[data-course-languages] a:focus-visible{outline:2px solid #38bdf8;outline-offset:4px}body{padding-bottom:75px}</style></head>
 <body class="track-1">
-<a class="skip" href="#conteudo">Pular para o conteÃºdo</a>
-<nav aria-label="NavegaÃ§Ã£o principal" class="site-nav">
+<a class="skip" href="#conteudo">Pular para o conteêÂºdo</a>
+<nav aria-label="NavegaêÂ§êÂ£o principal" class="site-nav">
 <div class="wrap nav-row">
-<a aria-label="7 PrincÃ­pios, inÃ­cio" class="brand" href="../../index.html">
+<a aria-label="7 PrincêÂ­pios, inêÂ­cio" class="brand" href="../../index.html">
 <svg aria-hidden="true" fill="none" viewbox="0 0 32 32">
 <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2.2"></circle>
 <circle cx="16" cy="16" fill="currentColor" r="3.2"></circle>
 <path d="M16 4v5M16 23v5M4 16h5M23 16h5" stroke="currentColor" stroke-width="2.2"></path>
 </svg>
-<span class="brand-name">7 PRINCÃPIOS</span>
+<span class="brand-name">7 PRINCêÂPIOS</span>
 </a>
-<a class="text-sky-400" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a>
 <span aria-hidden="true" class="nav-sep">-</span>
-<a class="nav-pro text-amber-700 dark:text-slate-300" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
+<a class="nav-pro text-amber-700 dark:text-slate-300" href="https://ARCKHê.pro" rel="noopener" target="_blank">PRO</a>
 <div class="nav-links">
 <a aria-current="page" class="active" href="../../curso/trilha1/index.html">
 <span class="nav-full">A virada</span>
@@ -111,7 +111,7 @@
 <span class="nav-short">T2</span>
 </a>
 <a class="" href="../../curso/trilha3/index.html">
-<span class="nav-full">Autonomia e supervisÃ£o</span>
+<span class="nav-full">Autonomia e supervisêÂ£o</span>
 <span class="nav-short">T3</span>
 </a>
 <a class="" href="../../curso/trilha4/index.html">
@@ -129,90 +129,90 @@
 </nav>
 <div class="wrap studybar">
 <div class="tools">
-<button data-ARCKHÉ-journey-open="">Minha jornada</button>
+<button data-ARCKHê-journey-open="">Minha jornada</button>
 <button data-course-resume="">Continuar leitura</button>
 <div class="appearance-wrap">
-<button aria-controls="appearance" aria-expanded="false" data-ARCKHÉ-appearance-toggle="#appearance">AparÃªncia</button>
-<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" data-open="false" id="appearance">
+<button aria-controls="appearance" aria-expanded="false" data-ARCKHê-appearance-toggle="#appearance">AparêÂªncia</button>
+<div class="ARCKHê-appearance-pop" data-ARCKHê-appearance="" data-open="false" id="appearance">
 <h3>Tema</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
-<button aria-pressed="false" data-ARCKHÉ-set-theme="claro">Claro</button>
-<button aria-pressed="false" data-ARCKHÉ-set-theme="sepia">SÃ©pia</button>
-<button aria-pressed="false" data-ARCKHÉ-set-theme="foco">Foco</button>
-<button aria-pressed="false" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-theme="ARCKHê-dark">Escuro</button>
+<button aria-pressed="false" data-ARCKHê-set-theme="claro">Claro</button>
+<button aria-pressed="false" data-ARCKHê-set-theme="sepia">SêÂ©pia</button>
+<button aria-pressed="false" data-ARCKHê-set-theme="foco">Foco</button>
+<button aria-pressed="false" data-ARCKHê-set-theme="contraste">Alto contraste</button>
 </div>
 <h3>Fonte</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-font="inter">Inter / sistema</button>
-<button aria-pressed="false" data-ARCKHÉ-set-font="system">Sistema</button>
-<button aria-pressed="false" data-ARCKHÉ-set-font="leitura">Leitura</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-font="inter">Inter / sistema</button>
+<button aria-pressed="false" data-ARCKHê-set-font="system">Sistema</button>
+<button aria-pressed="false" data-ARCKHê-set-font="leitura">Leitura</button>
 </div>
 <h3>Tamanho</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-fontscale="100">100%</button>
-<button aria-pressed="false" data-ARCKHÉ-set-fontscale="112">112%</button>
-<button aria-pressed="false" data-ARCKHÉ-set-fontscale="125">125%</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-fontscale="100">100%</button>
+<button aria-pressed="false" data-ARCKHê-set-fontscale="112">112%</button>
+<button aria-pressed="false" data-ARCKHê-set-fontscale="125">125%</button>
 </div>
 <h3>Largura de texto</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-linewidth="60">Estreita</button>
-<button aria-pressed="false" data-ARCKHÉ-set-linewidth="68">MÃ©dia</button>
-<button aria-pressed="false" data-ARCKHÉ-set-linewidth="75">Larga</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-linewidth="60">Estreita</button>
+<button aria-pressed="false" data-ARCKHê-set-linewidth="68">MêÂ©dia</button>
+<button aria-pressed="false" data-ARCKHê-set-linewidth="75">Larga</button>
 </div>
 <h3>Entrelinha</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-leading="1.45">Compacta</button>
-<button aria-pressed="false" data-ARCKHÉ-set-leading="1.7">ConfortÃ¡vel</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-leading="1.45">Compacta</button>
+<button aria-pressed="false" data-ARCKHê-set-leading="1.7">ConfortêÂ¡vel</button>
 </div>
 <h3>Acento dos controles</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-accent="emerald">Verde</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="blue">Azul</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="purple">Roxo</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="amber">Ã‚mbar</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="teal">Turquesa</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="rose">Rosa</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-accent="emerald">Verde</button>
+<button aria-pressed="false" data-ARCKHê-set-accent="blue">Azul</button>
+<button aria-pressed="false" data-ARCKHê-set-accent="purple">Roxo</button>
+<button aria-pressed="false" data-ARCKHê-set-accent="amber">êâmbar</button>
+<button aria-pressed="false" data-ARCKHê-set-accent="teal">Turquesa</button>
+<button aria-pressed="false" data-ARCKHê-set-accent="rose">Rosa</button>
 </div>
 </div>
 </div>
 </div>
-<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="curso" role="progressbar">
+<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHê-meter="curso" role="progressbar">
 <div class="meter-top">
-<span data-ARCKHÉ-meter-frac="">0 de 0</span>
-<span data-ARCKHÉ-meter-pct="">0%</span>
+<span data-ARCKHê-meter-frac="">0 de 0</span>
+<span data-ARCKHê-meter-pct="">0%</span>
 </div>
-<div class="ARCKHÉ-bar">
-<div data-ARCKHÉ-meter-fill="">
+<div class="ARCKHê-bar">
+<div data-ARCKHê-meter-fill="">
 </div>
 </div>
 </div>
 </div>
 <noscript>
-<p class="wrap no-script">VocÃª pode ler todas as aulas sem JavaScript. Progresso, notas e controles de aparÃªncia precisam de JavaScript.</p>
+<p class="wrap no-script">VocêÂª pode ler todas as aulas sem JavaScript. Progresso, notas e controles de aparêÂªncia precisam de JavaScript.</p>
 </noscript>
 <main class="wrap" id="conteudo">
 <div class="breadcrumb">
-<a href="../../index.html">InÃ­cio</a> / <a href="index.html">A virada</a> / MÃ³dulo 1.1</div>
+<a href="../../index.html">InêÂ­cio</a> / <a href="index.html">A virada</a> / MêÂ³dulo 1.1</div>
 <header class="hero">
-<span class="pill">MÃ“DULO 1.1</span>
-<h1>Da ferramenta Ã  equipe</h1>
-<p class="lead">Entenda o que muda quando a IA deixa de sÃ³ responder e passa a executar tarefas.</p>
+<span class="pill">MêâDULO 1.1</span>
+<h1>Da ferramenta êÂ  equipe</h1>
+<p class="lead">Entenda o que muda quando a IA deixa de sêÂ³ responder e passa a executar tarefas.</p>
 <p>
-<strong>Ao final:</strong> Explicar com as suas palavras o que Ã© um agente de IA e fazer a sua primeira delegaÃ§Ã£o com nÃ­vel de autonomia calculado.</p>
+<strong>Ao final:</strong> Explicar com as suas palavras o que êÂ© um agente de IA e fazer a sua primeira delegaêÂ§êÂ£o com nêÂ­vel de autonomia calculado.</p>
 </header>
 <div class="stats">
 <div class="stat">
 <strong>6</strong>
-<span>tÃ³picos</span>
+<span>têÂ³picos</span>
 </div>
 <div class="stat">
 <strong>50 min</strong>
-<span>estimativa com prÃ¡tica</span>
+<span>estimativa com prêÂ¡tica</span>
 </div>
 <div class="stat">
 <strong>6</strong>
-<span>exercÃ­cios comentados</span>
+<span>exercêÂ­cios comentados</span>
 </div>
 <div class="stat">
 <strong>1</strong>
@@ -220,18 +220,18 @@
 </div>
 </div>
 <div class="reading-layout">
-<aside aria-label="Ãndice do mÃ³dulo" class="toc" data-ARCKHÉ-toc="">
-<h2>Neste mÃ³dulo</h2>
-<span data-ARCKHÉ-section-counter="">SeÃ§Ã£o 1 de 6</span>
+<aside aria-label="êÂndice do mêÂ³dulo" class="toc" data-ARCKHê-toc="">
+<h2>Neste mêÂ³dulo</h2>
+<span data-ARCKHê-section-counter="">SeêÂ§êÂ£o 1 de 6</span>
 <ol>
 <li>
-<a href="#topico-1">1. O que Ã© um agente de IA</a>
+<a href="#topico-1">1. O que êÂ© um agente de IA</a>
 </li>
 <li>
-<a href="#topico-2">2. A virada: antes vocÃª executava, agora vocÃª gerencia</a>
+<a href="#topico-2">2. A virada: antes vocêÂª executava, agora vocêÂª gerencia</a>
 </li>
 <li>
-<a href="#topico-3">3. AutomaÃ§Ã£o orientada por intenÃ§Ã£o</a>
+<a href="#topico-3">3. AutomaêÂ§êÂ£o orientada por intenêÂ§êÂ£o</a>
 </li>
 <li>
 <a href="#topico-4">4. O novo fluxo de trabalho</a>
@@ -240,30 +240,30 @@
 <a href="#topico-5">5. Pessoas + Processos + Agentes</a>
 </li>
 <li>
-<a href="#topico-6">6. Sua primeira delegaÃ§Ã£o hoje</a>
+<a href="#topico-6">6. Sua primeira delegaêÂ§êÂ£o hoje</a>
 </li>
 </ol>
-<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="modulo:1-1" role="progressbar">
+<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHê-meter="modulo:1-1" role="progressbar">
 <div class="meter-top">
-<span data-ARCKHÉ-meter-frac="">0 de 0</span>
-<span data-ARCKHÉ-meter-pct="">0%</span>
+<span data-ARCKHê-meter-frac="">0 de 0</span>
+<span data-ARCKHê-meter-pct="">0%</span>
 </div>
-<div class="ARCKHÉ-bar">
-<div data-ARCKHÉ-meter-fill="">
+<div class="ARCKHê-bar">
+<div data-ARCKHê-meter-fill="">
 </div>
 </div>
 </div>
-<p class="muted">Selecione um trecho das explicaÃ§Ãµes para grifar ou anotar.</p>
+<p class="muted">Selecione um trecho das explicaêÂ§êÂµes para grifar ou anotar.</p>
 </aside>
-<article class="lesson-content" data-ARCKHÉ-module="1-1" data-ARCKHÉ-track="1">
-<section class="lesson" data-ARCKHÉ-topic="modulo-1-1#topico-1" id="topico-1">
+<article class="lesson-content" data-ARCKHê-module="1-1" data-ARCKHê-track="1">
+<section class="lesson" data-ARCKHê-topic="modulo-1-1#topico-1" id="topico-1">
 <div class="lesson-head">
 <span class="circle">1</span>
-<h2>O que Ã© um agente de IA</h2>
+<h2>O que êÂ© um agente de IA</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Modelo (LLM) â†’ Ferramentas â†’ Objetivo â†’ AÃ§Ã£o no mundo" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Modelo (LLM) ê¢â â Ferramentas ê¢â â Objetivo ê¢â â AêÂ§êÂ£o no mundo" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d1-1-1-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#34d399" opacity=".13" r="1"></circle>
@@ -298,81 +298,81 @@
 </g>
 <g>
 <rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="545" y="63"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="620.0" y="105.0">AÃ§Ã£o no mundo</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="620.0" y="105.0">AêÂ§êÂ£o no mundo</text>
 </g>
 </svg>
 </div>
-<figcaption>O modelo sÃ³ vira agente quando ganha um objetivo e ferramentas para agir; sem ferramenta, ele apenas conversa.</figcaption>
+<figcaption>O modelo sêÂ³ vira agente quando ganha um objetivo e ferramentas para agir; sem ferramenta, ele apenas conversa.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m1-1-t1-p1" id="m1-1-t1-p1">Um modelo de IA (tambÃ©m chamado LLM, â€œmodelo de linguagemâ€) Ã© o programa que lÃª texto e escreve texto, como o que estÃ¡ por trÃ¡s do ChatGPT ou do Claude. Uma ferramenta Ã© algo que a IA consegue usar para agir no mundo: ler uma planilha, enviar uma mensagem, consultar uma agenda. Um agente de IA Ã© um modelo que recebe um objetivo e usa ferramentas para executar passos atÃ© chegar a um resultado. A diferenÃ§a central: o chat responde, o agente executa.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m1-1-t1-p1" id="m1-1-t1-p1">Um modelo de IA (tambêÂ©m chamado LLM, ê¢â¬Åmodelo de linguagemê¢â¬Â) êÂ© o programa que lêÂª texto e escreve texto, como o que estêÂ¡ por trêÂ¡s do ChatGPT ou do Claude. Uma ferramenta êÂ© algo que a IA consegue usar para agir no mundo: ler uma planilha, enviar uma mensagem, consultar uma agenda. Um agente de IA êÂ© um modelo que recebe um objetivo e usa ferramentas para executar passos atêÂ© chegar a um resultado. A diferenêÂ§a central: o chat responde, o agente executa.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m1-1-t1-p2" id="m1-1-t1-p2">Quem confunde responder com executar subestima o risco. Uma resposta errada no chat vocÃª lÃª e descarta. Uma aÃ§Ã£o errada de um agente jÃ¡ aconteceu: a mensagem foi enviada, o pedido foi alterado. Saber o que Ã© um agente Ã© o primeiro passo para decidir o que ele pode ou nÃ£o fazer sozinho.</p>
+<p data-ARCKHê-block="m1-1-t1-p2" id="m1-1-t1-p2">Quem confunde responder com executar subestima o risco. Uma resposta errada no chat vocêÂª lêÂª e descarta. Uma aêÂ§êÂ£o errada de um agente jêÂ¡ aconteceu: a mensagem foi enviada, o pedido foi alterado. Saber o que êÂ© um agente êÂ© o primeiro passo para decidir o que ele pode ou nêÂ£o fazer sozinho.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
-<strong>Modelo</strong>o cÃ©rebro que lÃª e escreve texto.</div>
+<strong>Modelo</strong>o cêÂ©rebro que lêÂª e escreve texto.</div>
 <div class="key">
-<strong>Ferramenta</strong>a mÃ£o que age, como agenda, planilha ou WhatsApp.</div>
+<strong>Ferramenta</strong>a mêÂ£o que age, como agenda, planilha ou WhatsApp.</div>
 <div class="key">
-<strong>Objetivo</strong>o que o agente precisa alcanÃ§ar.</div>
+<strong>Objetivo</strong>o que o agente precisa alcanêÂ§ar.</div>
 <div class="key">
-<strong>Resultado</strong>o que sobra no mundo depois da execuÃ§Ã£o.</div>
+<strong>Resultado</strong>o que sobra no mundo depois da execuêÂ§êÂ£o.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 1.1.1</span>
+<span>EXEMPLO COMENTADO êÂ· 1.1.1</span>
 <button data-copy="code-1-1-1">Copiar exemplo</button>
 </div>
 <pre id="code-1-1-1">
-<code>Objetivo: perceber a diferenÃ§a entre um pedido de resposta e um pedido de execuÃ§Ã£o.
+<code>Objetivo: perceber a diferenêÂ§a entre um pedido de resposta e um pedido de execuêÂ§êÂ£o.
 
 Cole no ChatGPT ou Claude:
-â€œVou te mostrar dois pedidos. Diga qual Ã© RESPONDER e qual Ã© EXECUTAR, e que ferramenta a IA precisaria ter para o segundo:
+ê¢â¬ÅVou te mostrar dois pedidos. Diga qual êÂ© RESPONDER e qual êÂ© EXECUTAR, e que ferramenta a IA precisaria ter para o segundo:
 1) Me explique como confirmar consultas por WhatsApp.
-2) Confirme pelo WhatsApp as consultas de amanhÃ£ da &lt;sua clÃ­nica / seu negÃ³cio&gt;.â€
+2) Confirme pelo WhatsApp as consultas de amanhêÂ£ da &lt;sua clêÂ­nica / seu negêÂ³cio&gt;.ê¢â¬Â
 
-Como verificar: a IA deve classificar o 1 como resposta e o 2 como execuÃ§Ã£o, citando acesso Ã  agenda e ao WhatsApp como ferramentas.</code>
+Como verificar: a IA deve classificar o 1 como resposta e o 2 como execuêÂ§êÂ£o, citando acesso êÂ  agenda e ao WhatsApp como ferramentas.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ Pergunte sempre: isso sÃ³ responde ou tambÃ©m age em algum lugar?</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ Pergunte sempre: isso sêÂ³ responde ou tambêÂ©m age em algum lugar?</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— Chamar de agente qualquer conversa com chatbot que sÃ³ devolve texto.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ Chamar de agente qualquer conversa com chatbot que sêÂ³ devolve texto.</p>
 </div>
 </div>
 <aside class="tip">
-<strong>Leve para o seu agente.</strong> O modelo sÃ³ vira agente quando ganha um objetivo e ferramentas para agir; sem ferramenta, ele apenas conversa. Use essa ideia para revisar a ficha do seu agente antes de avanÃ§ar.</aside>
+<strong>Leve para o seu agente.</strong> O modelo sêÂ³ vira agente quando ganha um objetivo e ferramentas para agir; sem ferramenta, ele apenas conversa. Use essa ideia para revisar a ficha do seu agente antes de avanêÂ§ar.</aside>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Liste trÃªs tarefas do seu trabalho e marque em cada uma se a IA apenas responderia ou precisaria executar algo.</p>
+<p>Liste trêÂªs tarefas do seu trabalho e marque em cada uma se a IA apenas responderia ou precisaria executar algo.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Exemplo: â€œresumir um contratoâ€ Ã© responder; â€œenviar lembrete de pagamentoâ€ Ã© executar, porque usa uma ferramenta e fala com gente de fora. As tarefas de execuÃ§Ã£o sÃ£o as que exigem mais cuidado com limites.</p>
+<p>Exemplo: ê¢â¬Åresumir um contratoê¢â¬Â êÂ© responder; ê¢â¬Åenviar lembrete de pagamentoê¢â¬Â êÂ© executar, porque usa uma ferramenta e fala com gente de fora. As tarefas de execuêÂ§êÂ£o sêÂ£o as que exigem mais cuidado com limites.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-1-1#topico-2" id="topico-2">
+<section class="lesson" data-ARCKHê-topic="modulo-1-1#topico-2" id="topico-2">
 <div class="lesson-head">
 <span class="circle">2</span>
-<h2>A virada: antes vocÃª executava, agora vocÃª gerencia</h2>
+<h2>A virada: antes vocêÂª executava, agora vocêÂª gerencia</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Define a intenÃ§Ã£o â†’ Organiza o contexto â†’ Delega â†’ Supervisiona e avalia" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Define a intenêÂ§êÂ£o ê¢â â Organiza o contexto ê¢â â Delega ê¢â â Supervisiona e avalia" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d1-1-2-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#34d399" opacity=".13" r="1"></circle>
@@ -393,7 +393,7 @@ Como verificar: a IA deve classificar o 1 como resposta e o 2 como execuÃ§Ã£
 <path d="M170 137 H182 V110 H192" fill="none" marker-end="url(#d1-1-2-arrow)" opacity=".6" stroke="#34d399" stroke-width="1.8"></path>
 <g>
 <rect fill="#111827" filter="url(#d1-1-2-glow)" height="62" rx="10" stroke="#34d399" stroke-width="2" width="150" x="20" y="105"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="95.0" y="141.0">Define a intenÃ§Ã£o</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="95.0" y="141.0">Define a intenêÂ§êÂ£o</text>
 </g>
 <path d="M345 110 H357 V83 H367" fill="none" marker-end="url(#d1-1-2-arrow)" opacity=".6" stroke="#34d399" stroke-width="1.8"></path>
 <g>
@@ -412,20 +412,20 @@ Como verificar: a IA deve classificar o 1 como resposta e o 2 como execuÃ§Ã£
 </g>
 </svg>
 </div>
-<figcaption>O seu trabalho sai da execuÃ§Ã£o e se espalha em quatro etapas de gestÃ£o, antes e depois de o agente agir.</figcaption>
+<figcaption>O seu trabalho sai da execuêÂ§êÂ£o e se espalha em quatro etapas de gestêÂ£o, antes e depois de o agente agir.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m1-1-t2-p1" id="m1-1-t2-p1">Antes, o caminho era: pessoa â†’ executa o processo â†’ resultado. Com agentes, passa a ser: pessoa â†’ define a intenÃ§Ã£o â†’ organiza o contexto â†’ delega â†’ supervisiona â†’ avalia. Contexto Ã© o conjunto de informaÃ§Ãµes que vocÃª entrega ao agente para ele decidir bem: regras da casa, exemplos, histÃ³rico e a situaÃ§Ã£o atual. VocÃª nÃ£o some do processo; muda de lugar nele.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m1-1-t2-p1" id="m1-1-t2-p1">Antes, o caminho era: pessoa ê¢â â executa o processo ê¢â â resultado. Com agentes, passa a ser: pessoa ê¢â â define a intenêÂ§êÂ£o ê¢â â organiza o contexto ê¢â â delega ê¢â â supervisiona ê¢â â avalia. Contexto êÂ© o conjunto de informaêÂ§êÂµes que vocêÂª entrega ao agente para ele decidir bem: regras da casa, exemplos, histêÂ³rico e a situaêÂ§êÂ£o atual. VocêÂª nêÂ£o some do processo; muda de lugar nele.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m1-1-t2-p2" id="m1-1-t2-p2">Quem continua pensando como executor tende a delegar mal: joga a tarefa e espera milagre, ou refaz tudo por desconfianÃ§a. Pensar como gestor significa combinar antes o que Ã© bom resultado e conferir depois. Ã‰ o que vocÃª jÃ¡ faz com um funcionÃ¡rio novo, agora por escrito.</p>
+<p data-ARCKHê-block="m1-1-t2-p2" id="m1-1-t2-p2">Quem continua pensando como executor tende a delegar mal: joga a tarefa e espera milagre, ou refaz tudo por desconfianêÂ§a. Pensar como gestor significa combinar antes o que êÂ© bom resultado e conferir depois. êâ° o que vocêÂª jêÂ¡ faz com um funcionêÂ¡rio novo, agora por escrito.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
-<strong>IntenÃ§Ã£o</strong>dizer o que quer e por quÃª.</div>
+<strong>IntenêÂ§êÂ£o</strong>dizer o que quer e por quêÂª.</div>
 <div class="key">
-<strong>Contexto</strong>entregar as regras e a situaÃ§Ã£o atual.</div>
+<strong>Contexto</strong>entregar as regras e a situaêÂ§êÂ£o atual.</div>
 <div class="key">
 <strong>Delegar</strong>passar a tarefa com limites claros.</div>
 <div class="key">
@@ -433,62 +433,62 @@ Como verificar: a IA deve classificar o 1 como resposta e o 2 como execuÃ§Ã£
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 1.1.2</span>
+<span>EXEMPLO COMENTADO êÂ· 1.1.2</span>
 <button data-copy="code-1-1-2">Copiar exemplo</button>
 </div>
 <pre id="code-1-1-2">
 <code>Objetivo: descobrir onde o seu tempo vai ficar depois de delegar uma tarefa.
 
 Cole no ChatGPT ou Claude:
-â€œHoje eu faÃ§o esta tarefa com as minhas mÃ£os: &lt;descreva a tarefa, ex.: responder clientes sobre prazo de entrega&gt;.
-Se um agente de IA passar a executÃ¡-la, liste o que continua sendo meu trabalho em quatro blocos: definir a intenÃ§Ã£o, organizar o contexto, supervisionar e avaliar. Para cada bloco, diga quanto tempo por semana isso deve me tomar.â€
+ê¢â¬ÅHoje eu faêÂ§o esta tarefa com as minhas mêÂ£os: &lt;descreva a tarefa, ex.: responder clientes sobre prazo de entrega&gt;.
+Se um agente de IA passar a executêÂ¡-la, liste o que continua sendo meu trabalho em quatro blocos: definir a intenêÂ§êÂ£o, organizar o contexto, supervisionar e avaliar. Para cada bloco, diga quanto tempo por semana isso deve me tomar.ê¢â¬Â
 
-Como verificar: a resposta precisa ter os quatro blocos e deixar claro que avaliar e corrigir continuam com vocÃª.</code>
+Como verificar: a resposta precisa ter os quatro blocos e deixar claro que avaliar e corrigir continuam com vocêÂª.</code>
 </pre>
 </div>
 <div class="timeline">
-<h3>Do conceito Ã  aÃ§Ã£o</h3>
+<h3>Do conceito êÂ  aêÂ§êÂ£o</h3>
 <ol>
-<li>Define a intenÃ§Ã£o: identificar a condiÃ§Ã£o inicial.</li>
-<li>Organiza o contexto: aplicar a decisÃ£o descrita.</li>
+<li>Define a intenêÂ§êÂ£o: identificar a condiêÂ§êÂ£o inicial.</li>
+<li>Organiza o contexto: aplicar a decisêÂ£o descrita.</li>
 <li>Delega: conferir o efeito no exemplo.</li>
-<li>Supervisiona e avalia: registrar a evidÃªncia de saÃ­da.</li>
+<li>Supervisiona e avalia: registrar a evidêÂªncia de saêÂ­da.</li>
 </ol>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ Reserve tempo na agenda para revisar o que o agente fez.</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ Reserve tempo na agenda para revisar o que o agente fez.</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— Delegar e sumir, achando que o agente vai adivinhar o que vocÃª esqueceu de dizer.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ Delegar e sumir, achando que o agente vai adivinhar o que vocêÂª esqueceu de dizer.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Pense num funcionÃ¡rio que vocÃª treinou. Escreva o que explicou no primeiro dia.</p>
+<p>Pense num funcionêÂ¡rio que vocêÂª treinou. Escreva o que explicou no primeiro dia.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Isso Ã© o contexto que um agente tambÃ©m precisa. A diferenÃ§a Ã© que o funcionÃ¡rio deduz o que ficou implÃ­cito; o agente sÃ³ sabe o que estÃ¡ escrito.</p>
+<p>Isso êÂ© o contexto que um agente tambêÂ©m precisa. A diferenêÂ§a êÂ© que o funcionêÂ¡rio deduz o que ficou implêÂ­cito; o agente sêÂ³ sabe o que estêÂ¡ escrito.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-1-1#topico-3" id="topico-3">
+<section class="lesson" data-ARCKHê-topic="modulo-1-1#topico-3" id="topico-3">
 <div class="lesson-head">
 <span class="circle">3</span>
-<h2>AutomaÃ§Ã£o orientada por intenÃ§Ã£o</h2>
+<h2>AutomaêÂ§êÂ£o orientada por intenêÂ§êÂ£o</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Objetivo â†’ Bom resultado â†’ Limites â†’ DefiniÃ§Ã£o de pronto" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Objetivo ê¢â â Bom resultado ê¢â â Limites ê¢â â DefiniêÂ§êÂ£o de pronto" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d1-1-3-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#34d399" opacity=".13" r="1"></circle>
@@ -523,83 +523,83 @@ Como verificar: a resposta precisa ter os quatro blocos e deixar claro que avali
 </g>
 <g>
 <rect fill="#111827" height="48" rx="10" stroke="#38bdf8" stroke-width="2" width="325" x="370" y="142"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="532.5" y="171.0">DefiniÃ§Ã£o de pronto</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="532.5" y="171.0">DefiniêÂ§êÂ£o de pronto</text>
 </g>
 </svg>
 </div>
-<figcaption>Uma intenÃ§Ã£o completa tem quatro partes; faltando qualquer uma, o agente preenche a lacuna do jeito dele.</figcaption>
+<figcaption>Uma intenêÂ§êÂ£o completa tem quatro partes; faltando qualquer uma, o agente preenche a lacuna do jeito dele.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m1-1-t3-p1" id="m1-1-t3-p1">AutomaÃ§Ã£o Ã© fazer uma tarefa acontecer sem uma pessoa realizando cada passo. Na automaÃ§Ã£o clÃ¡ssica vocÃª desenha todos os passos: se chegar e-mail X, faÃ§a Y. Na automaÃ§Ã£o orientada por intenÃ§Ã£o vocÃª diz o quÃª: o objetivo, o que Ã© um bom resultado, os limites e quando a tarefa termina. A IA escolhe parte do caminho.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m1-1-t3-p1" id="m1-1-t3-p1">AutomaêÂ§êÂ£o êÂ© fazer uma tarefa acontecer sem uma pessoa realizando cada passo. Na automaêÂ§êÂ£o clêÂ¡ssica vocêÂª desenha todos os passos: se chegar e-mail X, faêÂ§a Y. Na automaêÂ§êÂ£o orientada por intenêÂ§êÂ£o vocêÂª diz o quêÂª: o objetivo, o que êÂ© um bom resultado, os limites e quando a tarefa termina. A IA escolhe parte do caminho.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m1-1-t3-p2" id="m1-1-t3-p2">Descrever a intenÃ§Ã£o Ã© mais rÃ¡pido do que desenhar cada passo, mas transfere uma decisÃ£o para a mÃ¡quina. Se a intenÃ§Ã£o estiver vaga, o agente cumpre a tarefa errada com eficiÃªncia. Aprender a escrever intenÃ§Ã£o boa Ã© a habilidade que mais rende nessa virada.</p>
+<p data-ARCKHê-block="m1-1-t3-p2" id="m1-1-t3-p2">Descrever a intenêÂ§êÂ£o êÂ© mais rêÂ¡pido do que desenhar cada passo, mas transfere uma decisêÂ£o para a mêÂ¡quina. Se a intenêÂ§êÂ£o estiver vaga, o agente cumpre a tarefa errada com eficiêÂªncia. Aprender a escrever intenêÂ§êÂ£o boa êÂ© a habilidade que mais rende nessa virada.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
-<strong>O quÃª</strong>o objetivo em uma frase.</div>
+<strong>O quêÂª</strong>o objetivo em uma frase.</div>
 <div class="key">
-<strong>O que Ã© bom</strong>como reconhecer um resultado aceitÃ¡vel.</div>
+<strong>O que êÂ© bom</strong>como reconhecer um resultado aceitêÂ¡vel.</div>
 <div class="key">
 <strong>Limites</strong>o que ele nunca pode fazer.</div>
 <div class="key">
-<strong>Quando termina</strong>a definiÃ§Ã£o de pronto.</div>
+<strong>Quando termina</strong>a definiêÂ§êÂ£o de pronto.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 1.1.3</span>
+<span>EXEMPLO COMENTADO êÂ· 1.1.3</span>
 <button data-copy="code-1-1-3">Copiar exemplo</button>
 </div>
 <pre id="code-1-1-3">
-<code>Objetivo: transformar um pedido vago em uma intenÃ§Ã£o completa.
+<code>Objetivo: transformar um pedido vago em uma intenêÂ§êÂ£o completa.
 
 Cole no ChatGPT ou Claude:
-â€œMeu pedido Ã©: &lt;ex.: cuide das mensagens da loja&gt;.
-Reescreva como intenÃ§Ã£o completa, com quatro linhas:
-O QUÃŠ: â€¦
-O QUE Ã‰ BOM: â€¦
-LIMITES (o que nunca fazer): â€¦
-QUANDO TERMINA: â€¦
-Se faltar informaÃ§Ã£o, me pergunte em vez de inventar.â€
+ê¢â¬ÅMeu pedido êÂ©: &lt;ex.: cuide das mensagens da loja&gt;.
+Reescreva como intenêÂ§êÂ£o completa, com quatro linhas:
+O QUêÅ : ê¢â¬Â¦
+O QUE êâ° BOM: ê¢â¬Â¦
+LIMITES (o que nunca fazer): ê¢â¬Â¦
+QUANDO TERMINA: ê¢â¬Â¦
+Se faltar informaêÂ§êÂ£o, me pergunte em vez de inventar.ê¢â¬Â
 
-Como verificar: as quatro linhas aparecem e a IA fez pelo menos uma pergunta sobre algo que vocÃª nÃ£o disse.</code>
+Como verificar: as quatro linhas aparecem e a IA fez pelo menos uma pergunta sobre algo que vocêÂª nêÂ£o disse.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ Escreva sempre as quatro partes, mesmo em tarefas pequenas.</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ Escreva sempre as quatro partes, mesmo em tarefas pequenas.</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— Pedir â€œcuida disso pra mimâ€ sem dizer o que Ã© bom nem o que Ã© proibido.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ Pedir ê¢â¬Åcuida disso pra mimê¢â¬Â sem dizer o que êÂ© bom nem o que êÂ© proibido.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Pegue um pedido que vocÃª faria hoje Ã  IA e escreva as quatro linhas: o quÃª, o que Ã© bom, limites e quando termina.</p>
+<p>Pegue um pedido que vocêÂª faria hoje êÂ  IA e escreva as quatro linhas: o quêÂª, o que êÂ© bom, limites e quando termina.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Exemplo: o quÃª, confirmar consultas de amanhÃ£; bom, todo paciente recebeu mensagem; limite, nunca remarcar; termina, Ã s 17h com lista de quem nÃ£o respondeu. Se vocÃª travou em alguma linha, Ã© ali que o agente tambÃ©m travaria.</p>
+<p>Exemplo: o quêÂª, confirmar consultas de amanhêÂ£; bom, todo paciente recebeu mensagem; limite, nunca remarcar; termina, êÂ s 17h com lista de quem nêÂ£o respondeu. Se vocêÂª travou em alguma linha, êÂ© ali que o agente tambêÂ©m travaria.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-1-1#topico-4" id="topico-4">
+<section class="lesson" data-ARCKHê-topic="modulo-1-1#topico-4" id="topico-4">
 <div class="lesson-head">
 <span class="circle">4</span>
 <h2>O novo fluxo de trabalho</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="IntenÃ§Ã£o e contexto â†’ Dados confiÃ¡veis â†’ ExecuÃ§Ã£o com travas â†’ Avaliar e evoluir" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="IntenêÂ§êÂ£o e contexto ê¢â â Dados confiêÂ¡veis ê¢â â ExecuêÂ§êÂ£o com travas ê¢â â Avaliar e evoluir" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d1-1-4-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#34d399" opacity=".13" r="1"></circle>
@@ -620,17 +620,17 @@ Como verificar: as quatro linhas aparecem e a IA fez pelo menos uma pergunta sob
 <path d="M179 65 H192 V91 H197" fill="none" marker-end="url(#d1-1-4-arrow)" opacity=".6" stroke="#34d399" stroke-width="1.8"></path>
 <g>
 <rect fill="#111827" filter="url(#d1-1-4-glow)" height="72" rx="10" stroke="#34d399" stroke-width="2" width="150" x="25" y="25"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="100.0" y="66.0">IntenÃ§Ã£o e contexto</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="100.0" y="66.0">IntenêÂ§êÂ£o e contexto</text>
 </g>
 <path d="M354 91 H367 V117 H372" fill="none" marker-end="url(#d1-1-4-arrow)" opacity=".6" stroke="#34d399" stroke-width="1.8"></path>
 <g>
 <rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="200" y="51"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="275.0" y="92.0">Dados confiÃ¡veis</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="275.0" y="92.0">Dados confiêÂ¡veis</text>
 </g>
 <path d="M529 117 H542 V143 H547" fill="none" marker-end="url(#d1-1-4-arrow)" opacity=".6" stroke="#34d399" stroke-width="1.8"></path>
 <g>
 <rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="375" y="77"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="450.0" y="118.0">ExecuÃ§Ã£o com travas</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="450.0" y="118.0">ExecuêÂ§êÂ£o com travas</text>
 </g>
 <g>
 <rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="550" y="103"></rect>
@@ -638,18 +638,18 @@ Como verificar: as quatro linhas aparecem e a IA fez pelo menos uma pergunta sob
 </g>
 </svg>
 </div>
-<figcaption>Os sete passos se agrupam em quatro fases; a Ãºltima devolve aprendizado para a primeira.</figcaption>
+<figcaption>Os sete passos se agrupam em quatro fases; a êÂºltima devolve aprendizado para a primeira.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m1-1-t4-p1" id="m1-1-t4-p1">O trabalho com agentes segue um fluxo: IntenÃ§Ã£o â†’ Contexto â†’ Dados â†’ ExecuÃ§Ã£o â†’ AvaliaÃ§Ã£o â†’ SupervisÃ£o â†’ EvoluÃ§Ã£o. Fonte da verdade Ã© o lugar oficial de onde vem a informaÃ§Ã£o certa, como a agenda do sistema, e nÃ£o a planilha antiga. Autonomia Ã© quanta liberdade o agente tem para agir sem pedir licenÃ§a. Guardrail Ã© uma trava que impede aÃ§Ãµes proibidas, e log Ã© o registro do que o agente fez, para vocÃª conferir depois.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m1-1-t4-p1" id="m1-1-t4-p1">O trabalho com agentes segue um fluxo: IntenêÂ§êÂ£o ê¢â â Contexto ê¢â â Dados ê¢â â ExecuêÂ§êÂ£o ê¢â â AvaliaêÂ§êÂ£o ê¢â â SupervisêÂ£o ê¢â â EvoluêÂ§êÂ£o. Fonte da verdade êÂ© o lugar oficial de onde vem a informaêÂ§êÂ£o certa, como a agenda do sistema, e nêÂ£o a planilha antiga. Autonomia êÂ© quanta liberdade o agente tem para agir sem pedir licenêÂ§a. Guardrail êÂ© uma trava que impede aêÂ§êÂµes proibidas, e log êÂ© o registro do que o agente fez, para vocêÂª conferir depois.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m1-1-t4-p2" id="m1-1-t4-p2">Quando algo dÃ¡ errado, o fluxo mostra onde procurar: intenÃ§Ã£o vaga, contexto faltando, dado errado ou avaliaÃ§Ã£o ausente. Sem esse mapa, a reaÃ§Ã£o comum Ã© trocar de ferramenta, quando o problema estava num passo anterior. E o fluxo nÃ£o termina na execuÃ§Ã£o: o que vocÃª aprende volta para melhorar a intenÃ§Ã£o.</p>
+<p data-ARCKHê-block="m1-1-t4-p2" id="m1-1-t4-p2">Quando algo dêÂ¡ errado, o fluxo mostra onde procurar: intenêÂ§êÂ£o vaga, contexto faltando, dado errado ou avaliaêÂ§êÂ£o ausente. Sem esse mapa, a reaêÂ§êÂ£o comum êÂ© trocar de ferramenta, quando o problema estava num passo anterior. E o fluxo nêÂ£o termina na execuêÂ§êÂ£o: o que vocêÂª aprende volta para melhorar a intenêÂ§êÂ£o.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
-<strong>Preparar</strong>intenÃ§Ã£o e contexto antes de agir.</div>
+<strong>Preparar</strong>intenêÂ§êÂ£o e contexto antes de agir.</div>
 <div class="key">
 <strong>Alimentar</strong>dados da fonte da verdade.</div>
 <div class="key">
@@ -659,56 +659,56 @@ Como verificar: as quatro linhas aparecem e a IA fez pelo menos uma pergunta sob
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 1.1.4</span>
+<span>EXEMPLO COMENTADO êÂ· 1.1.4</span>
 <button data-copy="code-1-1-4">Copiar exemplo</button>
 </div>
 <pre id="code-1-1-4">
 <code>Objetivo: diagnosticar em que passo do fluxo um problema nasceu.
 
 Cole no ChatGPT ou Claude:
-â€œUse este fluxo: 1 IntenÃ§Ã£o, 2 Contexto, 3 Dados, 4 ExecuÃ§Ã£o, 5 AvaliaÃ§Ã£o, 6 SupervisÃ£o, 7 EvoluÃ§Ã£o.
-Aconteceu isto com a IA no meu trabalho: &lt;ex.: mandou preÃ§o antigo para um cliente&gt;.
-Diga em qual passo o problema nasceu, por quÃª, e qual a menor correÃ§Ã£o possÃ­vel nesse passo.â€
+ê¢â¬ÅUse este fluxo: 1 IntenêÂ§êÂ£o, 2 Contexto, 3 Dados, 4 ExecuêÂ§êÂ£o, 5 AvaliaêÂ§êÂ£o, 6 SupervisêÂ£o, 7 EvoluêÂ§êÂ£o.
+Aconteceu isto com a IA no meu trabalho: &lt;ex.: mandou preêÂ§o antigo para um cliente&gt;.
+Diga em qual passo o problema nasceu, por quêÂª, e qual a menor correêÂ§êÂ£o possêÂ­vel nesse passo.ê¢â¬Â
 
-Como verificar: a IA aponta um passo especÃ­fico, como Dados, e sugere uma correÃ§Ã£o pequena, como definir a tabela de preÃ§os oficial.</code>
+Como verificar: a IA aponta um passo especêÂ­fico, como Dados, e sugere uma correêÂ§êÂ£o pequena, como definir a tabela de preêÂ§os oficial.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ Diante de um erro, pergunte primeiro em que passo do fluxo ele nasceu.</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ Diante de um erro, pergunte primeiro em que passo do fluxo ele nasceu.</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— Trocar de ferramenta de IA a cada erro sem olhar intenÃ§Ã£o, contexto e dados.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ Trocar de ferramenta de IA a cada erro sem olhar intenêÂ§êÂ£o, contexto e dados.</p>
 </div>
 </div>
 <aside class="tip">
-<strong>Leve para o seu agente.</strong> Os sete passos se agrupam em quatro fases; a Ãºltima devolve aprendizado para a primeira. Use essa ideia para revisar a ficha do seu agente antes de avanÃ§ar.</aside>
+<strong>Leve para o seu agente.</strong> Os sete passos se agrupam em quatro fases; a êÂºltima devolve aprendizado para a primeira. Use essa ideia para revisar a ficha do seu agente antes de avanêÂ§ar.</aside>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Relembre um erro que a IA cometeu com vocÃª e classifique em qual dos sete passos ele nasceu.</p>
+<p>Relembre um erro que a IA cometeu com vocêÂª e classifique em qual dos sete passos ele nasceu.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Na maioria dos casos o erro nasce em Contexto ou Dados: faltou uma regra ou a informaÃ§Ã£o estava desatualizada. A correÃ§Ã£o costuma ser uma linha a mais nas instruÃ§Ãµes, nÃ£o uma ferramenta nova.</p>
+<p>Na maioria dos casos o erro nasce em Contexto ou Dados: faltou uma regra ou a informaêÂ§êÂ£o estava desatualizada. A correêÂ§êÂ£o costuma ser uma linha a mais nas instruêÂ§êÂµes, nêÂ£o uma ferramenta nova.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-1-1#topico-5" id="topico-5">
+<section class="lesson" data-ARCKHê-topic="modulo-1-1#topico-5" id="topico-5">
 <div class="lesson-head">
 <span class="circle">5</span>
 <h2>Pessoas + Processos + Agentes</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Pessoas â†’ Processos â†’ Agentes â†’ Lista Ãºnica" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Pessoas ê¢â â Processos ê¢â â Agentes ê¢â â Lista êÂºnica" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d1-1-5-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#34d399" opacity=".13" r="1"></circle>
@@ -744,89 +744,89 @@ Como verificar: a IA aponta um passo especÃ­fico, como Dados, e sugere uma cor
 </g>
 <g>
 <rect fill="#111827" height="64" rx="10" stroke="#38bdf8" stroke-width="2" width="240" x="40" y="116"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="160.0" y="153.0">Lista Ãºnica</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="160.0" y="153.0">Lista êÂºnica</text>
 </g>
 </svg>
 </div>
-<figcaption>As trÃªs dimensÃµes precisam de um ponto de encontro: uma lista Ãºnica de agentes com dono e processo definidos.</figcaption>
+<figcaption>As trêÂªs dimensêÂµes precisam de um ponto de encontro: uma lista êÂºnica de agentes com dono e processo definidos.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m1-1-t5-p1" id="m1-1-t5-p1">Adotar agentes numa empresa nÃ£o Ã© sÃ³ uma questÃ£o de tecnologia. Sem coordenaÃ§Ã£o, cada pessoa cria o seu agente, a sua planilha e as suas regras, e surgem agentes duplicados ou conflitantes: dois agentes respondendo o mesmo cliente com informaÃ§Ãµes diferentes. A gestÃ£o passa a cuidar de trÃªs coisas ao mesmo tempo: pessoas, processos e agentes.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m1-1-t5-p1" id="m1-1-t5-p1">Adotar agentes numa empresa nêÂ£o êÂ© sêÂ³ uma questêÂ£o de tecnologia. Sem coordenaêÂ§êÂ£o, cada pessoa cria o seu agente, a sua planilha e as suas regras, e surgem agentes duplicados ou conflitantes: dois agentes respondendo o mesmo cliente com informaêÂ§êÂµes diferentes. A gestêÂ£o passa a cuidar de trêÂªs coisas ao mesmo tempo: pessoas, processos e agentes.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m1-1-t5-p2" id="m1-1-t5-p2">Um agente bem feito dentro de um processo bagunÃ§ado piora a bagunÃ§a, sÃ³ que mais rÃ¡pido. Numa clÃ­nica pequena, se a recepcionista e o dono ligarem cada um o seu robÃ´ de WhatsApp, o paciente recebe duas mensagens diferentes. Coordenar Ã© saber quem Ã© o responsÃ¡vel por cada agente e qual processo ele atende.</p>
+<p data-ARCKHê-block="m1-1-t5-p2" id="m1-1-t5-p2">Um agente bem feito dentro de um processo bagunêÂ§ado piora a bagunêÂ§a, sêÂ³ que mais rêÂ¡pido. Numa clêÂ­nica pequena, se a recepcionista e o dono ligarem cada um o seu robêÂ´ de WhatsApp, o paciente recebe duas mensagens diferentes. Coordenar êÂ© saber quem êÂ© o responsêÂ¡vel por cada agente e qual processo ele atende.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
 <strong>Pessoas</strong>quem define, aprova e responde por cada agente.</div>
 <div class="key">
-<strong>Processos</strong>qual rotina o agente atende, do inÃ­cio ao fim.</div>
+<strong>Processos</strong>qual rotina o agente atende, do inêÂ­cio ao fim.</div>
 <div class="key">
-<strong>Agentes</strong>o que cada um faz e o que nÃ£o faz.</div>
+<strong>Agentes</strong>o que cada um faz e o que nêÂ£o faz.</div>
 <div class="key">
-<strong>CoordenaÃ§Ã£o</strong>uma lista Ãºnica para evitar duplicados.</div>
+<strong>CoordenaêÂ§êÂ£o</strong>uma lista êÂºnica para evitar duplicados.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 1.1.5</span>
+<span>EXEMPLO COMENTADO êÂ· 1.1.5</span>
 <button data-copy="code-1-1-5">Copiar exemplo</button>
 </div>
 <pre id="code-1-1-5">
-<code>Objetivo: montar o inventÃ¡rio de agentes e automaÃ§Ãµes do seu negÃ³cio.
+<code>Objetivo: montar o inventêÂ¡rio de agentes e automaêÂ§êÂµes do seu negêÂ³cio.
 
-Copie esta tabela e preencha, uma linha por agente ou automaÃ§Ã£o que jÃ¡ existe:
-Agente ou automaÃ§Ã£o ; O que faz ; Processo que atende ; Dono (pessoa) ; Fonte da informaÃ§Ã£o
-&lt;ex.: robÃ´ do WhatsApp&gt; ; &lt;responde horÃ¡rio&gt; ; &lt;atendimento&gt; ; &lt;Ana&gt; ; &lt;site da loja&gt;
+Copie esta tabela e preencha, uma linha por agente ou automaêÂ§êÂ£o que jêÂ¡ existe:
+Agente ou automaêÂ§êÂ£o ; O que faz ; Processo que atende ; Dono (pessoa) ; Fonte da informaêÂ§êÂ£o
+&lt;ex.: robêÂ´ do WhatsApp&gt; ; &lt;responde horêÂ¡rio&gt; ; &lt;atendimento&gt; ; &lt;Ana&gt; ; &lt;site da loja&gt;
 
-Depois cole no ChatGPT ou Claude: â€œAponte agentes duplicados, conflitantes ou sem dono nesta tabela.â€
+Depois cole no ChatGPT ou Claude: ê¢â¬ÅAponte agentes duplicados, conflitantes ou sem dono nesta tabela.ê¢â¬Â
 
 Como verificar: toda linha tem um dono com nome e nenhum processo aparece com dois agentes fazendo a mesma coisa.</code>
 </pre>
 </div>
 <div class="timeline">
-<h3>Do conceito Ã  aÃ§Ã£o</h3>
+<h3>Do conceito êÂ  aêÂ§êÂ£o</h3>
 <ol>
-<li>Pessoas: identificar a condiÃ§Ã£o inicial.</li>
-<li>Processos: aplicar a decisÃ£o descrita.</li>
+<li>Pessoas: identificar a condiêÂ§êÂ£o inicial.</li>
+<li>Processos: aplicar a decisêÂ£o descrita.</li>
 <li>Agentes: conferir o efeito no exemplo.</li>
-<li>Lista Ãºnica: registrar a evidÃªncia de saÃ­da.</li>
+<li>Lista êÂºnica: registrar a evidêÂªncia de saêÂ­da.</li>
 </ol>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ Mantenha uma lista Ãºnica de agentes, cada um com um dono com nome.</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ Mantenha uma lista êÂºnica de agentes, cada um com um dono com nome.</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— Deixar cada pessoa ligar a sua prÃ³pria automaÃ§Ã£o sem avisar ninguÃ©m.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ Deixar cada pessoa ligar a sua prêÂ³pria automaêÂ§êÂ£o sem avisar ninguêÂ©m.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>FaÃ§a o inventÃ¡rio acima com pelo menos trÃªs itens, incluindo automaÃ§Ãµes simples como resposta automÃ¡tica de e-mail.</p>
+<p>FaêÂ§a o inventêÂ¡rio acima com pelo menos trêÂªs itens, incluindo automaêÂ§êÂµes simples como resposta automêÂ¡tica de e-mail.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Ã‰ comum descobrir automaÃ§Ãµes esquecidas ou sem dono. Agente sem dono nÃ£o Ã© revisado, e o que nÃ£o Ã© revisado acaba repetindo erro sem ninguÃ©m notar.</p>
+<p>êâ° comum descobrir automaêÂ§êÂµes esquecidas ou sem dono. Agente sem dono nêÂ£o êÂ© revisado, e o que nêÂ£o êÂ© revisado acaba repetindo erro sem ninguêÂ©m notar.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-1-1#topico-6" id="topico-6">
+<section class="lesson" data-ARCKHê-topic="modulo-1-1#topico-6" id="topico-6">
 <div class="lesson-head">
 <span class="circle">6</span>
-<h2>Sua primeira delegaÃ§Ã£o hoje</h2>
+<h2>Sua primeira delegaêÂ§êÂ£o hoje</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Escolha a tarefa â†’ 7 perguntas â†’ NÃ­vel calculado â†’ 3 testes" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Escolha a tarefa ê¢â â 7 perguntas ê¢â â NêÂ­vel calculado ê¢â â 3 testes" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d1-1-6-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#34d399" opacity=".13" r="1"></circle>
@@ -857,7 +857,7 @@ Como verificar: toda linha tem um dono com nome e nenhum processo aparece com do
 <path d="M520 83 H532 V56 H542" fill="none" marker-end="url(#d1-1-6-arrow)" opacity=".6" stroke="#34d399" stroke-width="1.8"></path>
 <g>
 <rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="370" y="51"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="87.0">NÃ­vel calculado</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="87.0">NêÂ­vel calculado</text>
 </g>
 <g>
 <rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="545" y="24"></rect>
@@ -865,13 +865,13 @@ Como verificar: toda linha tem um dono com nome e nenhum processo aparece com do
 </g>
 </svg>
 </div>
-<figcaption>A primeira delegaÃ§Ã£o segue quatro passos, e o nÃ­vel Ã© consequÃªncia das respostas, nÃ£o uma escolha livre.</figcaption>
+<figcaption>A primeira delegaêÂ§êÂ£o segue quatro passos, e o nêÂ­vel êÂ© consequêÂªncia das respostas, nêÂ£o uma escolha livre.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m1-1-t6-p1" id="m1-1-t6-p1">A melhor forma de entender a virada Ã© delegar uma tarefa pequena de verdade, passando pelas sete perguntas: intenÃ§Ã£o, contexto, dados, critÃ©rio de sucesso, autonomia, observaÃ§Ã£o e supervisÃ£o. A Ficha do Agente faz essas perguntas e calcula o nÃ­vel de autonomia, de N0 (sÃ³ consulta) a N4 (toca um processo inteiro). VocÃª sai com uma instruÃ§Ã£o pronta, trÃªs testes e uma checklist.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m1-1-t6-p1" id="m1-1-t6-p1">A melhor forma de entender a virada êÂ© delegar uma tarefa pequena de verdade, passando pelas sete perguntas: intenêÂ§êÂ£o, contexto, dados, critêÂ©rio de sucesso, autonomia, observaêÂ§êÂ£o e supervisêÂ£o. A Ficha do Agente faz essas perguntas e calcula o nêÂ­vel de autonomia, de N0 (sêÂ³ consulta) a N4 (toca um processo inteiro). VocêÂª sai com uma instruêÂ§êÂ£o pronta, trêÂªs testes e uma checklist.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m1-1-t6-p2" id="m1-1-t6-p2">Ler sobre gestÃ£o de agentes nÃ£o muda nada; fazer uma ficha muda. O nÃ­vel calculado mostra na prÃ¡tica a regra central: se a tarefa envolve dinheiro, aÃ§Ã£o que nÃ£o se desfaz ou gente de fora, o agente fica em N2, e nada sai sem o seu OK. ComeÃ§ar pequeno e baixo Ã© o caminho seguro para subir depois com evidÃªncia.</p>
+<p data-ARCKHê-block="m1-1-t6-p2" id="m1-1-t6-p2">Ler sobre gestêÂ£o de agentes nêÂ£o muda nada; fazer uma ficha muda. O nêÂ­vel calculado mostra na prêÂ¡tica a regra central: se a tarefa envolve dinheiro, aêÂ§êÂ£o que nêÂ£o se desfaz ou gente de fora, o agente fica em N2, e nada sai sem o seu OK. ComeêÂ§ar pequeno e baixo êÂ© o caminho seguro para subir depois com evidêÂªncia.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
@@ -880,101 +880,101 @@ Como verificar: toda linha tem um dono com nome e nenhum processo aparece com do
 <div class="key">
 <strong>Responder</strong>as sete perguntas com exemplos reais.</div>
 <div class="key">
-<strong>Calcular</strong>o nÃ­vel sai da regra, nÃ£o do gosto.</div>
+<strong>Calcular</strong>o nêÂ­vel sai da regra, nêÂ£o do gosto.</div>
 <div class="key">
-<strong>Testar</strong>rodar os trÃªs testes antes de confiar.</div>
+<strong>Testar</strong>rodar os trêÂªs testes antes de confiar.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 1.1.6</span>
+<span>EXEMPLO COMENTADO êÂ· 1.1.6</span>
 <button data-copy="code-1-1-6">Copiar exemplo</button>
 </div>
 <pre id="code-1-1-6">
 <code>Objetivo: fazer a sua primeira ficha de agente em 10 minutos.
 
-Caminho A (formulÃ¡rio): abra https://linnoff88-dev.github.io/
-Leia a ficha pronta da clÃ­nica e depois troque os campos pela sua tarefa: &lt;sua tarefa&gt;.
+Caminho A (formulêÂ¡rio): abra https://linnoff88-dev.github.io/
+Leia a ficha pronta da clêÂ­nica e depois troque os campos pela sua tarefa: &lt;sua tarefa&gt;.
 Outras fichas prontas: https://linnoff88-dev.github.io/
 
 Caminho B (conversa), cole no ChatGPT ou Claude:
-â€œSeja meu entrevistador de gestÃ£o de agentes. FaÃ§a UMA pergunta por vez, em linguagem simples, nesta ordem: intenÃ§Ã£o, contexto, dados, critÃ©rio de sucesso, autonomia, observaÃ§Ã£o, supervisÃ£o. No fim calcule o nÃ­vel: consulta N0; rascunho N1; executa N3; processo inteiro N4; se envolver dinheiro, aÃ§Ã£o irreversÃ­vel ou gente de fora, no mÃ¡ximo N2; sem fonte oficial, no mÃ¡ximo N1. Entregue a ficha, a instruÃ§Ã£o pronta, 3 testes e a checklist. Minha tarefa: &lt;sua tarefa&gt;.â€
+ê¢â¬ÅSeja meu entrevistador de gestêÂ£o de agentes. FaêÂ§a UMA pergunta por vez, em linguagem simples, nesta ordem: intenêÂ§êÂ£o, contexto, dados, critêÂ©rio de sucesso, autonomia, observaêÂ§êÂ£o, supervisêÂ£o. No fim calcule o nêÂ­vel: consulta N0; rascunho N1; executa N3; processo inteiro N4; se envolver dinheiro, aêÂ§êÂ£o irreversêÂ­vel ou gente de fora, no mêÂ¡ximo N2; sem fonte oficial, no mêÂ¡ximo N1. Entregue a ficha, a instruêÂ§êÂ£o pronta, 3 testes e a checklist. Minha tarefa: &lt;sua tarefa&gt;.ê¢â¬Â
 
-Como verificar: a ficha da clÃ­nica sai N2, porque a mensagem vai para gente de fora e nÃ£o se desfaz; a sua ficha deve trazer o nÃ­vel com o motivo em uma frase.</code>
+Como verificar: a ficha da clêÂ­nica sai N2, porque a mensagem vai para gente de fora e nêÂ£o se desfaz; a sua ficha deve trazer o nêÂ­vel com o motivo em uma frase.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ Comece por uma tarefa pequena e aceite o nÃ­vel que a regra calcular.</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ Comece por uma tarefa pequena e aceite o nêÂ­vel que a regra calcular.</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— Subir o nÃ­vel na mÃ£o para â€œganhar tempoâ€ antes de ter evidÃªncia.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ Subir o nêÂ­vel na mêÂ£o para ê¢â¬Åganhar tempoê¢â¬Â antes de ter evidêÂªncia.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Abra a galeria, escolha a ficha mais parecida com a sua Ã¡rea e anote o nÃ­vel e o motivo.</p>
+<p>Abra a galeria, escolha a ficha mais parecida com a sua êÂ¡rea e anote o nêÂ­vel e o motivo.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Exemplos: advocacia sai N0, porque sÃ³ pesquisa; salÃ£o sai N1, porque sÃ³ prepara rascunhos; restaurante chega a N3, porque executa algo interno e reversÃ­vel. Se a sua tarefa fala com cliente, espere N2.</p>
+<p>Exemplos: advocacia sai N0, porque sêÂ³ pesquisa; salêÂ£o sai N1, porque sêÂ³ prepara rascunhos; restaurante chega a N3, porque executa algo interno e reversêÂ­vel. Se a sua tarefa fala com cliente, espere N2.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="quiz" data-ARCKHÉ-check="q-1-1">
+<section class="quiz" data-ARCKHê-check="q-1-1">
 <span class="eyebrow">CHECAGEM SEM BLOQUEIO</span>
 <h2>Confira seu entendimento</h2>
-<p>Qual Ã© a principal diferenÃ§a entre usar a IA como ferramenta e trabalhar com um agente de IA?</p>
+<p>Qual êÂ© a principal diferenêÂ§a entre usar a IA como ferramenta e trabalhar com um agente de IA?</p>
 <div class="quiz-options">
-<button data-ARCKHÉ-check-option="0">O agente usa um modelo de IA mais caro e mais inteligente.</button>
-<button data-ARCKHÉ-check-option="1">O agente recebe um objetivo e executa passos com ferramentas; vocÃª passa a definir, acompanhar e avaliar.</button>
-<button data-ARCKHÉ-check-option="2">O agente dispensa a revisÃ£o humana porque decide sozinho.</button>
+<button data-ARCKHê-check-option="0">O agente usa um modelo de IA mais caro e mais inteligente.</button>
+<button data-ARCKHê-check-option="1">O agente recebe um objetivo e executa passos com ferramentas; vocêÂª passa a definir, acompanhar e avaliar.</button>
+<button data-ARCKHê-check-option="2">O agente dispensa a revisêÂ£o humana porque decide sozinho.</button>
 </div>
-<div aria-live="polite" data-ARCKHÉ-check-feedback="" role="status">
+<div aria-live="polite" data-ARCKHê-check-feedback="" role="status">
 </div>
 </section>
 <section class="module-summary">
-<h2>O que vocÃª leva deste mÃ³dulo</h2>
-<p>Explicar com as suas palavras o que Ã© um agente de IA e fazer a sua primeira delegaÃ§Ã£o com nÃ­vel de autonomia calculado.</p>
+<h2>O que vocêÂª leva deste mêÂ³dulo</h2>
+<p>Explicar com as suas palavras o que êÂ© um agente de IA e fazer a sua primeira delegaêÂ§êÂ£o com nêÂ­vel de autonomia calculado.</p>
 <ul>
-<li>O que Ã© um agente de IA.</li>
-<li>A virada: antes vocÃª executava, agora vocÃª gerencia.</li>
-<li>AutomaÃ§Ã£o orientada por intenÃ§Ã£o.</li>
+<li>O que êÂ© um agente de IA.</li>
+<li>A virada: antes vocêÂª executava, agora vocêÂª gerencia.</li>
+<li>AutomaêÂ§êÂ£o orientada por intenêÂ§êÂ£o.</li>
 <li>O novo fluxo de trabalho.</li>
 <li>Pessoas + Processos + Agentes.</li>
-<li>Sua primeira delegaÃ§Ã£o hoje.</li>
+<li>Sua primeira delegaêÂ§êÂ£o hoje.</li>
 </ul>
-<p>PrÃ³xima aÃ§Ã£o: aplique o que aprendeu na ficha do seu agente e anote o que ainda precisa de revisÃ£o.</p>
+<p>PrêÂ³xima aêÂ§êÂ£o: aplique o que aprendeu na ficha do seu agente e anote o que ainda precisa de revisêÂ£o.</p>
 </section>
 <div class="actions">
-<a class="btn" href="index.html">â† Mapa da trilha</a>
-<a class="btn cta" href="../trilha1/modulo-1-2.html">PrÃ³ximo: Separe o marketing do mÃ©todo â†’</a>
+<a class="btn" href="index.html">ê¢â Â Mapa da trilha</a>
+<a class="btn cta" href="../trilha1/modulo-1-2.html">PrêÂ³ximo: Separe o marketing do mêÂ©todo ê¢â â</a>
 </div>
 </article>
 </div>
-<p class="muted">ReferÃªncia deste mÃ³dulo: materiais do projeto 7PA e <a href="../../index.html#fontes">fontes e critÃ©rios editoriais do curso</a>.</p>
+<p class="muted">ReferêÂªncia deste mêÂ³dulo: materiais do projeto 7PA e <a href="../../index.html#fontes">fontes e critêÂ©rios editoriais do curso</a>.</p>
 </main>
 <footer>
-<div class="wrap">GestÃ£o de Agentes de IA: os 7 PrincÃ­pios Â· ARCKHÉ AI Â· v1.0.0 Â· Curso em portuguÃªs<br/>Material educativo autoral do projeto 7PA. Progresso salvo neste navegador; exporte uma cÃ³pia em Minha jornada.<br/>
-<a href="../../index.html#fontes">Fontes e critÃ©rios editoriais</a> Â· <a href="https://linnoff88-dev.github.io/ rel="noopener" target="_blank">Ficha do Agente</a> Â· <a download="" href="../../materiais/entrevistador.md">Prompt entrevistador</a>
+<div class="wrap">GestêÂ£o de Agentes de IA: os 7 PrincêÂ­pios êÂ· ARCKHê AI êÂ· v1.0.0 êÂ· Curso em portuguêÂªs<br/>Material educativo autoral do projeto 7PA. Progresso salvo neste navegador; exporte uma cêÂ³pia em Minha jornada.<br/>
+<a href="../../index.html#fontes">Fontes e critêÂ©rios editoriais</a> êÂ· <a href="https://linnoff88-dev.github.io/ rel="noopener" target="_blank">Ficha do Agente</a> êÂ· <a download="" href="../../materiais/entrevistador.md">Prompt entrevistador</a>
 </div>
 </footer>
-<dialog aria-label="Leitura do mÃ³dulo" id="module-modal">
-<button data-close-modal="">Fechar mÃ³dulo</button>
-<iframe title="ConteÃºdo completo do mÃ³dulo">
+<dialog aria-label="Leitura do mêÂ³dulo" id="module-modal">
+<button data-close-modal="">Fechar mêÂ³dulo</button>
+<iframe title="ConteêÂºdo completo do mêÂ³dulo">
 </iframe>
 </dialog>
-<script id="quiz-data" type="application/json">{"id": "q-1-1", "q": "Qual Ã© a principal diferenÃ§a entre usar a IA como ferramenta e trabalhar com um agente de IA?", "options": ["O agente usa um modelo de IA mais caro e mais inteligente.", "O agente recebe um objetivo e executa passos com ferramentas; vocÃª passa a definir, acompanhar e avaliar.", "O agente dispensa a revisÃ£o humana porque decide sozinho."], "answer": "1", "explain": {"0": "A virada nÃ£o estÃ¡ no modelo, e sim no papel: o agente age sobre um objetivo usando ferramentas, e vocÃª sai da execuÃ§Ã£o para a gestÃ£o. A revisÃ£o humana continua necessÃ¡ria, sobretudo quando hÃ¡ dinheiro, aÃ§Ã£o irreversÃ­vel ou gente de fora.", "1": "A virada nÃ£o estÃ¡ no modelo, e sim no papel: o agente age sobre um objetivo usando ferramentas, e vocÃª sai da execuÃ§Ã£o para a gestÃ£o. A revisÃ£o humana continua necessÃ¡ria, sobretudo quando hÃ¡ dinheiro, aÃ§Ã£o irreversÃ­vel ou gente de fora.", "2": "A virada nÃ£o estÃ¡ no modelo, e sim no papel: o agente age sobre um objetivo usando ferramentas, e vocÃª sai da execuÃ§Ã£o para a gestÃ£o. A revisÃ£o humana continua necessÃ¡ria, sobretudo quando hÃ¡ dinheiro, aÃ§Ã£o irreversÃ­vel ou gente de fora."}}</script>
+<script id="quiz-data" type="application/json">{"id": "q-1-1", "q": "Qual êÂ© a principal diferenêÂ§a entre usar a IA como ferramenta e trabalhar com um agente de IA?", "options": ["O agente usa um modelo de IA mais caro e mais inteligente.", "O agente recebe um objetivo e executa passos com ferramentas; vocêÂª passa a definir, acompanhar e avaliar.", "O agente dispensa a revisêÂ£o humana porque decide sozinho."], "answer": "1", "explain": {"0": "A virada nêÂ£o estêÂ¡ no modelo, e sim no papel: o agente age sobre um objetivo usando ferramentas, e vocêÂª sai da execuêÂ§êÂ£o para a gestêÂ£o. A revisêÂ£o humana continua necessêÂ¡ria, sobretudo quando hêÂ¡ dinheiro, aêÂ§êÂ£o irreversêÂ­vel ou gente de fora.", "1": "A virada nêÂ£o estêÂ¡ no modelo, e sim no papel: o agente age sobre um objetivo usando ferramentas, e vocêÂª sai da execuêÂ§êÂ£o para a gestêÂ£o. A revisêÂ£o humana continua necessêÂ¡ria, sobretudo quando hêÂ¡ dinheiro, aêÂ§êÂ£o irreversêÂ­vel ou gente de fora.", "2": "A virada nêÂ£o estêÂ¡ no modelo, e sim no papel: o agente age sobre um objetivo usando ferramentas, e vocêÂª sai da execuêÂ§êÂ£o para a gestêÂ£o. A revisêÂ£o humana continua necessêÂ¡ria, sobretudo quando hêÂ¡ dinheiro, aêÂ§êÂ£o irreversêÂ­vel ou gente de fora."}}</script>
 <script src="../../assets/learn.js">
 </script>
 <script src="../../assets/course.js">
 </script>
-<nav aria-label="Idioma do curso" data-course-languages=""><a aria-current="page" href="modulo-1-1.html" hreflang="pt-BR" lang="pt-BR">PortuguÃªs</a><a href="../../en/curso/trilha1/modulo-1-1.html" hreflang="en" lang="en">English</a><a href="../../es/curso/trilha1/modulo-1-1.html" hreflang="es" lang="es">EspaÃ±ol</a></nav><script data-course-language-hash="">document.querySelectorAll('[data-course-languages] a').forEach(function(a){a.addEventListener('click',function(){a.href=a.getAttribute('href').split('#')[0]+location.hash;});});</script></body>
+<nav aria-label="Idioma do curso" data-course-languages=""><a aria-current="page" href="modulo-1-1.html" hreflang="pt-BR" lang="pt-BR">PortuguêÂªs</a><a href="../../en/curso/trilha1/modulo-1-1.html" hreflang="en" lang="en">English</a><a href="../../es/curso/trilha1/modulo-1-1.html" hreflang="es" lang="es">EspaêÂ±ol</a></nav><script data-course-language-hash="">document.querySelectorAll('[data-course-languages] a').forEach(function(a){a.addEventListener('click',function(){a.href=a.getAttribute('href').split('#')[0]+location.hash;});});</script></body>
 </html>

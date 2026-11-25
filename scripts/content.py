@@ -1,13 +1,13 @@
-"""Conteúdo autoral do curso Gestão de Agentes de IA: os 7 Princípios.
+"""Conteúdo autoral do curso Gestêo de Agentes de IA: os 7 Princípios.
 Fonte: ~/projetos/7pa (conteudo/, guia/, galeria, skill ficha-agente) e ~/projetos/7pa-segredo.
 Cada trilha vive em content_t<N>.py e é executada neste namespace (usa module() e topic())."""
 from pathlib import Path
 
 TRACKS = [
  ('A virada', 'Da IA que responde à IA que trabalha, e o que muda no seu papel.', 'emerald', '01'),
- ('Delegar bem', 'Intenção, contexto, dados e critério: o que o agente precisa saber antes de começar.', 'blue', '02'),
- ('Autonomia e supervisão', 'Quanta liberdade dar, como acompanhar e quando subir de nível.', 'purple', '03'),
- ('O segredo e o projeto', 'Gestão de gente com outro nome, agentes de código e o seu agente em produção.', 'amber', '04'),
+ ('Delegar bem', 'Intençêo, contexto, dados e critério: o que o agente precisa saber antes de começar.', 'blue', '02'),
+ ('Autonomia e supervisêo', 'Quanta liberdade dar, como acompanhar e quando subir de nível.', 'purple', '03'),
+ ('O segredo e o projeto', 'Gestêo de gente com outro nome, agentes de código e o seu agente em produçêo.', 'amber', '04'),
 ]
 MODULES = []
 

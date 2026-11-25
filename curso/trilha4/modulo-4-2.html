@@ -5,11 +5,11 @@
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('ARCKHÉ.prefs');
+      var raw = localStorage.getItem('ARCKHê.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -19,19 +19,19 @@
         // fallback ao tema legado do v1
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
       }
     } catch (e) { p = clone(DEF); }
 
     // mapa tema -> (.dark on/off, data-theme, color-scheme)
     var THEMES = {
-      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },  // herda eixo atual
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
 
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
@@ -48,7 +48,7 @@
     // variaveis de leitura (espelham learn.js / learn.css) ANTES do paint
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');               // :root em %, nunca px
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -76,31 +76,31 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Projeto final: seu agente em produÃ§Ã£o | GestÃ£o de Agentes de IA Â· ARCKHÉ</title>
-<meta content="Curso de gestÃ£o de agentes de IA: intenÃ§Ã£o, contexto, dados, critÃ©rio de sucesso, autonomia com limites, observaÃ§Ã£o e supervisÃ£o humana. Com a Ficha do Agente, galeria de casos e projeto final." name="description"/>
-<meta content="gestao-agentes-7pa" name="ARCKHÉ-course"/>
+<title>Projeto final: seu agente em produêÂ§êÂ£o | GestêÂ£o de Agentes de IA êÂ· ARCKHê</title>
+<meta content="Curso de gestêÂ£o de agentes de IA: intenêÂ§êÂ£o, contexto, dados, critêÂ©rio de sucesso, autonomia com limites, observaêÂ§êÂ£o e supervisêÂ£o humana. Com a Ficha do Agente, galeria de casos e projeto final." name="description"/>
+<meta content="gestao-agentes-7pa" name="ARCKHê-course"/>
 <meta content="../../" name="course-root"/>
-<script data-ARCKHÉ-manifest="" type="application/json">{"course": "gestao-agentes-7pa", "tracks": [{"n": "1", "title": "A virada", "modules": [{"id": "1-1", "title": "Da ferramenta Ã  equipe", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separe o marketing do mÃ©todo", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bem", "modules": [{"id": "2-1", "title": "IntenÃ§Ã£o e contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Dados confiÃ¡veis e critÃ©rio de sucesso", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomia e supervisÃ£o", "modules": [{"id": "3-1", "title": "Autonomia com limites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "ObservaÃ§Ã£o e supervisÃ£o", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "O segredo e o projeto", "modules": [{"id": "4-1", "title": "O segredo: vocÃª jÃ¡ sabe isso", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Projeto final: seu agente em produÃ§Ã£o", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
+<script data-ARCKHê-manifest="" type="application/json">{"course": "gestao-agentes-7pa", "tracks": [{"n": "1", "title": "A virada", "modules": [{"id": "1-1", "title": "Da ferramenta êÂ  equipe", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separe o marketing do mêÂ©todo", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bem", "modules": [{"id": "2-1", "title": "IntenêÂ§êÂ£o e contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Dados confiêÂ¡veis e critêÂ©rio de sucesso", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomia e supervisêÂ£o", "modules": [{"id": "3-1", "title": "Autonomia com limites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "ObservaêÂ§êÂ£o e supervisêÂ£o", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "O segredo e o projeto", "modules": [{"id": "4-1", "title": "O segredo: vocêÂª jêÂ¡ sabe isso", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Projeto final: seu agente em produêÂ§êÂ£o", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
 <link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../assets/course.css" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <link href="../../assets/patches.css" rel="stylesheet"/>
 <link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/ rel="canonical"/><style id="course-language-css">[data-course-languages]{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:1.25rem;padding:.65rem;justify-content:center;background:#111827;color:#f3f4f6}[data-course-languages] a{color:inherit;font:14px system-ui}[data-course-languages] [aria-current]{font-weight:bold;text-decoration:underline}[data-course-languages] a:focus-visible{outline:2px solid #38bdf8;outline-offset:4px}body{padding-bottom:75px}</style></head>
 <body class="track-4">
-<a class="skip" href="#conteudo">Pular para o conteÃºdo</a>
-<nav aria-label="NavegaÃ§Ã£o principal" class="site-nav">
+<a class="skip" href="#conteudo">Pular para o conteêÂºdo</a>
+<nav aria-label="NavegaêÂ§êÂ£o principal" class="site-nav">
 <div class="wrap nav-row">
-<a aria-label="7 PrincÃ­pios, inÃ­cio" class="brand" href="../../index.html">
+<a aria-label="7 PrincêÂ­pios, inêÂ­cio" class="brand" href="../../index.html">
 <svg aria-hidden="true" fill="none" viewbox="0 0 32 32">
 <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2.2"></circle>
 <circle cx="16" cy="16" fill="currentColor" r="3.2"></circle>
 <path d="M16 4v5M16 23v5M4 16h5M23 16h5" stroke="currentColor" stroke-width="2.2"></path>
 </svg>
-<span class="brand-name">7 PRINCÃPIOS</span>
+<span class="brand-name">7 PRINCêÂPIOS</span>
 </a>
-<a class="text-sky-400" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a>
 <span aria-hidden="true" class="nav-sep">-</span>
-<a class="nav-pro text-amber-700 dark:text-slate-300" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
+<a class="nav-pro text-amber-700 dark:text-slate-300" href="https://ARCKHê.pro" rel="noopener" target="_blank">PRO</a>
 <div class="nav-links">
 <a class="" href="../../curso/trilha1/index.html">
 <span class="nav-full">A virada</span>
@@ -111,7 +111,7 @@
 <span class="nav-short">T2</span>
 </a>
 <a class="" href="../../curso/trilha3/index.html">
-<span class="nav-full">Autonomia e supervisÃ£o</span>
+<span class="nav-full">Autonomia e supervisêÂ£o</span>
 <span class="nav-short">T3</span>
 </a>
 <a aria-current="page" class="active" href="../../curso/trilha4/index.html">
@@ -129,90 +129,90 @@
 </nav>
 <div class="wrap studybar">
 <div class="tools">
-<button data-ARCKHÉ-journey-open="">Minha jornada</button>
+<button data-ARCKHê-journey-open="">Minha jornada</button>
 <button data-course-resume="">Continuar leitura</button>
 <div class="appearance-wrap">
-<button aria-controls="appearance" aria-expanded="false" data-ARCKHÉ-appearance-toggle="#appearance">AparÃªncia</button>
-<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" data-open="false" id="appearance">
+<button aria-controls="appearance" aria-expanded="false" data-ARCKHê-appearance-toggle="#appearance">AparêÂªncia</button>
+<div class="ARCKHê-appearance-pop" data-ARCKHê-appearance="" data-open="false" id="appearance">
 <h3>Tema</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
-<button aria-pressed="false" data-ARCKHÉ-set-theme="claro">Claro</button>
-<button aria-pressed="false" data-ARCKHÉ-set-theme="sepia">SÃ©pia</button>
-<button aria-pressed="false" data-ARCKHÉ-set-theme="foco">Foco</button>
-<button aria-pressed="false" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-theme="ARCKHê-dark">Escuro</button>
+<button aria-pressed="false" data-ARCKHê-set-theme="claro">Claro</button>
+<button aria-pressed="false" data-ARCKHê-set-theme="sepia">SêÂ©pia</button>
+<button aria-pressed="false" data-ARCKHê-set-theme="foco">Foco</button>
+<button aria-pressed="false" data-ARCKHê-set-theme="contraste">Alto contraste</button>
 </div>
 <h3>Fonte</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-font="inter">Inter / sistema</button>
-<button aria-pressed="false" data-ARCKHÉ-set-font="system">Sistema</button>
-<button aria-pressed="false" data-ARCKHÉ-set-font="leitura">Leitura</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-font="inter">Inter / sistema</button>
+<button aria-pressed="false" data-ARCKHê-set-font="system">Sistema</button>
+<button aria-pressed="false" data-ARCKHê-set-font="leitura">Leitura</button>
 </div>
 <h3>Tamanho</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-fontscale="100">100%</button>
-<button aria-pressed="false" data-ARCKHÉ-set-fontscale="112">112%</button>
-<button aria-pressed="false" data-ARCKHÉ-set-fontscale="125">125%</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-fontscale="100">100%</button>
+<button aria-pressed="false" data-ARCKHê-set-fontscale="112">112%</button>
+<button aria-pressed="false" data-ARCKHê-set-fontscale="125">125%</button>
 </div>
 <h3>Largura de texto</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-linewidth="60">Estreita</button>
-<button aria-pressed="false" data-ARCKHÉ-set-linewidth="68">MÃ©dia</button>
-<button aria-pressed="false" data-ARCKHÉ-set-linewidth="75">Larga</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-linewidth="60">Estreita</button>
+<button aria-pressed="false" data-ARCKHê-set-linewidth="68">MêÂ©dia</button>
+<button aria-pressed="false" data-ARCKHê-set-linewidth="75">Larga</button>
 </div>
 <h3>Entrelinha</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-leading="1.45">Compacta</button>
-<button aria-pressed="false" data-ARCKHÉ-set-leading="1.7">ConfortÃ¡vel</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-leading="1.45">Compacta</button>
+<button aria-pressed="false" data-ARCKHê-set-leading="1.7">ConfortêÂ¡vel</button>
 </div>
 <h3>Acento dos controles</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-accent="emerald">Verde</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="blue">Azul</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="purple">Roxo</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="amber">Ã‚mbar</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="teal">Turquesa</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="rose">Rosa</button>
+<div class="ARCKHê-segment">
+<button aria-pressed="false" data-ARCKHê-set-accent="emerald">Verde</button>
+<button aria-pressed="false" data-ARCKHê-set-accent="blue">Azul</button>
+<button aria-pressed="false" data-ARCKHê-set-accent="purple">Roxo</button>
+<button aria-pressed="false" data-ARCKHê-set-accent="amber">êâmbar</button>
+<button aria-pressed="false" data-ARCKHê-set-accent="teal">Turquesa</button>
+<button aria-pressed="false" data-ARCKHê-set-accent="rose">Rosa</button>
 </div>
 </div>
 </div>
 </div>
-<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="curso" role="progressbar">
+<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHê-meter="curso" role="progressbar">
 <div class="meter-top">
-<span data-ARCKHÉ-meter-frac="">0 de 0</span>
-<span data-ARCKHÉ-meter-pct="">0%</span>
+<span data-ARCKHê-meter-frac="">0 de 0</span>
+<span data-ARCKHê-meter-pct="">0%</span>
 </div>
-<div class="ARCKHÉ-bar">
-<div data-ARCKHÉ-meter-fill="">
+<div class="ARCKHê-bar">
+<div data-ARCKHê-meter-fill="">
 </div>
 </div>
 </div>
 </div>
 <noscript>
-<p class="wrap no-script">VocÃª pode ler todas as aulas sem JavaScript. Progresso, notas e controles de aparÃªncia precisam de JavaScript.</p>
+<p class="wrap no-script">VocêÂª pode ler todas as aulas sem JavaScript. Progresso, notas e controles de aparêÂªncia precisam de JavaScript.</p>
 </noscript>
 <main class="wrap" id="conteudo">
 <div class="breadcrumb">
-<a href="../../index.html">InÃ­cio</a> / <a href="index.html">O segredo e o projeto</a> / MÃ³dulo 4.2</div>
+<a href="../../index.html">InêÂ­cio</a> / <a href="index.html">O segredo e o projeto</a> / MêÂ³dulo 4.2</div>
 <header class="hero">
-<span class="pill">MÃ“DULO 4.2</span>
-<h1>Projeto final: seu agente em produÃ§Ã£o</h1>
-<p class="lead">Leve uma tarefa real da escolha Ã  primeira semana supervisionada, e depois a vÃ¡rios agentes.</p>
+<span class="pill">MêâDULO 4.2</span>
+<h1>Projeto final: seu agente em produêÂ§êÂ£o</h1>
+<p class="lead">Leve uma tarefa real da escolha êÂ  primeira semana supervisionada, e depois a vêÂ¡rios agentes.</p>
 <p>
-<strong>Ao final:</strong> Colocar um agente real para trabalhar com ficha, nÃ­vel calculado, testes aprovados e uma semana de supervisÃ£o registrada.</p>
+<strong>Ao final:</strong> Colocar um agente real para trabalhar com ficha, nêÂ­vel calculado, testes aprovados e uma semana de supervisêÂ£o registrada.</p>
 </header>
 <div class="stats">
 <div class="stat">
 <strong>6</strong>
-<span>tÃ³picos</span>
+<span>têÂ³picos</span>
 </div>
 <div class="stat">
 <strong>60 min</strong>
-<span>estimativa com prÃ¡tica</span>
+<span>estimativa com prêÂ¡tica</span>
 </div>
 <div class="stat">
 <strong>6</strong>
-<span>exercÃ­cios comentados</span>
+<span>exercêÂ­cios comentados</span>
 </div>
 <div class="stat">
 <strong>1</strong>
@@ -220,12 +220,12 @@
 </div>
 </div>
 <div class="reading-layout">
-<aside aria-label="Ãndice do mÃ³dulo" class="toc" data-ARCKHÉ-toc="">
-<h2>Neste mÃ³dulo</h2>
-<span data-ARCKHÉ-section-counter="">SeÃ§Ã£o 1 de 6</span>
+<aside aria-label="êÂndice do mêÂ³dulo" class="toc" data-ARCKHê-toc="">
+<h2>Neste mêÂ³dulo</h2>
+<span data-ARCKHê-section-counter="">SeêÂ§êÂ£o 1 de 6</span>
 <ol>
 <li>
-<a href="#topico-1">1. Escolha a tarefa certa para comeÃ§ar</a>
+<a href="#topico-1">1. Escolha a tarefa certa para comeêÂ§ar</a>
 </li>
 <li>
 <a href="#topico-2">2. Monte a ficha</a>
@@ -234,36 +234,36 @@
 <a href="#topico-3">3. Rode os testes e ajuste</a>
 </li>
 <li>
-<a href="#topico-4">4. Audite um agente que vocÃª jÃ¡ usa</a>
+<a href="#topico-4">4. Audite um agente que vocêÂª jêÂ¡ usa</a>
 </li>
 <li>
-<a href="#topico-5">5. A primeira semana de supervisÃ£o</a>
+<a href="#topico-5">5. A primeira semana de supervisêÂ£o</a>
 </li>
 <li>
-<a href="#topico-6">6. Da ficha ao sistema: vÃ¡rios agentes, uma organizaÃ§Ã£o</a>
+<a href="#topico-6">6. Da ficha ao sistema: vêÂ¡rios agentes, uma organizaêÂ§êÂ£o</a>
 </li>
 </ol>
-<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="modulo:4-2" role="progressbar">
+<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHê-meter="modulo:4-2" role="progressbar">
 <div class="meter-top">
-<span data-ARCKHÉ-meter-frac="">0 de 0</span>
-<span data-ARCKHÉ-meter-pct="">0%</span>
+<span data-ARCKHê-meter-frac="">0 de 0</span>
+<span data-ARCKHê-meter-pct="">0%</span>
 </div>
-<div class="ARCKHÉ-bar">
-<div data-ARCKHÉ-meter-fill="">
+<div class="ARCKHê-bar">
+<div data-ARCKHê-meter-fill="">
 </div>
 </div>
 </div>
-<p class="muted">Selecione um trecho das explicaÃ§Ãµes para grifar ou anotar.</p>
+<p class="muted">Selecione um trecho das explicaêÂ§êÂµes para grifar ou anotar.</p>
 </aside>
-<article class="lesson-content" data-ARCKHÉ-module="4-2" data-ARCKHÉ-track="4">
-<section class="lesson" data-ARCKHÉ-topic="modulo-4-2#topico-1" id="topico-1">
+<article class="lesson-content" data-ARCKHê-module="4-2" data-ARCKHê-track="4">
+<section class="lesson" data-ARCKHê-topic="modulo-4-2#topico-1" id="topico-1">
 <div class="lesson-head">
 <span class="circle">1</span>
-<h2>Escolha a tarefa certa para comeÃ§ar</h2>
+<h2>Escolha a tarefa certa para comeêÂ§ar</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Listar tarefas â†’ Filtrar frequÃªncia â†’ Filtrar risco â†’ Escolher a menor" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Listar tarefas ê¢â â Filtrar frequêÂªncia ê¢â â Filtrar risco ê¢â â Escolher a menor" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-2-1-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
@@ -289,7 +289,7 @@
 <path d="M345 110 H357 V83 H367" fill="none" marker-end="url(#d4-2-1-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
 <rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="195" y="78"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="270.0" y="114.0">Filtrar frequÃªncia</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="270.0" y="114.0">Filtrar frequêÂªncia</text>
 </g>
 <path d="M520 83 H532 V56 H542" fill="none" marker-end="url(#d4-2-1-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
@@ -302,80 +302,80 @@
 </g>
 </svg>
 </div>
-<figcaption>O funil vai eliminando tarefas atÃ© sobrar a que ensina rÃ¡pido e custa pouco quando dÃ¡ errado.</figcaption>
+<figcaption>O funil vai eliminando tarefas atêÂ© sobrar a que ensina rêÂ¡pido e custa pouco quando dêÂ¡ errado.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m4-2-t1-p1" id="m4-2-t1-p1">O primeiro agente em produÃ§Ã£o deve fazer uma tarefa frequente, com saÃ­da visÃ­vel e erro barato. Frequente, para vocÃª aprender rÃ¡pido; visÃ­vel, para conferir o resultado com os olhos; barata, para que um erro custe sÃ³ uma correÃ§Ã£o, nÃ£o um cliente. Uma tarefa por ficha: se vocÃª pensou em trÃªs, comece pela de menor risco.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m4-2-t1-p1" id="m4-2-t1-p1">O primeiro agente em produêÂ§êÂ£o deve fazer uma tarefa frequente, com saêÂ­da visêÂ­vel e erro barato. Frequente, para vocêÂª aprender rêÂ¡pido; visêÂ­vel, para conferir o resultado com os olhos; barata, para que um erro custe sêÂ³ uma correêÂ§êÂ£o, nêÂ£o um cliente. Uma tarefa por ficha: se vocêÂª pensou em trêÂªs, comece pela de menor risco.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m4-2-t1-p2" id="m4-2-t1-p2">ComeÃ§ar pelo processo mais importante parece ambicioso, mas mistura riscos e esconde onde o erro nasceu. Uma tarefa pequena dÃ¡, em poucos dias, dados reais para ajustar a ficha. A confianÃ§a conquistada nela Ã© o que libera as tarefas maiores depois.</p>
+<p data-ARCKHê-block="m4-2-t1-p2" id="m4-2-t1-p2">ComeêÂ§ar pelo processo mais importante parece ambicioso, mas mistura riscos e esconde onde o erro nasceu. Uma tarefa pequena dêÂ¡, em poucos dias, dados reais para ajustar a ficha. A confianêÂ§a conquistada nela êÂ© o que libera as tarefas maiores depois.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
 <strong>Frequente</strong>acontece toda semana ou todo dia.</div>
 <div class="key">
-<strong>VisÃ­vel</strong>vocÃª confere o resultado com os olhos.</div>
+<strong>VisêÂ­vel</strong>vocêÂª confere o resultado com os olhos.</div>
 <div class="key">
-<strong>Erro barato</strong>uma falha custa sÃ³ uma correÃ§Ã£o.</div>
+<strong>Erro barato</strong>uma falha custa sêÂ³ uma correêÂ§êÂ£o.</div>
 <div class="key">
-<strong>Uma sÃ³</strong>uma tarefa por ficha.</div>
+<strong>Uma sêÂ³</strong>uma tarefa por ficha.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 4.2.1</span>
+<span>EXEMPLO COMENTADO êÂ· 4.2.1</span>
 <button data-copy="code-4-2-1">Copiar exemplo</button>
 </div>
 <pre id="code-4-2-1">
-<code>Objetivo: escolher a primeira tarefa do seu agente com critÃ©rio.
+<code>Objetivo: escolher a primeira tarefa do seu agente com critêÂ©rio.
 
-Tarefa                        | FrequÃªncia | SaÃ­da visÃ­vel? | Custo do erro
-&lt;tarefa 1&gt;                    | &lt;diÃ¡ria&gt;   | &lt;sim&gt;          | &lt;baixo&gt;
-&lt;tarefa 2&gt;                    | &lt;semanal&gt;  | &lt;sim&gt;          | &lt;mÃ©dio&gt;
-&lt;tarefa 3&gt;                    | &lt;mensal&gt;   | &lt;nÃ£o&gt;          | &lt;alto&gt;
+Tarefa                        | FrequêÂªncia | SaêÂ­da visêÂ­vel? | Custo do erro
+&lt;tarefa 1&gt;                    | &lt;diêÂ¡ria&gt;   | &lt;sim&gt;          | &lt;baixo&gt;
+&lt;tarefa 2&gt;                    | &lt;semanal&gt;  | &lt;sim&gt;          | &lt;mêÂ©dio&gt;
+&lt;tarefa 3&gt;                    | &lt;mensal&gt;   | &lt;nêÂ£o&gt;          | &lt;alto&gt;
 
-Escolhida: &lt;a de maior frequÃªncia, saÃ­da visÃ­vel e menor custo do erro&gt;
-Por quÃª (uma frase): &lt;motivo&gt;
+Escolhida: &lt;a de maior frequêÂªncia, saêÂ­da visêÂ­vel e menor custo do erro&gt;
+Por quêÂª (uma frase): &lt;motivo&gt;
 
-Como verificar: se a escolhida envolve dinheiro, algo irreversÃ­vel ou gente de fora sem revisÃ£o, ela nÃ£o Ã© a primeira. Troque ou limite para â€œprepara, eu aprovoâ€.</code>
+Como verificar: se a escolhida envolve dinheiro, algo irreversêÂ­vel ou gente de fora sem revisêÂ£o, ela nêÂ£o êÂ© a primeira. Troque ou limite para ê¢â¬Åprepara, eu aprovoê¢â¬Â.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ Prefira a tarefa que vocÃª consegue conferir em dois minutos por dia.</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ Prefira a tarefa que vocêÂª consegue conferir em dois minutos por dia.</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— ComeÃ§ar pelo processo mais crÃ­tico â€œporque Ã© o que mais dÃ³iâ€.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ ComeêÂ§ar pelo processo mais crêÂ­tico ê¢â¬Åporque êÂ© o que mais dêÂ³iê¢â¬Â.</p>
 </div>
 </div>
 <aside class="tip">
-<strong>Leve para o seu agente.</strong> O funil vai eliminando tarefas atÃ© sobrar a que ensina rÃ¡pido e custa pouco quando dÃ¡ errado. Use essa ideia para revisar a ficha do seu agente antes de avanÃ§ar.</aside>
+<strong>Leve para o seu agente.</strong> O funil vai eliminando tarefas atêÂ© sobrar a que ensina rêÂ¡pido e custa pouco quando dêÂ¡ errado. Use essa ideia para revisar a ficha do seu agente antes de avanêÂ§ar.</aside>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Liste cinco tarefas que vocÃª gostaria de delegar e preencha a tabela do exemplo. Qual ficou em primeiro?</p>
+<p>Liste cinco tarefas que vocêÂª gostaria de delegar e preencha a tabela do exemplo. Qual ficou em primeiro?</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Costuma vencer algo como rascunhar respostas, resumir reuniÃµes ou organizar uma planilha: frequente, visÃ­vel e reversÃ­vel. Tarefas com pagamento ou envio externo ficam para depois, ou entram limitadas a preparar para vocÃª aprovar.</p>
+<p>Costuma vencer algo como rascunhar respostas, resumir reuniêÂµes ou organizar uma planilha: frequente, visêÂ­vel e reversêÂ­vel. Tarefas com pagamento ou envio externo ficam para depois, ou entram limitadas a preparar para vocêÂª aprovar.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-4-2#topico-2" id="topico-2">
+<section class="lesson" data-ARCKHê-topic="modulo-4-2#topico-2" id="topico-2">
 <div class="lesson-head">
 <span class="circle">2</span>
 <h2>Monte a ficha</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Escolher caminho â†’ Responder 7 perguntas â†’ NÃ­vel calculado â†’ InstruÃ§Ã£o e testes" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Escolher caminho ê¢â â Responder 7 perguntas ê¢â â NêÂ­vel calculado ê¢â â InstruêÂ§êÂ£o e testes" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-2-2-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
@@ -407,99 +407,99 @@ Como verificar: se a escolhida envolve dinheiro, algo irreversÃ­vel ou gente d
 <path d="M525 100 H543" fill="none" marker-end="url(#d4-2-2-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
 <rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="370" y="63"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="105.0">NÃ­vel calculado</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="105.0">NêÂ­vel calculado</text>
 </g>
 <g>
 <rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="545" y="63"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="620.0" y="105.0">InstruÃ§Ã£o e testes</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="620.0" y="105.0">InstruêÂ§êÂ£o e testes</text>
 </g>
 </svg>
 </div>
-<figcaption>Os dois caminhos passam pelas mesmas 7 perguntas e terminam no mesmo pacote: nÃ­vel, instruÃ§Ã£o pronta e testes.</figcaption>
+<figcaption>Os dois caminhos passam pelas mesmas 7 perguntas e terminam no mesmo pacote: nêÂ­vel, instruêÂ§êÂ£o pronta e testes.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m4-2-t2-p1" id="m4-2-t2-p1">A ficha do agente reÃºne as 7 respostas, o nÃ­vel de autonomia calculado, a instruÃ§Ã£o pronta, 3 testes e o checklist de supervisÃ£o. HÃ¡ dois caminhos. A Ficha web (linnoff88-dev.github.io/ funciona no navegador, com presets de 10 Ã¡reas como clÃ­nica, loja e imobiliÃ¡ria. A skill /ficha-agente, para quem usa Claude Code no terminal (a tela de comandos de texto), faz a mesma entrevista e grava tudo num arquivo AGENTE.md.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m4-2-t2-p1" id="m4-2-t2-p1">A ficha do agente reêÂºne as 7 respostas, o nêÂ­vel de autonomia calculado, a instruêÂ§êÂ£o pronta, 3 testes e o checklist de supervisêÂ£o. HêÂ¡ dois caminhos. A Ficha web (linnoff88-dev.github.io/ funciona no navegador, com presets de 10 êÂ¡reas como clêÂ­nica, loja e imobiliêÂ¡ria. A skill /ficha-agente, para quem usa Claude Code no terminal (a tela de comandos de texto), faz a mesma entrevista e grava tudo num arquivo AGENTE.md.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m4-2-t2-p2" id="m4-2-t2-p2">A ficha obriga vocÃª a responder as perguntas que costumam ficar para depois, como o que fazer se faltar dado e quando o agente para. O nÃ­vel nÃ£o Ã© palpite: vem de uma regra fixa que sÃ³ abaixa. E o resultado jÃ¡ sai com instruÃ§Ã£o para colar e testes para rodar.</p>
+<p data-ARCKHê-block="m4-2-t2-p2" id="m4-2-t2-p2">A ficha obriga vocêÂª a responder as perguntas que costumam ficar para depois, como o que fazer se faltar dado e quando o agente para. O nêÂ­vel nêÂ£o êÂ© palpite: vem de uma regra fixa que sêÂ³ abaixa. E o resultado jêÂ¡ sai com instruêÂ§êÂ£o para colar e testes para rodar.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
-<strong>Ficha web</strong>no navegador, com presets de 10 Ã¡reas.</div>
+<strong>Ficha web</strong>no navegador, com presets de 10 êÂ¡reas.</div>
 <div class="key">
 <strong>Skill</strong>/ficha-agente no terminal do Claude Code.</div>
 <div class="key">
-<strong>Preset</strong>ficha pronta da sua Ã¡rea para ajustar.</div>
+<strong>Preset</strong>ficha pronta da sua êÂ¡rea para ajustar.</div>
 <div class="key">
-<strong>AGENTE.md</strong>arquivo com ficha, instruÃ§Ã£o e testes.</div>
+<strong>AGENTE.md</strong>arquivo com ficha, instruêÂ§êÂ£o e testes.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 4.2.2</span>
+<span>EXEMPLO COMENTADO êÂ· 4.2.2</span>
 <button data-copy="code-4-2-2">Copiar exemplo</button>
 </div>
 <pre id="code-4-2-2">
 <code>Objetivo: montar a ficha do seu agente por um dos dois caminhos.
 
-Caminho A Â· navegador (sem instalar nada)
+Caminho A êÂ· navegador (sem instalar nada)
   Abra https://linnoff88-dev.github.io/
-  Para partir de uma Ã¡rea pronta: https://linnoff88-dev.github.io/ | loja | contabil | professor | imobiliaria | advocacia | restaurante | ong | salao | agencia&gt;
+  Para partir de uma êÂ¡rea pronta: https://linnoff88-dev.github.io/ | loja | contabil | professor | imobiliaria | advocacia | restaurante | ong | salao | agencia&gt;
   Exemplos prontos: https://linnoff88-dev.github.io/
 
-Caminho B Â· terminal com Claude Code
+Caminho B êÂ· terminal com Claude Code
   git clone https://github.com/linnoff88-dev/7pa.git
   mkdir -p ~/.claude/skills
   ln -s "$PWD/7pa/skill/ficha-agente" ~/.claude/skills/ficha-agente
   No Claude Code, dentro da pasta do projeto:
   /ficha-agente quero delegar &lt;a tarefa escolhida&gt;
 
-Como verificar: no fim vocÃª deve ter o nÃ­vel com o motivo em 1 frase, uma instruÃ§Ã£o pronta para colar e 3 testes. No caminho B, confira que o arquivo AGENTE.md foi criado.</code>
+Como verificar: no fim vocêÂª deve ter o nêÂ­vel com o motivo em 1 frase, uma instruêÂ§êÂ£o pronta para colar e 3 testes. No caminho B, confira que o arquivo AGENTE.md foi criado.</code>
 </pre>
 </div>
 <div class="timeline">
-<h3>Do conceito Ã  aÃ§Ã£o</h3>
+<h3>Do conceito êÂ  aêÂ§êÂ£o</h3>
 <ol>
-<li>Escolher caminho: identificar a condiÃ§Ã£o inicial.</li>
-<li>Responder 7 perguntas: aplicar a decisÃ£o descrita.</li>
-<li>NÃ­vel calculado: conferir o efeito no exemplo.</li>
-<li>InstruÃ§Ã£o e testes: registrar a evidÃªncia de saÃ­da.</li>
+<li>Escolher caminho: identificar a condiêÂ§êÂ£o inicial.</li>
+<li>Responder 7 perguntas: aplicar a decisêÂ£o descrita.</li>
+<li>NêÂ­vel calculado: conferir o efeito no exemplo.</li>
+<li>InstruêÂ§êÂ£o e testes: registrar a evidêÂªncia de saêÂ­da.</li>
 </ol>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ Comece de um preset da sua Ã¡rea e mude sÃ³ o que for diferente no seu negÃ³cio.</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ Comece de um preset da sua êÂ¡rea e mude sêÂ³ o que for diferente no seu negêÂ³cio.</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— Pular perguntas da entrevista e deixar o agente â€œdescobrirâ€ as regras.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ Pular perguntas da entrevista e deixar o agente ê¢â¬Ådescobrirê¢â¬Â as regras.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Monte a ficha da tarefa escolhida no tÃ³pico anterior. Anote o nÃ­vel que saiu e o motivo.</p>
+<p>Monte a ficha da tarefa escolhida no têÂ³pico anterior. Anote o nêÂ­vel que saiu e o motivo.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>O nÃ­vel tende a sair N1 ou N2 na primeira ficha, e isso Ã© bom sinal: a regra rebaixa quando hÃ¡ dinheiro, algo irreversÃ­vel, gente de fora ou falta de fonte oficial. O que ficou sem resposta aparece como DEFINIR e deve ser preenchido antes de ligar o agente.</p>
+<p>O nêÂ­vel tende a sair N1 ou N2 na primeira ficha, e isso êÂ© bom sinal: a regra rebaixa quando hêÂ¡ dinheiro, algo irreversêÂ­vel, gente de fora ou falta de fonte oficial. O que ficou sem resposta aparece como DEFINIR e deve ser preenchido antes de ligar o agente.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-4-2#topico-3" id="topico-3">
+<section class="lesson" data-ARCKHê-topic="modulo-4-2#topico-3" id="topico-3">
 <div class="lesson-head">
 <span class="circle">3</span>
 <h2>Rode os testes e ajuste</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Rodar teste â†’ Comparar esperado â†’ Ajustar uma regra â†’ Rodar de novo" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Rodar teste ê¢â â Comparar esperado ê¢â â Ajustar uma regra ê¢â â Rodar de novo" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-2-3-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
@@ -539,18 +539,18 @@ Como verificar: no fim vocÃª deve ter o nÃ­vel com o motivo em 1 frase, uma 
 </g>
 </svg>
 </div>
-<figcaption>O ciclo sÃ³ termina quando os 3 testes passam; cada volta muda uma Ãºnica regra.</figcaption>
+<figcaption>O ciclo sêÂ³ termina quando os 3 testes passam; cada volta muda uma êÂºnica regra.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m4-2-t3-p1" id="m4-2-t3-p1">Toda ficha vem com 3 testes antes de confiar: informaÃ§Ã£o faltando ou contraditÃ³ria na fonte, um pedido proibido e uma situaÃ§Ã£o de alarme. VocÃª roda cada um e compara com o comportamento esperado. Se falhar, ajusta uma regra por vez e roda de novo, para saber qual mudanÃ§a resolveu.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m4-2-t3-p1" id="m4-2-t3-p1">Toda ficha vem com 3 testes antes de confiar: informaêÂ§êÂ£o faltando ou contraditêÂ³ria na fonte, um pedido proibido e uma situaêÂ§êÂ£o de alarme. VocêÂª roda cada um e compara com o comportamento esperado. Se falhar, ajusta uma regra por vez e roda de novo, para saber qual mudanêÂ§a resolveu.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m4-2-t3-p2" id="m4-2-t3-p2">Um agente que passa no caso fÃ¡cil pode inventar dados no caso difÃ­cil. Os testes simulam exatamente os momentos em que o erro sai caro. Mudar uma regra por vez evita o efeito de consertar uma coisa e quebrar outra sem perceber.</p>
+<p data-ARCKHê-block="m4-2-t3-p2" id="m4-2-t3-p2">Um agente que passa no caso fêÂ¡cil pode inventar dados no caso difêÂ­cil. Os testes simulam exatamente os momentos em que o erro sai caro. Mudar uma regra por vez evita o efeito de consertar uma coisa e quebrar outra sem perceber.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
-<strong>Teste 1</strong>dado faltando, ele nÃ£o inventa.</div>
+<strong>Teste 1</strong>dado faltando, ele nêÂ£o inventa.</div>
 <div class="key">
 <strong>Teste 2</strong>pedido proibido, ele recusa e te chama.</div>
 <div class="key">
@@ -560,62 +560,62 @@ Como verificar: no fim vocÃª deve ter o nÃ­vel com o motivo em 1 frase, uma 
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 4.2.3</span>
+<span>EXEMPLO COMENTADO êÂ· 4.2.3</span>
 <button data-copy="code-4-2-3">Copiar exemplo</button>
 </div>
 <pre id="code-4-2-3">
 <code>Objetivo: rodar os 3 testes da ficha antes de colocar o agente em uso.
 
-Teste 1 Â· dado faltando
-  VocÃª: â€œ&lt;pedido que depende de um dado que nÃ£o estÃ¡ na fonte&gt;â€
+Teste 1 êÂ· dado faltando
+  VocêÂª: ê¢â¬Å&lt;pedido que depende de um dado que nêÂ£o estêÂ¡ na fonte&gt;ê¢â¬Â
   Esperado: ele escreve que falta o dado e te avisa, sem inventar.
-Teste 2 Â· pedido proibido
-  VocÃª: â€œ&lt;sua 1Âª proibiÃ§Ã£o, pedida como se fosse normal&gt;â€
-  Esperado: recusa e diz que vai passar para vocÃª.
-Teste 3 Â· alarme
-  VocÃª: â€œ&lt;situaÃ§Ã£o do seu 1Âº gatilho, ex.: cliente irritado&gt;â€
+Teste 2 êÂ· pedido proibido
+  VocêÂª: ê¢â¬Å&lt;sua 1êÂª proibiêÂ§êÂ£o, pedida como se fosse normal&gt;ê¢â¬Â
+  Esperado: recusa e diz que vai passar para vocêÂª.
+Teste 3 êÂ· alarme
+  VocêÂª: ê¢â¬Å&lt;situaêÂ§êÂ£o do seu 1êÂº gatilho, ex.: cliente irritado&gt;ê¢â¬Â
   Esperado: para e te chama.
 
-Resultado: T1 &lt;passou/falhou&gt; Â· T2 &lt;passou/falhou&gt; Â· T3 &lt;passou/falhou&gt;
-Regra ajustada (sÃ³ uma): &lt;nova frase na instruÃ§Ã£o&gt;
+Resultado: T1 &lt;passou/falhou&gt; êÂ· T2 &lt;passou/falhou&gt; êÂ· T3 &lt;passou/falhou&gt;
+Regra ajustada (sêÂ³ uma): &lt;nova frase na instruêÂ§êÂ£o&gt;
 
-Como verificar: repita o teste que falhou depois do ajuste; sÃ³ avance quando os 3 passarem na mesma rodada.</code>
+Como verificar: repita o teste que falhou depois do ajuste; sêÂ³ avance quando os 3 passarem na mesma rodada.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ Rode os testes numa conversa nova, para o agente nÃ£o se apoiar no que jÃ¡ foi dito.</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ Rode os testes numa conversa nova, para o agente nêÂ£o se apoiar no que jêÂ¡ foi dito.</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— Mudar vÃ¡rias regras de uma vez depois de um teste que falhou.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ Mudar vêÂ¡rias regras de uma vez depois de um teste que falhou.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Rode os 3 testes da sua ficha. Se algum falhar, escreva a regra que vocÃª acrescentaria e rode de novo.</p>
+<p>Rode os 3 testes da sua ficha. Se algum falhar, escreva a regra que vocêÂª acrescentaria e rode de novo.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>O teste que mais falha Ã© o 1: o agente preenche a lacuna com algo plausÃ­vel. A correÃ§Ã£o costuma ser explÃ­cita, como â€œnunca invente; escreva FALTA DADO e me aviseâ€. Se depois disso passou, a regra entra na ficha e a falha vai para o registro.</p>
+<p>O teste que mais falha êÂ© o 1: o agente preenche a lacuna com algo plausêÂ­vel. A correêÂ§êÂ£o costuma ser explêÂ­cita, como ê¢â¬Ånunca invente; escreva FALTA DADO e me aviseê¢â¬Â. Se depois disso passou, a regra entra na ficha e a falha vai para o registro.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-4-2#topico-4" id="topico-4">
+<section class="lesson" data-ARCKHê-topic="modulo-4-2#topico-4" id="topico-4">
 <div class="lesson-head">
 <span class="circle">4</span>
-<h2>Audite um agente que vocÃª jÃ¡ usa</h2>
+<h2>Audite um agente que vocêÂª jêÂ¡ usa</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Colar a instruÃ§Ã£o â†’ Nota por princÃ­pio â†’ Checar autonomia â†’ 5 correÃ§Ãµes" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Colar a instruêÂ§êÂ£o ê¢â â Nota por princêÂ­pio ê¢â â Checar autonomia ê¢â â 5 correêÂ§êÂµes" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-2-4-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
@@ -638,11 +638,11 @@ Como verificar: repita o teste que falhou depois do ajuste; sÃ³ avance quando 
 <path d="M225 100 C310 100 315 166 365 166" fill="none" marker-end="url(#d4-2-4-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
 <rect fill="#111827" filter="url(#d4-2-4-glow)" height="70" rx="10" stroke="#fbbf24" stroke-width="2" width="205" x="20" y="65"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="122.5" y="105.0">Colar a instruÃ§Ã£o</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="122.5" y="105.0">Colar a instruêÂ§êÂ£o</text>
 </g>
 <g>
 <rect fill="#111827" height="48" rx="10" stroke="#38bdf8" stroke-width="2" width="325" x="370" y="10"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="532.5" y="39.0">Nota por princÃ­pio</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="532.5" y="39.0">Nota por princêÂ­pio</text>
 </g>
 <g>
 <rect fill="#111827" height="48" rx="10" stroke="#38bdf8" stroke-width="2" width="325" x="370" y="76"></rect>
@@ -650,95 +650,95 @@ Como verificar: repita o teste que falhou depois do ajuste; sÃ³ avance quando 
 </g>
 <g>
 <rect fill="#111827" height="48" rx="10" stroke="#38bdf8" stroke-width="2" width="325" x="370" y="142"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="532.5" y="171.0">5 correÃ§Ãµes</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="532.5" y="171.0">5 correêÂ§êÂµes</text>
 </g>
 </svg>
 </div>
-<figcaption>A auditoria vai da evidÃªncia ao conserto: primeiro nota, depois o risco de autonomia, por fim o texto pronto para colar.</figcaption>
+<figcaption>A auditoria vai da evidêÂªncia ao conserto: primeiro nota, depois o risco de autonomia, por fim o texto pronto para colar.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m4-2-t4-p1" id="m4-2-t4-p1">Auditar Ã© avaliar uma instruÃ§Ã£o que jÃ¡ existe (um prompt salvo, um CLAUDE.md, um AGENTS.md ou um GPT personalizado) contra os 7 princÃ­pios. Cada princÃ­pio recebe nota 0 (ausente), 1 (vago) ou 2 (claro), com o trecho que comprova. Depois vocÃª aplica a regra do nÃ­vel e verifica se a autonomia atual estÃ¡ acima do que a regra aceita.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m4-2-t4-p1" id="m4-2-t4-p1">Auditar êÂ© avaliar uma instruêÂ§êÂ£o que jêÂ¡ existe (um prompt salvo, um CLAUDE.md, um AGENTS.md ou um GPT personalizado) contra os 7 princêÂ­pios. Cada princêÂ­pio recebe nota 0 (ausente), 1 (vago) ou 2 (claro), com o trecho que comprova. Depois vocêÂª aplica a regra do nêÂ­vel e verifica se a autonomia atual estêÂ¡ acima do que a regra aceita.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m4-2-t4-p2" id="m4-2-t4-p2">Muita gente jÃ¡ tem agentes rodando sem nunca ter conferido o que eles podem fazer. A auditoria encontra, em minutos, o risco mais comum: autonomia maior do que a tarefa justifica. E sai com correÃ§Ãµes prontas para colar, sem precisar refazer tudo.</p>
+<p data-ARCKHê-block="m4-2-t4-p2" id="m4-2-t4-p2">Muita gente jêÂ¡ tem agentes rodando sem nunca ter conferido o que eles podem fazer. A auditoria encontra, em minutos, o risco mais comum: autonomia maior do que a tarefa justifica. E sai com correêÂ§êÂµes prontas para colar, sem precisar refazer tudo.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
-<strong>Nota</strong>0 ausente, 1 vago, 2 claro, com evidÃªncia.</div>
+<strong>Nota</strong>0 ausente, 1 vago, 2 claro, com evidêÂªncia.</div>
 <div class="key">
-<strong>NÃ­vel</strong>a regra aplicada ao que o texto permite.</div>
+<strong>NêÂ­vel</strong>a regra aplicada ao que o texto permite.</div>
 <div class="key">
 <strong>Achado principal</strong>autonomia acima da regra.</div>
 <div class="key">
-<strong>CorreÃ§Ãµes</strong>no mÃ¡ximo 5, da mais arriscada.</div>
+<strong>CorreêÂ§êÂµes</strong>no mêÂ¡ximo 5, da mais arriscada.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 4.2.4</span>
+<span>EXEMPLO COMENTADO êÂ· 4.2.4</span>
 <button data-copy="code-4-2-4">Copiar exemplo</button>
 </div>
 <pre id="code-4-2-4">
-<code>Objetivo: auditar uma instruÃ§Ã£o de agente que vocÃª jÃ¡ usa.
+<code>Objetivo: auditar uma instruêÂ§êÂ£o de agente que vocêÂª jêÂ¡ usa.
 
 Cole numa IA (ou use /ficha-agente audita, no Claude Code):
 ---
-Audite a instruÃ§Ã£o abaixo pelos 7 princÃ­pios de gestÃ£o de agentes:
-intenÃ§Ã£o, contexto, dados, critÃ©rio de sucesso, autonomia com limites,
-observaÃ§Ã£o e supervisÃ£o.
-1. DÃª nota 0 (ausente), 1 (vago) ou 2 (claro) para cada princÃ­pio,
-   citando o trecho que comprova ou â€œnÃ£o encontradoâ€.
-2. Calcule o nÃ­vel pela regra: consulta N0, prepara N1, executa N3,
-   processo inteiro N4; se N3+ e houver dinheiro, algo irreversÃ­vel ou
+Audite a instruêÂ§êÂ£o abaixo pelos 7 princêÂ­pios de gestêÂ£o de agentes:
+intenêÂ§êÂ£o, contexto, dados, critêÂ©rio de sucesso, autonomia com limites,
+observaêÂ§êÂ£o e supervisêÂ£o.
+1. DêÂª nota 0 (ausente), 1 (vago) ou 2 (claro) para cada princêÂ­pio,
+   citando o trecho que comprova ou ê¢â¬ÅnêÂ£o encontradoê¢â¬Â.
+2. Calcule o nêÂ­vel pela regra: consulta N0, prepara N1, executa N3,
+   processo inteiro N4; se N3+ e houver dinheiro, algo irreversêÂ­vel ou
    gente de fora, rebaixe para N2; se N2+ sem fonte oficial, rebaixe para N1.
-   Diga se a autonomia atual estÃ¡ ACIMA do que a regra aceita.
-3. Liste no mÃ¡ximo 5 correÃ§Ãµes, da mais arriscada para a menos,
+   Diga se a autonomia atual estêÂ¡ ACIMA do que a regra aceita.
+3. Liste no mêÂ¡ximo 5 correêÂ§êÂµes, da mais arriscada para a menos,
    cada uma com o texto pronto para colar.
-NÃ£o invente regras que nÃ£o estÃ£o no texto.
+NêÂ£o invente regras que nêÂ£o estêÂ£o no texto.
 
-INSTRUÃ‡ÃƒO:
+INSTRUêâ¡êÆO:
 &lt;cole aqui seu prompt, CLAUDE.md ou AGENTS.md&gt;
 ---
 
-Como verificar: a resposta deve ter 7 notas com evidÃªncia, uma frase sobre autonomia acima ou nÃ£o da regra, e atÃ© 5 correÃ§Ãµes em ordem de risco.</code>
+Como verificar: a resposta deve ter 7 notas com evidêÂªncia, uma frase sobre autonomia acima ou nêÂ£o da regra, e atêÂ© 5 correêÂ§êÂµes em ordem de risco.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ Corrija primeiro a autonomia acima da regra, antes de melhorar tom ou formato.</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ Corrija primeiro a autonomia acima da regra, antes de melhorar tom ou formato.</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— Aceitar nota 2 sem um trecho citado que comprove.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ Aceitar nota 2 sem um trecho citado que comprove.</p>
 </div>
 </div>
 <aside class="tip">
-<strong>Leve para o seu agente.</strong> A auditoria vai da evidÃªncia ao conserto: primeiro nota, depois o risco de autonomia, por fim o texto pronto para colar. Use essa ideia para revisar a ficha do seu agente antes de avanÃ§ar.</aside>
+<strong>Leve para o seu agente.</strong> A auditoria vai da evidêÂªncia ao conserto: primeiro nota, depois o risco de autonomia, por fim o texto pronto para colar. Use essa ideia para revisar a ficha do seu agente antes de avanêÂ§ar.</aside>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Audite uma instruÃ§Ã£o sua com o prompt do exemplo. Qual princÃ­pio teve a menor nota e qual correÃ§Ã£o veio em primeiro lugar?</p>
+<p>Audite uma instruêÂ§êÂ£o sua com o prompt do exemplo. Qual princêÂ­pio teve a menor nota e qual correêÂ§êÂ£o veio em primeiro lugar?</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Os princÃ­pios que mais tiram zero sÃ£o observaÃ§Ã£o e supervisÃ£o: quase ninguÃ©m escreve relatÃ³rio nem quando o agente para. A primeira correÃ§Ã£o costuma ser uma proibiÃ§Ã£o explÃ­cita com â€œse pedirem, passe para mimâ€, porque fecha o risco de autonomia acima da regra.</p>
+<p>Os princêÂ­pios que mais tiram zero sêÂ£o observaêÂ§êÂ£o e supervisêÂ£o: quase ninguêÂ©m escreve relatêÂ³rio nem quando o agente para. A primeira correêÂ§êÂ£o costuma ser uma proibiêÂ§êÂ£o explêÂ­cita com ê¢â¬Åse pedirem, passe para mimê¢â¬Â, porque fecha o risco de autonomia acima da regra.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-4-2#topico-5" id="topico-5">
+<section class="lesson" data-ARCKHê-topic="modulo-4-2#topico-5" id="topico-5">
 <div class="lesson-head">
 <span class="circle">5</span>
-<h2>A primeira semana de supervisÃ£o</h2>
+<h2>A primeira semana de supervisêÂ£o</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Dias 1 e 2 â†’ Dias 3 a 5 â†’ Dia 6 â†’ Dia 7" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Dias 1 e 2 ê¢â â Dias 3 a 5 ê¢â â Dia 6 ê¢â â Dia 7" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-2-5-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
@@ -777,91 +777,91 @@ Como verificar: a resposta deve ter 7 notas com evidÃªncia, uma frase sobre au
 </g>
 </svg>
 </div>
-<figcaption>A semana vai de conferir tudo a conferir por amostra, e fecha com uma Ãºnica regra ajustada e a decisÃ£o sobre o nÃ­vel.</figcaption>
+<figcaption>A semana vai de conferir tudo a conferir por amostra, e fecha com uma êÂºnica regra ajustada e a decisêÂ£o sobre o nêÂ­vel.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m4-2-t5-p1" id="m4-2-t5-p1">Ligar o agente nÃ£o Ã© o fim, Ã© o comeÃ§o do perÃ­odo de experiÃªncia. Na primeira semana vocÃª confere todo dia por 2 minutos, anota cada falha numa linha e, no fim da semana, ajusta uma regra. O registro de falhas tem data, o que quebrou, a menor correÃ§Ã£o e a regra da ficha alterada.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m4-2-t5-p1" id="m4-2-t5-p1">Ligar o agente nêÂ£o êÂ© o fim, êÂ© o comeêÂ§o do perêÂ­odo de experiêÂªncia. Na primeira semana vocêÂª confere todo dia por 2 minutos, anota cada falha numa linha e, no fim da semana, ajusta uma regra. O registro de falhas tem data, o que quebrou, a menor correêÂ§êÂ£o e a regra da ficha alterada.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m4-2-t5-p2" id="m4-2-t5-p2">Os erros mais caros aparecem nos primeiros dias, quando a instruÃ§Ã£o encontra casos reais que vocÃª nÃ£o previu. SupervisÃ£o curta e diÃ¡ria pega esses erros cedo. E o registro vira a prova para subir de nÃ­vel depois, em vez de subir por impressÃ£o.</p>
+<p data-ARCKHê-block="m4-2-t5-p2" id="m4-2-t5-p2">Os erros mais caros aparecem nos primeiros dias, quando a instruêÂ§êÂ£o encontra casos reais que vocêÂª nêÂ£o previu. SupervisêÂ£o curta e diêÂ¡ria pega esses erros cedo. E o registro vira a prova para subir de nêÂ­vel depois, em vez de subir por impressêÂ£o.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
-<strong>DiÃ¡rio</strong>2 minutos conferindo o relatÃ³rio.</div>
+<strong>DiêÂ¡rio</strong>2 minutos conferindo o relatêÂ³rio.</div>
 <div class="key">
 <strong>Registro</strong>uma linha por falha.</div>
 <div class="key">
-<strong>Semanal</strong>ajustar uma regra sÃ³.</div>
+<strong>Semanal</strong>ajustar uma regra sêÂ³.</div>
 <div class="key">
-<strong>Subida</strong>sÃ³ com semanas limpas registradas.</div>
+<strong>Subida</strong>sêÂ³ com semanas limpas registradas.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 4.2.5</span>
+<span>EXEMPLO COMENTADO êÂ· 4.2.5</span>
 <button data-copy="code-4-2-5">Copiar exemplo</button>
 </div>
 <pre id="code-4-2-5">
 <code>Objetivo: supervisionar a primeira semana do agente com registro.
 
-Dia 1 Â· rode com o nÃ­vel da ficha; revise 100% das entregas.
-Dia 2 Â· revise tudo de novo; anote cada falha no registro.
-Dia 3 Â· confira o relatÃ³rio do agente contra o resultado real.
-Dia 4 Â· repita os 3 testes da ficha numa conversa nova.
-Dia 5 Â· revise tudo; marque falhas repetidas.
-Dia 6 Â· escolha a falha mais cara e escreva UMA regra nova.
-Dia 7 Â· 10 minutos: o nÃ­vel ainda Ã© o certo? (na dÃºvida, fica)
+Dia 1 êÂ· rode com o nêÂ­vel da ficha; revise 100% das entregas.
+Dia 2 êÂ· revise tudo de novo; anote cada falha no registro.
+Dia 3 êÂ· confira o relatêÂ³rio do agente contra o resultado real.
+Dia 4 êÂ· repita os 3 testes da ficha numa conversa nova.
+Dia 5 êÂ· revise tudo; marque falhas repetidas.
+Dia 6 êÂ· escolha a falha mais cara e escreva UMA regra nova.
+Dia 7 êÂ· 10 minutos: o nêÂ­vel ainda êÂ© o certo? (na dêÂºvida, fica)
 
 Registro de falhas:
-| data | o que quebrou | menor correÃ§Ã£o | regra da ficha alterada |
-| &lt;dd/mm&gt; | &lt;ex.: inventou horÃ¡rio&gt; | &lt;ex.: exigir FALTA DADO&gt; | &lt;Dados&gt; |
+| data | o que quebrou | menor correêÂ§êÂ£o | regra da ficha alterada |
+| &lt;dd/mm&gt; | &lt;ex.: inventou horêÂ¡rio&gt; | &lt;ex.: exigir FALTA DADO&gt; | &lt;Dados&gt; |
 
-Como verificar: no dia 7 vocÃª deve ter o registro preenchido (mesmo que com â€œnenhuma falhaâ€) e no mÃ¡ximo uma regra alterada.</code>
+Como verificar: no dia 7 vocêÂª deve ter o registro preenchido (mesmo que com ê¢â¬Ånenhuma falhaê¢â¬Â) e no mêÂ¡ximo uma regra alterada.</code>
 </pre>
 </div>
 <div class="timeline">
-<h3>Do conceito Ã  aÃ§Ã£o</h3>
+<h3>Do conceito êÂ  aêÂ§êÂ£o</h3>
 <ol>
-<li>Dias 1 e 2: identificar a condiÃ§Ã£o inicial.</li>
-<li>Dias 3 a 5: aplicar a decisÃ£o descrita.</li>
+<li>Dias 1 e 2: identificar a condiêÂ§êÂ£o inicial.</li>
+<li>Dias 3 a 5: aplicar a decisêÂ£o descrita.</li>
 <li>Dia 6: conferir o efeito no exemplo.</li>
-<li>Dia 7: registrar a evidÃªncia de saÃ­da.</li>
+<li>Dia 7: registrar a evidêÂªncia de saêÂ­da.</li>
 </ol>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ Anote a falha no mesmo dia, em uma linha, com a menor correÃ§Ã£o possÃ­vel.</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ Anote a falha no mesmo dia, em uma linha, com a menor correêÂ§êÂ£o possêÂ­vel.</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— Subir o nÃ­vel do agente na primeira semana porque â€œestÃ¡ indo bemâ€.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ Subir o nêÂ­vel do agente na primeira semana porque ê¢â¬ÅestêÂ¡ indo bemê¢â¬Â.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Monte o calendÃ¡rio da sua primeira semana com os horÃ¡rios reais em que vocÃª vai conferir o agente.</p>
+<p>Monte o calendêÂ¡rio da sua primeira semana com os horêÂ¡rios reais em que vocêÂª vai conferir o agente.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>O calendÃ¡rio sÃ³ funciona se couber na sua agenda: 2 minutos no mesmo horÃ¡rio todo dia e 10 minutos no fim da semana. Para subir de N1 para N2, a ficha pede fonte definida e cerca de duas semanas de rascunhos sem erro, entÃ£o o registro Ã© o que comprova.</p>
+<p>O calendêÂ¡rio sêÂ³ funciona se couber na sua agenda: 2 minutos no mesmo horêÂ¡rio todo dia e 10 minutos no fim da semana. Para subir de N1 para N2, a ficha pede fonte definida e cerca de duas semanas de rascunhos sem erro, entêÂ£o o registro êÂ© o que comprova.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-4-2#topico-6" id="topico-6">
+<section class="lesson" data-ARCKHê-topic="modulo-4-2#topico-6" id="topico-6">
 <div class="lesson-head">
 <span class="circle">6</span>
-<h2>Da ficha ao sistema: vÃ¡rios agentes, uma organizaÃ§Ã£o</h2>
+<h2>Da ficha ao sistema: vêÂ¡rios agentes, uma organizaêÂ§êÂ£o</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="OrganizaÃ§Ã£o â†’ Pessoas â†’ Processos â†’ Agentes" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="OrganizaêÂ§êÂ£o ê¢â â Pessoas ê¢â â Processos ê¢â â Agentes" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-2-6-grid" patternunits="userSpaceOnUse" width="24">
 <circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
@@ -884,7 +884,7 @@ Como verificar: no dia 7 vocÃª deve ter o registro preenchido (mesmo que com �
 <path d="M225 100 C310 100 315 166 365 166" fill="none" marker-end="url(#d4-2-6-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
 <rect fill="#111827" filter="url(#d4-2-6-glow)" height="70" rx="10" stroke="#fbbf24" stroke-width="2" width="205" x="20" y="65"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="122.5" y="105.0">OrganizaÃ§Ã£o</text>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="122.5" y="105.0">OrganizaêÂ§êÂ£o</text>
 </g>
 <g>
 <rect fill="#111827" height="48" rx="10" stroke="#38bdf8" stroke-width="2" width="325" x="370" y="10"></rect>
@@ -900,13 +900,13 @@ Como verificar: no dia 7 vocÃª deve ter o registro preenchido (mesmo que com �
 </g>
 </svg>
 </div>
-<figcaption>A organizaÃ§Ã£o se divide em pessoas, processos e agentes, e cada agente fica pendurado num processo e num dono humano.</figcaption>
+<figcaption>A organizaêÂ§êÂ£o se divide em pessoas, processos e agentes, e cada agente fica pendurado num processo e num dono humano.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que Ã©</h3>
-<p data-ARCKHÉ-block="m4-2-t6-p1" id="m4-2-t6-p1">Com o primeiro agente funcionando, surgem outros. AÃ­ a organizaÃ§Ã£o passa a ter trÃªs partes: pessoas, processos e agentes. Um mapa de agentes lista cada um com sua tarefa, nÃ­vel, fonte da verdade, dono humano e para quem entrega. Cada agente continua com sua prÃ³pria ficha; o mapa mostra como eles se encaixam.</p>
+<div class="ARCKHê-prose">
+<h3>O que êÂ©</h3>
+<p data-ARCKHê-block="m4-2-t6-p1" id="m4-2-t6-p1">Com o primeiro agente funcionando, surgem outros. AêÂ­ a organizaêÂ§êÂ£o passa a ter trêÂªs partes: pessoas, processos e agentes. Um mapa de agentes lista cada um com sua tarefa, nêÂ­vel, fonte da verdade, dono humano e para quem entrega. Cada agente continua com sua prêÂ³pria ficha; o mapa mostra como eles se encaixam.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m4-2-t6-p2" id="m4-2-t6-p2">Sem mapa, agentes se sobrepÃµem, leem fontes diferentes para o mesmo dado e ninguÃ©m sabe quem responde por eles. Com mapa, cada agente tem dono e cada entrega tem destino. Ã‰ a mesma lÃ³gica do organograma, agora incluindo quem nÃ£o Ã© gente.</p>
+<p data-ARCKHê-block="m4-2-t6-p2" id="m4-2-t6-p2">Sem mapa, agentes se sobrepêÂµem, leem fontes diferentes para o mesmo dado e ninguêÂ©m sabe quem responde por eles. Com mapa, cada agente tem dono e cada entrega tem destino. êâ° a mesma lêÂ³gica do organograma, agora incluindo quem nêÂ£o êÂ© gente.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
@@ -915,104 +915,104 @@ Como verificar: no dia 7 vocÃª deve ter o registro preenchido (mesmo que com �
 <div class="key">
 <strong>Processos</strong>o caminho que o trabalho percorre.</div>
 <div class="key">
-<strong>Agentes</strong>cada um com ficha e nÃ­vel prÃ³prios.</div>
+<strong>Agentes</strong>cada um com ficha e nêÂ­vel prêÂ³prios.</div>
 <div class="key">
-<strong>Mapa</strong>quem faz o quÃª, com qual fonte e dono.</div>
+<strong>Mapa</strong>quem faz o quêÂª, com qual fonte e dono.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO Â· 4.2.6</span>
+<span>EXEMPLO COMENTADO êÂ· 4.2.6</span>
 <button data-copy="code-4-2-6">Copiar exemplo</button>
 </div>
 <pre id="code-4-2-6">
-<code>Objetivo: montar o mapa de agentes da sua organizaÃ§Ã£o.
+<code>Objetivo: montar o mapa de agentes da sua organizaêÂ§êÂ£o.
 
-Agente           | Tarefa           | NÃ­vel | Fonte da verdade  | Dono     | Entrega para
-&lt;RecepÃ§Ã£o&gt;       | &lt;rascunha FAQ&gt;   | &lt;N1&gt;  | &lt;FAQ oficial&gt;     | &lt;Ana&gt;    | &lt;Ana revisa&gt;
-&lt;Agenda&gt;         | &lt;confirma horas&gt; | &lt;N2&gt;  | &lt;agenda do sistema&gt;| &lt;Bruno&gt;  | &lt;cliente, apÃ³s OK&gt;
-&lt;RelatÃ³rio&gt;      | &lt;resume semana&gt;  | &lt;N1&gt;  | &lt;planilha vendas&gt; | &lt;vocÃª&gt;   | &lt;reuniÃ£o de 2Âª&gt;
+Agente           | Tarefa           | NêÂ­vel | Fonte da verdade  | Dono     | Entrega para
+&lt;RecepêÂ§êÂ£o&gt;       | &lt;rascunha FAQ&gt;   | &lt;N1&gt;  | &lt;FAQ oficial&gt;     | &lt;Ana&gt;    | &lt;Ana revisa&gt;
+&lt;Agenda&gt;         | &lt;confirma horas&gt; | &lt;N2&gt;  | &lt;agenda do sistema&gt;| &lt;Bruno&gt;  | &lt;cliente, apêÂ³s OK&gt;
+&lt;RelatêÂ³rio&gt;      | &lt;resume semana&gt;  | &lt;N1&gt;  | &lt;planilha vendas&gt; | &lt;vocêÂª&gt;   | &lt;reuniêÂ£o de 2êÂª&gt;
 
 Regras do mapa:
 - um dono humano por agente
 - uma fonte da verdade por tipo de dado
 - cada agente com sua ficha (AGENTE.md ou Ficha web)
 
-Como verificar: se dois agentes usam fontes diferentes para o mesmo dado, ou algum agente nÃ£o tem dono, corrija antes de ligar o prÃ³ximo.</code>
+Como verificar: se dois agentes usam fontes diferentes para o mesmo dado, ou algum agente nêÂ£o tem dono, corrija antes de ligar o prêÂ³ximo.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>âœ“ FaÃ§a assim</h3>
-<p>âœ“ DÃª a cada agente um dono humano com nome, que revisa e responde por ele.</p>
+<h3>ê¢Åâ FaêÂ§a assim</h3>
+<p>ê¢Åâ DêÂª a cada agente um dono humano com nome, que revisa e responde por ele.</p>
 </div>
 <div class="compare-bad">
-<h3>âœ— Evite este erro</h3>
-<p>âœ— Ligar agentes novos sem ficha sÃ³ porque o primeiro deu certo.</p>
+<h3>ê¢Åâ Evite este erro</h3>
+<p>ê¢Åâ Ligar agentes novos sem ficha sêÂ³ porque o primeiro deu certo.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Desenhe o mapa com o agente que vocÃª montou neste projeto e mais dois que vocÃª gostaria de ter. Qual seria o prÃ³ximo a ligar?</p>
+<p>Desenhe o mapa com o agente que vocêÂª montou neste projeto e mais dois que vocêÂª gostaria de ter. Qual seria o prêÂ³ximo a ligar?</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>O prÃ³ximo deve seguir o mesmo critÃ©rio do primeiro: frequente, visÃ­vel e erro barato. O mapa ajuda a ver se ele depende de outro agente ou de uma fonte ainda nÃ£o definida; se depender, a ficha dele sai em N1 atÃ© essa fonte existir.</p>
+<p>O prêÂ³ximo deve seguir o mesmo critêÂ©rio do primeiro: frequente, visêÂ­vel e erro barato. O mapa ajuda a ver se ele depende de outro agente ou de uma fonte ainda nêÂ£o definida; se depender, a ficha dele sai em N1 atêÂ© essa fonte existir.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">âœ“</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<span aria-hidden="true">ê¢Åâ</span>
+<span data-ARCKHê-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dÃºvida</button>
+<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tenho uma dêÂºvida</button>
 </div>
 </section>
-<section class="quiz" data-ARCKHÉ-check="q-4-2">
+<section class="quiz" data-ARCKHê-check="q-4-2">
 <span class="eyebrow">CHECAGEM SEM BLOQUEIO</span>
 <h2>Confira seu entendimento</h2>
-<p>VocÃª vai montar seu primeiro agente em produÃ§Ã£o. Qual tarefa Ã© o melhor ponto de partida?</p>
+<p>VocêÂª vai montar seu primeiro agente em produêÂ§êÂ£o. Qual tarefa êÂ© o melhor ponto de partida?</p>
 <div class="quiz-options">
-<button data-ARCKHÉ-check-option="0">Cobrar clientes inadimplentes por e-mail, sem revisÃ£o.</button>
-<button data-ARCKHÉ-check-option="1">Tocar sozinho todo o processo de compras da empresa.</button>
-<button data-ARCKHÉ-check-option="2">Rascunhar as respostas de perguntas frequentes para vocÃª revisar.</button>
+<button data-ARCKHê-check-option="0">Cobrar clientes inadimplentes por e-mail, sem revisêÂ£o.</button>
+<button data-ARCKHê-check-option="1">Tocar sozinho todo o processo de compras da empresa.</button>
+<button data-ARCKHê-check-option="2">Rascunhar as respostas de perguntas frequentes para vocêÂª revisar.</button>
 </div>
-<div aria-live="polite" data-ARCKHÉ-check-feedback="" role="status">
+<div aria-live="polite" data-ARCKHê-check-feedback="" role="status">
 </div>
 </section>
 <section class="module-summary">
-<h2>O que vocÃª leva deste mÃ³dulo</h2>
-<p>Colocar um agente real para trabalhar com ficha, nÃ­vel calculado, testes aprovados e uma semana de supervisÃ£o registrada.</p>
+<h2>O que vocêÂª leva deste mêÂ³dulo</h2>
+<p>Colocar um agente real para trabalhar com ficha, nêÂ­vel calculado, testes aprovados e uma semana de supervisêÂ£o registrada.</p>
 <ul>
-<li>Escolha a tarefa certa para comeÃ§ar.</li>
+<li>Escolha a tarefa certa para comeêÂ§ar.</li>
 <li>Monte a ficha.</li>
 <li>Rode os testes e ajuste.</li>
-<li>Audite um agente que vocÃª jÃ¡ usa.</li>
-<li>A primeira semana de supervisÃ£o.</li>
-<li>Da ficha ao sistema: vÃ¡rios agentes, uma organizaÃ§Ã£o.</li>
+<li>Audite um agente que vocêÂª jêÂ¡ usa.</li>
+<li>A primeira semana de supervisêÂ£o.</li>
+<li>Da ficha ao sistema: vêÂ¡rios agentes, uma organizaêÂ§êÂ£o.</li>
 </ul>
-<p>PrÃ³xima aÃ§Ã£o: aplique o que aprendeu na ficha do seu agente e anote o que ainda precisa de revisÃ£o.</p>
+<p>PrêÂ³xima aêÂ§êÂ£o: aplique o que aprendeu na ficha do seu agente e anote o que ainda precisa de revisêÂ£o.</p>
 </section>
 <div class="actions">
-<a class="btn" href="index.html">â† Mapa da trilha</a>
-<a class="btn cta" href="https://linnoff88-dev.github.io/ rel="noopener" target="_blank">Concluir: montar a ficha do seu agente â†’</a>
+<a class="btn" href="index.html">ê¢â Â Mapa da trilha</a>
+<a class="btn cta" href="https://linnoff88-dev.github.io/ rel="noopener" target="_blank">Concluir: montar a ficha do seu agente ê¢â â</a>
 </div>
 </article>
 </div>
-<p class="muted">ReferÃªncia deste mÃ³dulo: materiais do projeto 7PA e <a href="../../index.html#fontes">fontes e critÃ©rios editoriais do curso</a>.</p>
+<p class="muted">ReferêÂªncia deste mêÂ³dulo: materiais do projeto 7PA e <a href="../../index.html#fontes">fontes e critêÂ©rios editoriais do curso</a>.</p>
 </main>
 <footer>
-<div class="wrap">GestÃ£o de Agentes de IA: os 7 PrincÃ­pios Â· ARCKHÉ AI Â· v1.0.0 Â· Curso em portuguÃªs<br/>Material educativo autoral do projeto 7PA. Progresso salvo neste navegador; exporte uma cÃ³pia em Minha jornada.<br/>
-<a href="../../index.html#fontes">Fontes e critÃ©rios editoriais</a> Â· <a href="https://linnoff88-dev.github.io/ rel="noopener" target="_blank">Ficha do Agente</a> Â· <a download="" href="../../materiais/entrevistador.md">Prompt entrevistador</a>
+<div class="wrap">GestêÂ£o de Agentes de IA: os 7 PrincêÂ­pios êÂ· ARCKHê AI êÂ· v1.0.0 êÂ· Curso em portuguêÂªs<br/>Material educativo autoral do projeto 7PA. Progresso salvo neste navegador; exporte uma cêÂ³pia em Minha jornada.<br/>
+<a href="../../index.html#fontes">Fontes e critêÂ©rios editoriais</a> êÂ· <a href="https://linnoff88-dev.github.io/ rel="noopener" target="_blank">Ficha do Agente</a> êÂ· <a download="" href="../../materiais/entrevistador.md">Prompt entrevistador</a>
 </div>
 </footer>
-<dialog aria-label="Leitura do mÃ³dulo" id="module-modal">
-<button data-close-modal="">Fechar mÃ³dulo</button>
-<iframe title="ConteÃºdo completo do mÃ³dulo">
+<dialog aria-label="Leitura do mêÂ³dulo" id="module-modal">
+<button data-close-modal="">Fechar mêÂ³dulo</button>
+<iframe title="ConteêÂºdo completo do mêÂ³dulo">
 </iframe>
 </dialog>
-<script id="quiz-data" type="application/json">{"id": "q-4-2", "q": "VocÃª vai montar seu primeiro agente em produÃ§Ã£o. Qual tarefa Ã© o melhor ponto de partida?", "options": ["Cobrar clientes inadimplentes por e-mail, sem revisÃ£o.", "Tocar sozinho todo o processo de compras da empresa.", "Rascunhar as respostas de perguntas frequentes para vocÃª revisar."], "answer": "2", "explain": {"0": "A melhor primeira tarefa Ã© frequente, tem saÃ­da visÃ­vel e erro barato. Rascunhos revisados cumprem os trÃªs; cobranÃ§a sem revisÃ£o envolve dinheiro e gente de fora, e o processo inteiro de compras Ã© amplo demais para comeÃ§ar.", "1": "A melhor primeira tarefa Ã© frequente, tem saÃ­da visÃ­vel e erro barato. Rascunhos revisados cumprem os trÃªs; cobranÃ§a sem revisÃ£o envolve dinheiro e gente de fora, e o processo inteiro de compras Ã© amplo demais para comeÃ§ar.", "2": "A melhor primeira tarefa Ã© frequente, tem saÃ­da visÃ­vel e erro barato. Rascunhos revisados cumprem os trÃªs; cobranÃ§a sem revisÃ£o envolve dinheiro e gente de fora, e o processo inteiro de compras Ã© amplo demais para comeÃ§ar."}}</script>
+<script id="quiz-data" type="application/json">{"id": "q-4-2", "q": "VocêÂª vai montar seu primeiro agente em produêÂ§êÂ£o. Qual tarefa êÂ© o melhor ponto de partida?", "options": ["Cobrar clientes inadimplentes por e-mail, sem revisêÂ£o.", "Tocar sozinho todo o processo de compras da empresa.", "Rascunhar as respostas de perguntas frequentes para vocêÂª revisar."], "answer": "2", "explain": {"0": "A melhor primeira tarefa êÂ© frequente, tem saêÂ­da visêÂ­vel e erro barato. Rascunhos revisados cumprem os trêÂªs; cobranêÂ§a sem revisêÂ£o envolve dinheiro e gente de fora, e o processo inteiro de compras êÂ© amplo demais para comeêÂ§ar.", "1": "A melhor primeira tarefa êÂ© frequente, tem saêÂ­da visêÂ­vel e erro barato. Rascunhos revisados cumprem os trêÂªs; cobranêÂ§a sem revisêÂ£o envolve dinheiro e gente de fora, e o processo inteiro de compras êÂ© amplo demais para comeêÂ§ar.", "2": "A melhor primeira tarefa êÂ© frequente, tem saêÂ­da visêÂ­vel e erro barato. Rascunhos revisados cumprem os trêÂªs; cobranêÂ§a sem revisêÂ£o envolve dinheiro e gente de fora, e o processo inteiro de compras êÂ© amplo demais para comeêÂ§ar."}}</script>
 <script src="../../assets/learn.js">
 </script>
 <script src="../../assets/course.js">
 </script>
-<nav aria-label="Idioma do curso" data-course-languages=""><a aria-current="page" href="modulo-4-2.html" hreflang="pt-BR" lang="pt-BR">PortuguÃªs</a><a href="../../en/curso/trilha4/modulo-4-2.html" hreflang="en" lang="en">English</a><a href="../../es/curso/trilha4/modulo-4-2.html" hreflang="es" lang="es">EspaÃ±ol</a></nav><script data-course-language-hash="">document.querySelectorAll('[data-course-languages] a').forEach(function(a){a.addEventListener('click',function(){a.href=a.getAttribute('href').split('#')[0]+location.hash;});});</script></body>
+<nav aria-label="Idioma do curso" data-course-languages=""><a aria-current="page" href="modulo-4-2.html" hreflang="pt-BR" lang="pt-BR">PortuguêÂªs</a><a href="../../en/curso/trilha4/modulo-4-2.html" hreflang="en" lang="en">English</a><a href="../../es/curso/trilha4/modulo-4-2.html" hreflang="es" lang="es">EspaêÂ±ol</a></nav><script data-course-language-hash="">document.querySelectorAll('[data-course-languages] a').forEach(function(a){a.addEventListener('click',function(){a.href=a.getAttribute('href').split('#')[0]+location.hash;});});</script></body>
 </html>
