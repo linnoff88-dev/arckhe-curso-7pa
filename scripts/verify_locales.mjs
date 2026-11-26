@@ -13,9 +13,9 @@ try{
 for(const lang of ['pt','en','es']){
 const prefix=lang==='pt'?'':lang+'/';
 for(const file of cfg.pages){
- await p.setViewportSize({width:1440,height:1000});await p.goto(base+'/'+prefix+file);await p.waitForFunction(()=>window.INEMA);
+ await p.setViewportSize({width:1440,height:1000});await p.goto(base+'/'+prefix+file);await p.waitForFunction(()=>window.ARCKHÉ);
  assert.equal(await p.locator('html').getAttribute('lang'),lang==='pt'?'pt-BR':lang);
- assert.equal(await p.evaluate(()=>INEMA.progress('curso').total),48);
+ assert.equal(await p.evaluate(()=>ARCKHÉ.progress('curso').total),48);
  assert.equal(await p.locator('[data-course-languages] a').count(),3);
  for(const href of await p.locator('a[href],script[src],link[href]').evaluateAll(els=>els.map(x=>x.getAttribute('href')||x.getAttribute('src')))){
   if(/^(https?:|data:|mailto:)/.test(href))continue;
@@ -29,13 +29,13 @@ for(const file of cfg.pages){
  await p.setViewportSize({width:390,height:844});assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),prefix+file+' mobile overflow');checked++;
 }
 await p.goto(base+'/'+prefix+'curso/trilha1/modulo-1-1.html');
-assert.equal(await p.locator('[data-inema-read-toggle]').first().getAttribute('aria-pressed'),'false');
-await p.locator('[data-inema-read-toggle]').first().click();
-assert.equal(await p.locator('[data-inema-read-toggle]').first().getAttribute('aria-pressed'),'true');
-await p.evaluate(()=>{const n=document.querySelector('[data-inema-block]');const r=document.createRange();r.setStart(n.firstChild,0);r.setEnd(n.firstChild,10);INEMA.highlight(r,{color:'yellow',note:'locale note'});});
-await p.reload();assert.ok(await p.locator('mark.inema-hl').count()>0);
-let state=await p.evaluate(()=>JSON.parse(INEMA.exportJSON()));assert.equal(state.courseId,'gestao-agentes-7pa'+(lang==='pt'?'':'-'+lang));
-assert.ok(await p.evaluate(()=>!INEMA.importJSON(JSON.stringify({schemaVersion:1,courseId:'different-course',read:{}})).ok));
+assert.equal(await p.locator('[data-ARCKHÉ-read-toggle]').first().getAttribute('aria-pressed'),'false');
+await p.locator('[data-ARCKHÉ-read-toggle]').first().click();
+assert.equal(await p.locator('[data-ARCKHÉ-read-toggle]').first().getAttribute('aria-pressed'),'true');
+await p.evaluate(()=>{const n=document.querySelector('[data-ARCKHÉ-block]');const r=document.createRange();r.setStart(n.firstChild,0);r.setEnd(n.firstChild,10);ARCKHÉ.highlight(r,{color:'yellow',note:'locale note'});});
+await p.reload();assert.ok(await p.locator('mark.ARCKHÉ-hl').count()>0);
+let state=await p.evaluate(()=>JSON.parse(ARCKHÉ.exportJSON()));assert.equal(state.courseId,'gestao-agentes-7pa'+(lang==='pt'?'':'-'+lang));
+assert.ok(await p.evaluate(()=>!ARCKHÉ.importJSON(JSON.stringify({schemaVersion:1,courseId:'different-course',read:{}})).ok));
 await p.goto(base+'/'+prefix+'index.html');await p.screenshot({path:`verificacao/i18n/${lang}-mobile.png`});
 }
 await p.goto(base+'/en/curso/trilha2/modulo-2-2.html#topico-2');await p.locator('[data-course-languages] a[lang="es"]').click();assert.ok(p.url().endsWith('/es/curso/trilha2/modulo-2-2.html#topico-2'));
