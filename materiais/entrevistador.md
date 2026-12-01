@@ -34,4 +34,4 @@ Comece agora pela pergunta 1.
 
 ---
 
-VersêÂ£o com formulêÂ¡rio (mais rêÂ¡pida): **https://linnoff88-dev.github.io/
+VersêÂ£o com formulêÂ¡rio (mais rêÂ¡pida): **https://linnoff88-dev.github.io/arckhe-curso-7pa/

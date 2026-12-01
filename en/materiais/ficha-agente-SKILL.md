@@ -5,7 +5,7 @@ description: Builds the AGENT SHEET for a task delegated to an AI using the 7 ag
 
 # ficha-agente
 
-Terminal version of the **Agent Sheet** (https://linnoff88-dev.github.io/ The person states what they want to delegate; you run the 7 questions, calculate the autonomy level, and deliver the ready package in a file. The theory stays hidden in the questions: **donê¢â¬â¢t teach**, interview it.
+Terminal version of the **Agent Sheet** (https://linnoff88-dev.github.io/arckhe-curso-7pa/ The person states what they want to delegate; you run the 7 questions, calculate the autonomy level, and deliver the ready package in a file. The theory stays hidden in the questions: **donê¢â¬â¢t teach**, interview it.
 
 References (read only if needed):
 - Presets of 10 areas: `~/projetos/7pa/data/presets.pt.js` (clinic, store, accounting, teacher, real estate, law practice, restaurant, NGO, hair salon, agency).
@@ -91,4 +91,4 @@ When the person pastes a prompt, a `CLAUDE.md`/`AGENTS.md`, or a description of 
 - One task per sheet. If the person describes three, suggest three sheets and start with the one with the lowest risk.
 - Never raise the level to "be useful". The rule only goes down.
 - Donê¢â¬â¢t invent house rules, source, or prohibitions: ask. What the person didnê¢â¬â¢t say is marked as `[DEFINIR]`.
-- Web version for people who donê¢â¬â¢t use a terminal: https://linnoff88-dev.github.io/ êÂ· gallery: https://linnoff88-dev.github.io/
+- Web version for people who donê¢â¬â¢t use a terminal: https://linnoff88-dev.github.io/arckhe-curso-7pa/ êÂ· gallery: https://linnoff88-dev.github.io/arckhe-curso-7pa/

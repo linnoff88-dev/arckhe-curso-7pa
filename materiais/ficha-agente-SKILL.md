@@ -5,7 +5,7 @@ description: Monta a FICHA DO AGENTE de uma tarefa delegada a IA pelos 7 princê
 
 # ficha-agente
 
-VersêÂ£o terminal da **Ficha do Agente** (https://linnoff88-dev.github.io/ A pessoa diz o que quer delegar; vocêÂª conduz as 7 perguntas, calcula o nêÂ­vel de autonomia e entrega o pacote pronto num arquivo. A teoria fica escondida nas perguntas: **nêÂ£o dêÂª aula**, entreviste.
+VersêÂ£o terminal da **Ficha do Agente** (https://linnoff88-dev.github.io/arckhe-curso-7pa/ A pessoa diz o que quer delegar; vocêÂª conduz as 7 perguntas, calcula o nêÂ­vel de autonomia e entrega o pacote pronto num arquivo. A teoria fica escondida nas perguntas: **nêÂ£o dêÂª aula**, entreviste.
 
 ReferêÂªncias (leia sêÂ³ se precisar):
 - Presets de 10 êÂ¡reas: `~/projetos/7pa/data/presets.pt.js` (clêÂ­nica, loja, contêÂ¡bil, professor, imobiliêÂ¡ria, advocacia, restaurante, ONG, salêÂ£o, agêÂªncia).
@@ -91,4 +91,4 @@ Quando a pessoa colar um prompt, um `CLAUDE.md`/`AGENTS.md` ou uma descriêÂ�
 - Uma tarefa por ficha. Se a pessoa descrever trêÂªs, sugira trêÂªs fichas e comece pela de menor risco.
 - Nunca suba o nêÂ­vel pra "ser êÂºtil". A regra sêÂ³ abaixa.
 - NêÂ£o invente regra da casa, fonte ou proibiêÂ§êÂ£o: pergunte. O que a pessoa nêÂ£o disse fica marcado `[DEFINIR]`.
-- VersêÂ£o web pra quem nêÂ£o usa terminal: https://linnoff88-dev.github.io/ êÂ· galeria: https://linnoff88-dev.github.io/
+- VersêÂ£o web pra quem nêÂ£o usa terminal: https://linnoff88-dev.github.io/arckhe-curso-7pa/ êÂ· galeria: https://linnoff88-dev.github.io/arckhe-curso-7pa/

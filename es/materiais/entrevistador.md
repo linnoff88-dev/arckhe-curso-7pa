@@ -35,4 +35,4 @@ Empieza ahora con la pregunta 1.
 
 ---
 
-VersiêÂ³n con formulario (mêÂ¡s rêÂ¡pida): **https://linnoff88-dev.github.io/
+VersiêÂ³n con formulario (mêÂ¡s rêÂ¡pida): **https://linnoff88-dev.github.io/arckhe-curso-7pa/
