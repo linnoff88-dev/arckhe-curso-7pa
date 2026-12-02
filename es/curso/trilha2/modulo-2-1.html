@@ -6,11 +6,11 @@
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'ARCKHê-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('ARCKHê.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -20,19 +20,19 @@
         // fallback ao tema legado do v1
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'ARCKHê-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
       }
     } catch (e) { p = clone(DEF); }
 
     // mapa tema -> (.dark on/off, data-theme, color-scheme)
     var THEMES = {
-      'ARCKHê-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },  // herda eixo atual
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['ARCKHê-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
 
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
@@ -49,7 +49,7 @@
     // variaveis de leitura (espelham learn.js / learn.css) ANTES do paint
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--ARCKHê-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');               // :root em %, nunca px
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -77,16 +77,16 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>IntenciêÂ³n y contexto | GestiêÂ³n de Agentes de IA êÂ· ARCKHê</title>
+<title>IntenciêÂ³n y contexto | GestiêÂ³n de Agentes de IA êÂ· ARCKHÉ</title>
 <meta content="Curso de gestiêÂ³n de agentes de IA: intenciêÂ³n, contexto, datos, criterio de êÂ©xito, autonomêÂ­a con lêÂ­mites, observaciêÂ³n y supervisiêÂ³n humana. Con la Ficha del Agente, galerêÂ­a de casos y proyecto final." name="description"/>
-<meta content="gestao-agentes-7pa-es" name="ARCKHê-course"/>
+<meta content="gestao-agentes-7pa-es" name="ARCKHÉ-course"/>
 <meta content="../../" name="course-root"/>
-<script data-ARCKHê-manifest="" type="application/json">{"course": "gestao-agentes-7pa-es", "tracks": [{"n": "1", "title": "El punto de quiebre", "modules": [{"id": "1-1", "title": "De la herramienta al equipo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separa el marketing del mêÂ©todo", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bien", "modules": [{"id": "2-1", "title": "IntenciêÂ³n y contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Datos confiables y criterio de êÂ©xito", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "AutonomêÂ­a y supervisiêÂ³n", "modules": [{"id": "3-1", "title": "AutonomêÂ­a con lêÂ­mites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "ObservaciêÂ³n y supervisiêÂ³n", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "El secreto y el proyecto", "modules": [{"id": "4-1", "title": "El secreto: têÂº ya sabes esto", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Proyecto final: tu agente en producciêÂ³n", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
+<script data-ARCKHÉ-manifest="" type="application/json">{"course": "gestao-agentes-7pa-es", "tracks": [{"n": "1", "title": "El punto de quiebre", "modules": [{"id": "1-1", "title": "De la herramienta al equipo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separa el marketing del mêÂ©todo", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bien", "modules": [{"id": "2-1", "title": "IntenciêÂ³n y contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Datos confiables y criterio de êÂ©xito", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "AutonomêÂ­a y supervisiêÂ³n", "modules": [{"id": "3-1", "title": "AutonomêÂ­a con lêÂ­mites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "ObservaciêÂ³n y supervisiêÂ³n", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "El secreto y el proyecto", "modules": [{"id": "4-1", "title": "El secreto: têÂº ya sabes esto", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Proyecto final: tu agente en producciêÂ³n", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
 <link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../assets/course.css" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <link href="../../assets/patches.css" rel="stylesheet"/>
-<link href="https://linnoff88-dev.github.io/arckhe-curso-7pa/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-7pa/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-7pa/ hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-7pa/ hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-7pa/ rel="canonical"/><style id="course-language-css">[data-course-languages]{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:1.25rem;padding:.65rem;justify-content:center;background:#111827;color:#f3f4f6}[data-course-languages] a{color:inherit;font:14px system-ui}[data-course-languages] [aria-current]{font-weight:bold;text-decoration:underline}[data-course-languages] a:focus-visible{outline:2px solid #697B93;outline-offset:4px}body{padding-bottom:75px}
+<link href="https://linnoff88-dev.github.io/arckhe-curso-7pa/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-7pa/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-7pa/" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-7pa/" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-7pa/ rel="canonical"/><style id="course-language-css">[data-course-languages]{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:1.25rem;padding:.65rem;justify-content:center;background:#111827;color:#f3f4f6}[data-course-languages] a{color:inherit;font:14px system-ui}[data-course-languages] [aria-current]{font-weight:bold;text-decoration:underline}[data-course-languages] a:focus-visible{outline:2px solid #697B93;outline-offset:4px}body{padding-bottom:75px}
 /* === ARCKHÉ Responsive === */
 @media (max-width: 768px) {
     body { font-size: 15px; }
@@ -128,9 +128,9 @@
 </svg>
 <span class="brand-name">7 PRINCIPIOS</span>
 </a>
-<a class="text-sky-400" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a>
+<a class="text-sky-400" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span aria-hidden="true" class="nav-sep">-</span>
-<a class="nav-pro text-amber-700 dark:text-slate-300" href="https://ARCKHê.pro" rel="noopener" target="_blank">PRO</a>
+<a class="nav-pro text-amber-700 dark:text-slate-300" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 <div class="nav-links">
 <a class="" href="../../curso/trilha1/index.html">
 <span class="nav-full">El giro</span>
@@ -159,61 +159,61 @@
 </nav>
 <div class="wrap studybar">
 <div class="tools">
-<button data-ARCKHê-journey-open="">Mi recorrido</button>
+<button data-ARCKHÉ-journey-open="">Mi recorrido</button>
 <button data-course-resume="">Continuar lectura</button>
 <div class="appearance-wrap">
-<button aria-controls="appearance" aria-expanded="false" data-ARCKHê-appearance-toggle="#appearance">Apariencia</button>
-<div class="ARCKHê-appearance-pop" data-ARCKHê-appearance="" data-open="false" id="appearance">
+<button aria-controls="appearance" aria-expanded="false" data-ARCKHÉ-appearance-toggle="#appearance">Apariencia</button>
+<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" data-open="false" id="appearance">
 <h3>Tema</h3>
-<div class="ARCKHê-segment">
-<button aria-pressed="false" data-ARCKHê-set-theme="ARCKHê-dark">Oscuro</button>
-<button aria-pressed="false" data-ARCKHê-set-theme="claro">Claro</button>
-<button aria-pressed="false" data-ARCKHê-set-theme="sepia">Sepia</button>
-<button aria-pressed="false" data-ARCKHê-set-theme="foco">Enfoque</button>
-<button aria-pressed="false" data-ARCKHê-set-theme="contraste">Alto contraste</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Oscuro</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="claro">Claro</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="foco">Enfoque</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
 </div>
 <h3>Fuente</h3>
-<div class="ARCKHê-segment">
-<button aria-pressed="false" data-ARCKHê-set-font="inter">Inter / sistema</button>
-<button aria-pressed="false" data-ARCKHê-set-font="system">Sistema</button>
-<button aria-pressed="false" data-ARCKHê-set-font="leitura">Lectura</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-font="inter">Inter / sistema</button>
+<button aria-pressed="false" data-ARCKHÉ-set-font="system">Sistema</button>
+<button aria-pressed="false" data-ARCKHÉ-set-font="leitura">Lectura</button>
 </div>
 <h3>TamaêÂ±o</h3>
-<div class="ARCKHê-segment">
-<button aria-pressed="false" data-ARCKHê-set-fontscale="100">100%</button>
-<button aria-pressed="false" data-ARCKHê-set-fontscale="112">112%</button>
-<button aria-pressed="false" data-ARCKHê-set-fontscale="125">125%</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="100">100%</button>
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="112">112%</button>
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="125">125%</button>
 </div>
 <h3>Ancho de texto</h3>
-<div class="ARCKHê-segment">
-<button aria-pressed="false" data-ARCKHê-set-linewidth="60">Estrecha</button>
-<button aria-pressed="false" data-ARCKHê-set-linewidth="68">Media</button>
-<button aria-pressed="false" data-ARCKHê-set-linewidth="75">Ancha</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="60">Estrecha</button>
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="68">Media</button>
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="75">Ancha</button>
 </div>
 <h3>Entrelineado</h3>
-<div class="ARCKHê-segment">
-<button aria-pressed="false" data-ARCKHê-set-leading="1.45">Compacta</button>
-<button aria-pressed="false" data-ARCKHê-set-leading="1.7">CêÂ³moda</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-leading="1.45">Compacta</button>
+<button aria-pressed="false" data-ARCKHÉ-set-leading="1.7">CêÂ³moda</button>
 </div>
 <h3>Ajuste de los controles</h3>
-<div class="ARCKHê-segment">
-<button aria-pressed="false" data-ARCKHê-set-accent="emerald">Verde</button>
-<button aria-pressed="false" data-ARCKHê-set-accent="blue">Azul</button>
-<button aria-pressed="false" data-ARCKHê-set-accent="purple">Morado</button>
-<button aria-pressed="false" data-ARCKHê-set-accent="amber">êÂmbar</button>
-<button aria-pressed="false" data-ARCKHê-set-accent="teal">Turquesa</button>
-<button aria-pressed="false" data-ARCKHê-set-accent="rose">Rosa</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-accent="emerald">Verde</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="blue">Azul</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="purple">Morado</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="amber">êÂmbar</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="teal">Turquesa</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="rose">Rosa</button>
 </div>
 </div>
 </div>
 </div>
-<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHê-meter="curso" role="progressbar">
+<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="curso" role="progressbar">
 <div class="meter-top">
-<span data-ARCKHê-meter-frac="">0 de 0</span>
-<span data-ARCKHê-meter-pct="">0%</span>
+<span data-ARCKHÉ-meter-frac="">0 de 0</span>
+<span data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="ARCKHê-bar">
-<div data-ARCKHê-meter-fill="">
+<div class="ARCKHÉ-bar">
+<div data-ARCKHÉ-meter-fill="">
 </div>
 </div>
 </div>
@@ -250,9 +250,9 @@
 </div>
 </div>
 <div class="reading-layout">
-<aside aria-label="êÂndice del mêÂ³dulo" class="toc" data-ARCKHê-toc="">
+<aside aria-label="êÂndice del mêÂ³dulo" class="toc" data-ARCKHÉ-toc="">
 <h2>En este mêÂ³dulo</h2>
-<span data-ARCKHê-section-counter="">SecciêÂ³n 1 de 6</span>
+<span data-ARCKHÉ-section-counter="">SecciêÂ³n 1 de 6</span>
 <ol>
 <li>
 <a href="#topico-1">1. IntenciêÂ³n: la misiêÂ³n y el porquêÂ©</a>
@@ -273,20 +273,20 @@
 <a href="#topico-6">6. Los ejemplos valen mêÂ¡s que los adjetivos</a>
 </li>
 </ol>
-<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHê-meter="modulo:2-1" role="progressbar">
+<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="modulo:2-1" role="progressbar">
 <div class="meter-top">
-<span data-ARCKHê-meter-frac="">0 de 0</span>
-<span data-ARCKHê-meter-pct="">0%</span>
+<span data-ARCKHÉ-meter-frac="">0 de 0</span>
+<span data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="ARCKHê-bar">
-<div data-ARCKHê-meter-fill="">
+<div class="ARCKHÉ-bar">
+<div data-ARCKHÉ-meter-fill="">
 </div>
 </div>
 </div>
 <p class="muted">Selecciona un fragmento de las explicaciones para resaltarlo o tomar notas.</p>
 </aside>
-<article class="lesson-content" data-ARCKHê-module="2-1" data-ARCKHê-track="2">
-<section class="lesson" data-ARCKHê-topic="modulo-2-1#topico-1" id="topico-1">
+<article class="lesson-content" data-ARCKHÉ-module="2-1" data-ARCKHÉ-track="2">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-1#topico-1" id="topico-1">
 <div class="lesson-head">
 <span class="circle">1</span>
 <h2>IntenciêÂ³n: la misiêÂ³n y el porquêÂ©</h2>
@@ -334,11 +334,11 @@
 </div>
 <figcaption>La misiêÂ³n baja desde la tarea hasta el criterio de duda: el porquêÂ© es lo que transforma una orden en una decisiêÂ³n.</figcaption>
 </figure>
-<div class="ARCKHê-prose">
+<div class="ARCKHÉ-prose">
 <h3>QuêÂ© es</h3>
-<p data-ARCKHê-block="m2-1-t1-p1" id="m2-1-t1-p1">La intenciêÂ³n es lo primero que el agente necesita recibir: quêÂ© se debe lograr y por quêÂ© eso importa. La tarea dice quêÂ© hacer; el porquêÂ© dice quêÂ© proteger cuando aparece un caso que no previaste. En la Ficha del Agente, este es el campo ê¢â¬ÅêÂ¿QuêÂ© quieres sacar de tu mano? êÂ¿Por quêÂ© eso importa?ê¢â¬Â. Un agente con la tarea correcta y sin el porquêÂ© ejecuta bien la cosa equivocada.</p>
+<p data-ARCKHÉ-block="m2-1-t1-p1" id="m2-1-t1-p1">La intenciêÂ³n es lo primero que el agente necesita recibir: quêÂ© se debe lograr y por quêÂ© eso importa. La tarea dice quêÂ© hacer; el porquêÂ© dice quêÂ© proteger cuando aparece un caso que no previaste. En la Ficha del Agente, este es el campo ê¢â¬ÅêÂ¿QuêÂ© quieres sacar de tu mano? êÂ¿Por quêÂ© eso importa?ê¢â¬Â. Un agente con la tarea correcta y sin el porquêÂ© ejecuta bien la cosa equivocada.</p>
 <h3>Por quêÂ© aprender</h3>
-<p data-ARCKHê-block="m2-1-t1-p2" id="m2-1-t1-p2">Ninguna instrucciêÂ³n cubre todos los casos. Cuando surge una duda, el agente necesita un criterio para elegir, y el porquêÂ© es ese criterio. En la clêÂ­nica, ê¢â¬Åconfirmar consultasê¢â¬Â sin motivo se vuelve enviar un mensaje y ya; con ê¢â¬Å30% de los pacientes faltan y la agenda queda vacêÂ­aê¢â¬Â, entiende que lo importante es saber quiêÂ©n no viene a tiempo para encajar a otro.</p>
+<p data-ARCKHÉ-block="m2-1-t1-p2" id="m2-1-t1-p2">Ninguna instrucciêÂ³n cubre todos los casos. Cuando surge una duda, el agente necesita un criterio para elegir, y el porquêÂ© es ese criterio. En la clêÂ­nica, ê¢â¬Åconfirmar consultasê¢â¬Â sin motivo se vuelve enviar un mensaje y ya; con ê¢â¬Å30% de los pacientes faltan y la agenda queda vacêÂ­aê¢â¬Â, entiende que lo importante es saber quiêÂ©n no viene a tiempo para encajar a otro.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -390,14 +390,14 @@ CêÂ³mo verificar: lee la confirmaciêÂ³n de 3 lêÂ­neas. Si no repi
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">ê¢Åâ</span>
-<span data-ARCKHê-read-label="">Marcar como leêÂ­do</span>
+<span data-ARCKHÉ-read-label="">Marcar como leêÂ­do</span>
 </button>
-<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHê-topic="modulo-2-1#topico-2" id="topico-2">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-1#topico-2" id="topico-2">
 <div class="lesson-head">
 <span class="circle">2</span>
 <h2>Una tarea por agente</h2>
@@ -445,11 +445,11 @@ CêÂ³mo verificar: lee la confirmaciêÂ³n de 3 lêÂ­neas. Si no repi
 </div>
 <figcaption>El êÂ¡rbol muestra cêÂ³mo un pedido grande se divide hasta llegar a una tarea suficientemente pequeêÂ±a para delegar y verificar.</figcaption>
 </figure>
-<div class="ARCKHê-prose">
+<div class="ARCKHÉ-prose">
 <h3>QuêÂ© es</h3>
-<p data-ARCKHê-block="m2-1-t2-p1" id="m2-1-t2-p1">El alcance es el tamaêÂ±o del trabajo que entregas: dêÂ³nde empieza la tarea y dêÂ³nde termina. ê¢â¬ÅCuidar de mi negocioê¢â¬Â no es una tarea, es un trabajo entero con decenas de decisiones distintas. Un buen agente recibe una sola tarea, con una entrada y una salida claras, como ê¢â¬Årevisar los documentos del mes y listar lo que faltaê¢â¬Â.</p>
+<p data-ARCKHÉ-block="m2-1-t2-p1" id="m2-1-t2-p1">El alcance es el tamaêÂ±o del trabajo que entregas: dêÂ³nde empieza la tarea y dêÂ³nde termina. ê¢â¬ÅCuidar de mi negocioê¢â¬Â no es una tarea, es un trabajo entero con decenas de decisiones distintas. Un buen agente recibe una sola tarea, con una entrada y una salida claras, como ê¢â¬Årevisar los documentos del mes y listar lo que faltaê¢â¬Â.</p>
 <h3>Por quêÂ© aprender</h3>
-<p data-ARCKHê-block="m2-1-t2-p2" id="m2-1-t2-p2">Cuando un agente hace cinco cosas y se equivoca, no sabes quêÂ© parte fallêÂ³. Con una tarea por agente, cada error tiene destinatario, cada prueba es sencilla y cada nivel de autonomêÂ­a puede ser distinto: lo que solo responde dudas puede tener mêÂ¡s libertad que lo que maneja dinero.</p>
+<p data-ARCKHÉ-block="m2-1-t2-p2" id="m2-1-t2-p2">Cuando un agente hace cinco cosas y se equivoca, no sabes quêÂ© parte fallêÂ³. Con una tarea por agente, cada error tiene destinatario, cada prueba es sencilla y cada nivel de autonomêÂ­a puede ser distinto: lo que solo responde dudas puede tener mêÂ¡s libertad que lo que maneja dinero.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -511,14 +511,14 @@ CêÂ³mo verificar: cada tarea de la lista cabe en una frase con un verbo, ti
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">ê¢Åâ</span>
-<span data-ARCKHê-read-label="">Marcar como leêÂ­do</span>
+<span data-ARCKHÉ-read-label="">Marcar como leêÂ­do</span>
 </button>
-<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHê-topic="modulo-2-1#topico-3" id="topico-3">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-1#topico-3" id="topico-3">
 <div class="lesson-head">
 <span class="circle">3</span>
 <h2>Cuando las prioridades chocan</h2>
@@ -567,11 +567,11 @@ CêÂ³mo verificar: cada tarea de la lista cabe en una frase con un verbo, ti
 </div>
 <figcaption>El ciclo muestra que la regla de desempate nace de un conflicto, se aplica, genera registro y se ajusta segêÂºn los casos reales.</figcaption>
 </figure>
-<div class="ARCKHê-prose">
+<div class="ARCKHÉ-prose">
 <h3>QuêÂ© es</h3>
-<p data-ARCKHê-block="m2-1-t3-p1" id="m2-1-t3-p1">Toda tarea real tiene prioridades que se chocan: rapidez contra precisiêÂ³n, simpatêÂ­a contra firmeza, hacer todo contra hacerlo bien. La regla de desempate es una frase que dice quêÂ© prioridad gana cuando las dos no caben juntas. Va escrita en la instrucciêÂ³n, y no en tu cabeza.</p>
+<p data-ARCKHÉ-block="m2-1-t3-p1" id="m2-1-t3-p1">Toda tarea real tiene prioridades que se chocan: rapidez contra precisiêÂ³n, simpatêÂ­a contra firmeza, hacer todo contra hacerlo bien. La regla de desempate es una frase que dice quêÂ© prioridad gana cuando las dos no caben juntas. Va escrita en la instrucciêÂ³n, y no en tu cabeza.</p>
 <h3>Por quêÂ© aprender</h3>
-<p data-ARCKHê-block="m2-1-t3-p2" id="m2-1-t3-p2">Sin desempate, el agente elige solo, y esa elecciêÂ³n cambia de un dêÂ­a para otro. Un atendente que responde rêÂ¡pido con un plazo inventado te gusta hoy y genera quejas maêÂ±ana. Escribir el orden de las prioridades hace que el comportamiento sea predecible y fêÂ¡cil de corregir.</p>
+<p data-ARCKHÉ-block="m2-1-t3-p2" id="m2-1-t3-p2">Sin desempate, el agente elige solo, y esa elecciêÂ³n cambia de un dêÂ­a para otro. Un atendente que responde rêÂ¡pido con un plazo inventado te gusta hoy y genera quejas maêÂ±ana. Escribir el orden de las prioridades hace que el comportamiento sea predecible y fêÂ¡cil de corregir.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -620,14 +620,14 @@ CêÂ³mo verificar: inventa un caso donde las dos prioridades entren en confl
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">ê¢Åâ</span>
-<span data-ARCKHê-read-label="">Marcar como leêÂ­do</span>
+<span data-ARCKHÉ-read-label="">Marcar como leêÂ­do</span>
 </button>
-<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHê-topic="modulo-2-1#topico-4" id="topico-4">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-1#topico-4" id="topico-4">
 <div class="lesson-head">
 <span class="circle">4</span>
 <h2>Contexto: lo que le explicarêÂ­as el primer dêÂ­a</h2>
@@ -675,11 +675,11 @@ CêÂ³mo verificar: inventa un caso donde las dos prioridades entren en confl
 </div>
 <figcaption>Las capas muestran lo que el agente necesita escuchar el primer dêÂ­a, de lo mêÂ¡s general a lo mêÂ¡s especêÂ­fico.</figcaption>
 </figure>
-<div class="ARCKHê-prose">
+<div class="ARCKHÉ-prose">
 <h3>QuêÂ© es</h3>
-<p data-ARCKHê-block="m2-1-t4-p1" id="m2-1-t4-p1">El contexto es todo lo que el agente necesita saber sobre tu entorno para decidir bien: reglas de la casa, tono, horarios, quêÂ© nunca se dice al cliente. La mejor forma de levantar esto es imaginar el primer dêÂ­a de un empleado nuevo; en la empresa, eso se llama onboarding, la integraciêÂ³n de quien llega. Lo que têÂº explicarêÂ­as en la puerta, el agente tambiêÂ©n tiene que escucharlo.</p>
+<p data-ARCKHÉ-block="m2-1-t4-p1" id="m2-1-t4-p1">El contexto es todo lo que el agente necesita saber sobre tu entorno para decidir bien: reglas de la casa, tono, horarios, quêÂ© nunca se dice al cliente. La mejor forma de levantar esto es imaginar el primer dêÂ­a de un empleado nuevo; en la empresa, eso se llama onboarding, la integraciêÂ³n de quien llega. Lo que têÂº explicarêÂ­as en la puerta, el agente tambiêÂ©n tiene que escucharlo.</p>
 <h3>Por quêÂ© aprender</h3>
-<p data-ARCKHê-block="m2-1-t4-p2" id="m2-1-t4-p2">El agente no conoce tu clêÂ­nica, tu tienda ni tu grupo. Sin las reglas de la casa, rellena el vacêÂ­o con el patrêÂ³n de internet: manda mensaje el sêÂ¡bado, trata al paciente por ti, promete lo que no puede. Un bloque corto de reglas evita la mayorêÂ­a de esos errores tontos.</p>
+<p data-ARCKHÉ-block="m2-1-t4-p2" id="m2-1-t4-p2">El agente no conoce tu clêÂ­nica, tu tienda ni tu grupo. Sin las reglas de la casa, rellena el vacêÂ­o con el patrêÂ³n de internet: manda mensaje el sêÂ¡bado, trata al paciente por ti, promete lo que no puede. Un bloque corto de reglas evita la mayorêÂ­a de esos errores tontos.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -733,14 +733,14 @@ CêÂ³mo verificar: pêÂ­dele al agente que escriba un mensaje un sêÂ
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">ê¢Åâ</span>
-<span data-ARCKHê-read-label="">Marcar como leêÂ­do</span>
+<span data-ARCKHÉ-read-label="">Marcar como leêÂ­do</span>
 </button>
-<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHê-topic="modulo-2-1#topico-5" id="topico-5">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-1#topico-5" id="topico-5">
 <div class="lesson-head">
 <span class="circle">5</span>
 <h2>El contexto mêÂ­nimo que decide bien</h2>
@@ -788,11 +788,11 @@ CêÂ³mo verificar: pêÂ­dele al agente que escriba un mensaje un sêÂ
 </div>
 <figcaption>El flujo muestra el filtro del contexto: solo pasa lo que cambia alguna decisiêÂ³n del agente.</figcaption>
 </figure>
-<div class="ARCKHê-prose">
+<div class="ARCKHÉ-prose">
 <h3>QuêÂ© es</h3>
-<p data-ARCKHê-block="m2-1-t5-p1" id="m2-1-t5-p1">MêÂ¡s contexto no es mejor contexto. IngenierêÂ­a de contexto es elegir quêÂ© entra en la instrucciêÂ³n del agente y recortar el resto. La pregunta de recorte es simple: êÂ¿esa informaciêÂ³n cambia alguna decisiêÂ³n de êÂ©l? Si no cambia, se va.</p>
+<p data-ARCKHÉ-block="m2-1-t5-p1" id="m2-1-t5-p1">MêÂ¡s contexto no es mejor contexto. IngenierêÂ­a de contexto es elegir quêÂ© entra en la instrucciêÂ³n del agente y recortar el resto. La pregunta de recorte es simple: êÂ¿esa informaciêÂ³n cambia alguna decisiêÂ³n de êÂ©l? Si no cambia, se va.</p>
 <h3>Por quêÂ© aprender</h3>
-<p data-ARCKHê-block="m2-1-t5-p2" id="m2-1-t5-p2">Una instrucciêÂ³n demasiado larga esconde las reglas importantes en medio de texto que no importa, y el agente termina dando el mismo peso al historial de la empresa y a la regla de no hablar de precio. Un contexto compacto es mêÂ¡s fêÂ¡cil de leer, probar y corregir cuando algo sale mal.</p>
+<p data-ARCKHÉ-block="m2-1-t5-p2" id="m2-1-t5-p2">Una instrucciêÂ³n demasiado larga esconde las reglas importantes en medio de texto que no importa, y el agente termina dando el mismo peso al historial de la empresa y a la regla de no hablar de precio. Un contexto compacto es mêÂ¡s fêÂ¡cil de leer, probar y corregir cuando algo sale mal.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -850,14 +850,14 @@ CêÂ³mo verificar: ejecuta el mismo pedido con la instrucciêÂ³n antigua
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">ê¢Åâ</span>
-<span data-ARCKHê-read-label="">Marcar como leêÂ­do</span>
+<span data-ARCKHÉ-read-label="">Marcar como leêÂ­do</span>
 </button>
-<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHê-topic="modulo-2-1#topico-6" id="topico-6">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-1#topico-6" id="topico-6">
 <div class="lesson-head">
 <span class="circle">6</span>
 <h2>Los ejemplos valen mêÂ¡s que los adjetivos</h2>
@@ -905,11 +905,11 @@ CêÂ³mo verificar: ejecuta el mismo pedido con la instrucciêÂ³n antigua
 </div>
 <figcaption>Los pasos muestran cêÂ³mo armar un par de ejemplos que enseêÂ±a el tono mejor que cualquier adjetivo.</figcaption>
 </figure>
-<div class="ARCKHê-prose">
+<div class="ARCKHÉ-prose">
 <h3>QuêÂ© es</h3>
-<p data-ARCKHê-block="m2-1-t6-p1" id="m2-1-t6-p1">Adjetivos como ê¢â¬Åcordialê¢â¬Â, ê¢â¬Åprofesionalê¢â¬Â y ê¢â¬Åobjetivoê¢â¬Â significan cosas distintas para cada persona. Un ejemplo muestra exactamente lo que quieres. La têÂ©cnica mêÂ¡s simple es poner en la instrucciêÂ³n una buena respuesta y una mala respuesta para el mismo caso, diciendo por quêÂ© una es buena y la otra no.</p>
+<p data-ARCKHÉ-block="m2-1-t6-p1" id="m2-1-t6-p1">Adjetivos como ê¢â¬Åcordialê¢â¬Â, ê¢â¬Åprofesionalê¢â¬Â y ê¢â¬Åobjetivoê¢â¬Â significan cosas distintas para cada persona. Un ejemplo muestra exactamente lo que quieres. La têÂ©cnica mêÂ¡s simple es poner en la instrucciêÂ³n una buena respuesta y una mala respuesta para el mismo caso, diciendo por quêÂ© una es buena y la otra no.</p>
 <h3>Por quêÂ© aprender</h3>
-<p data-ARCKHê-block="m2-1-t6-p2" id="m2-1-t6-p2">El agente copia patrones mucho mejor de lo que interpreta adjetivos. Una respuesta modelo enseêÂ±a tono, tamaêÂ±o, el orden de la informaciêÂ³n y quêÂ© no decir, todo de una vez. Y la mala respuesta muestra el error que mêÂ¡s temes, que normalmente evita que se repita.</p>
+<p data-ARCKHÉ-block="m2-1-t6-p2" id="m2-1-t6-p2">El agente copia patrones mucho mejor de lo que interpreta adjetivos. Una respuesta modelo enseêÂ±a tono, tamaêÂ±o, el orden de la informaciêÂ³n y quêÂ© no decir, todo de una vez. Y la mala respuesta muestra el error que mêÂ¡s temes, que normalmente evita que se repita.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -963,23 +963,23 @@ CêÂ³mo verificar: haz tres preguntas parecidas y comprueba si las respuesta
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHê-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">ê¢Åâ</span>
-<span data-ARCKHê-read-label="">Marcar como leêÂ­do</span>
+<span data-ARCKHÉ-read-label="">Marcar como leêÂ­do</span>
 </button>
-<button aria-pressed="false" data-ARCKHê-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="quiz" data-ARCKHê-check="q-2-1">
+<section class="quiz" data-ARCKHÉ-check="q-2-1">
 <span class="eyebrow">VERIFICACIêâN SIN BLOQUEO</span>
 <h2>Revise su comprensiêÂ³n</h2>
 <p>Tu agente de atenciêÂ³n estêÂ¡ en duda entre responder rêÂ¡pido con un plazo aproximado o tardar para confirmar en el sistema. êÂ¿QuêÂ© lo resuelve?</p>
 <div class="quiz-options">
-<button data-ARCKHê-check-option="0">Pedirle que ê¢â¬Åuse el buen juicioê¢â¬Â.</button>
-<button data-ARCKHê-check-option="1">Una regla de desempate escrita: la precisiêÂ³n va antes que la rapidez.</button>
-<button data-ARCKHê-check-option="2">Darle mêÂ¡s documentos para que los lea.</button>
+<button data-ARCKHÉ-check-option="0">Pedirle que ê¢â¬Åuse el buen juicioê¢â¬Â.</button>
+<button data-ARCKHÉ-check-option="1">Una regla de desempate escrita: la precisiêÂ³n va antes que la rapidez.</button>
+<button data-ARCKHÉ-check-option="2">Darle mêÂ¡s documentos para que los lea.</button>
 </div>
-<div aria-live="polite" data-ARCKHê-check-feedback="" role="status">
+<div aria-live="polite" data-ARCKHÉ-check-feedback="" role="status">
 </div>
 </section>
 <section class="module-summary">
@@ -1004,7 +1004,7 @@ CêÂ³mo verificar: haz tres preguntas parecidas y comprueba si las respuesta
 <p class="muted">Referencia de este mêÂ³dulo: materiales del proyecto 7PA y <a href="../../index.html#fontes">fuentes y criterios editoriales del curso</a>.</p>
 </main>
 <footer>
-<div class="wrap">GestiêÂ³n de Agentes de IA: los 7 principios êÂ· ARCKHê AI êÂ· v1.0.0 êÂ· Curso en portuguêÂ©s<br/>Material educativo original del proyecto 7PA. Progreso guardado en este navegador; exporte una copia en Mi recorrido.<br/>
+<div class="wrap">GestiêÂ³n de Agentes de IA: los 7 principios êÂ· ARCKHÉ AI êÂ· v1.0.0 êÂ· Curso en portuguêÂ©s<br/>Material educativo original del proyecto 7PA. Progreso guardado en este navegador; exporte una copia en Mi recorrido.<br/>
 <a href="../../index.html#fontes">Fuentes y criterios editoriales</a> êÂ· <a href="https://linnoff88-dev.github.io/arckhe-curso-7pa/ rel="noopener" target="_blank">Ficha del Agente</a> êÂ· <a download="" href="../../materiais/entrevistador.md">Prompt entrevistador</a>
 </div>
 </footer>
