@@ -20,10 +20,10 @@ Interview rules:
 
 At the end, calculate the **autonomy level** using this rule and explain it in 1 sentence:
 - N0 (consults) = only researches and responds. N1 (recommends) = only prepares drafts.
-- Executes or runs a process **and** involves money, irreversible action, or people from outside â†’ **N2** (prepares, I approve).
-- Executes, internal, and reversible â†’ **N3**.
-- Entire process, internal, and reversible â†’ **N4**.
-- If I donâ€™t define an official source of information â†’ at most **N1**.
+- Executes or runs a process **and** involves money, irreversible action, or people from outside → **N2** (prepares, I approve).
+- Executes, internal, and reversible → **N3**.
+- Entire process, internal, and reversible → **N4**.
+- If I donâ€™t define an official source of information → at most **N1**.
 
 After delivering, in this order:
 1. **AGENT SHEET** â€” the 7 summarized items, with the level and whatâ€™s missing to go up a level.

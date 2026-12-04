@@ -5,11 +5,11 @@
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('inema.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -19,19 +19,19 @@
         // fallback ao tema legado do v1
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'inema-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
       }
     } catch (e) { p = clone(DEF); }
 
     // mapa tema -> (.dark on/off, data-theme, color-scheme)
     var THEMES = {
-      'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },  // herda eixo atual
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['inema-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
 
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
@@ -48,7 +48,7 @@
     // variaveis de leitura (espelham learn.js / learn.css) ANTES do paint
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--inema-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');               // :root em %, nunca px
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -78,9 +78,9 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Autonomía con límites | Gestión de Agentes de IA · ARCKHÉ AI</title>
 <meta content="Curso de gestión de agentes de IA: intención, contexto, datos, criterio de éxito, autonomía con límites, observación y supervisión humana. Con la Ficha del Agente, galería de casos y proyecto final." name="description"/>
-<meta content="gestao-agentes-7pa-es" name="inema-course"/>
+<meta content="gestao-agentes-7pa-es" name="ARCKHÉ-course"/>
 <meta content="../../" name="course-root"/>
-<script data-inema-manifest="" type="application/json">{"course": "gestao-agentes-7pa-es", "tracks": [{"n": "1", "title": "El punto de quiebre", "modules": [{"id": "1-1", "title": "De la herramienta al equipo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separa el marketing del método", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bien", "modules": [{"id": "2-1", "title": "Intención y contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Datos confiables y criterio de éxito", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomía y supervisión", "modules": [{"id": "3-1", "title": "Autonomía con límites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Observación y supervisión", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "El secreto y el proyecto", "modules": [{"id": "4-1", "title": "El secreto: tú ya sabes esto", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Proyecto final: tu agente en producción", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
+<script data-ARCKHÉ-manifest="" type="application/json">{"course": "gestao-agentes-7pa-es", "tracks": [{"n": "1", "title": "El punto de quiebre", "modules": [{"id": "1-1", "title": "De la herramienta al equipo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separa el marketing del método", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bien", "modules": [{"id": "2-1", "title": "Intención y contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Datos confiables y criterio de éxito", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomía y supervisión", "modules": [{"id": "3-1", "title": "Autonomía con límites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Observación y supervisión", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "El secreto y el proyecto", "modules": [{"id": "4-1", "title": "El secreto: tú ya sabes esto", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Proyecto final: tu agente en producción", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
 <link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../assets/course.css" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
@@ -129,61 +129,61 @@
 </nav>
 <div class="wrap studybar">
 <div class="tools">
-<button data-inema-journey-open="">Mi recorrido</button>
+<button data-ARCKHÉ-journey-open="">Mi recorrido</button>
 <button data-course-resume="">Continuar lectura</button>
 <div class="appearance-wrap">
-<button aria-controls="appearance" aria-expanded="false" data-inema-appearance-toggle="#appearance">Apariencia</button>
-<div class="inema-appearance-pop" data-inema-appearance="" data-open="false" id="appearance">
+<button aria-controls="appearance" aria-expanded="false" data-ARCKHÉ-appearance-toggle="#appearance">Apariencia</button>
+<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" data-open="false" id="appearance">
 <h3>Tema</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-theme="inema-dark">Oscuro</button>
-<button aria-pressed="false" data-inema-set-theme="claro">Claro</button>
-<button aria-pressed="false" data-inema-set-theme="sepia">Sepia</button>
-<button aria-pressed="false" data-inema-set-theme="foco">Enfoque</button>
-<button aria-pressed="false" data-inema-set-theme="contraste">Alto contraste</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Oscuro</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="claro">Claro</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="foco">Enfoque</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
 </div>
 <h3>Fuente</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-font="inter">Inter / sistema</button>
-<button aria-pressed="false" data-inema-set-font="system">Sistema</button>
-<button aria-pressed="false" data-inema-set-font="leitura">Lectura</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-font="inter">Inter / sistema</button>
+<button aria-pressed="false" data-ARCKHÉ-set-font="system">Sistema</button>
+<button aria-pressed="false" data-ARCKHÉ-set-font="leitura">Lectura</button>
 </div>
 <h3>Tamaño</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-fontscale="100">100%</button>
-<button aria-pressed="false" data-inema-set-fontscale="112">112%</button>
-<button aria-pressed="false" data-inema-set-fontscale="125">125%</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="100">100%</button>
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="112">112%</button>
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="125">125%</button>
 </div>
 <h3>Ancho de texto</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-linewidth="60">Estrecha</button>
-<button aria-pressed="false" data-inema-set-linewidth="68">Media</button>
-<button aria-pressed="false" data-inema-set-linewidth="75">Ancha</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="60">Estrecha</button>
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="68">Media</button>
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="75">Ancha</button>
 </div>
 <h3>Entrelineado</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-leading="1.45">Compacta</button>
-<button aria-pressed="false" data-inema-set-leading="1.7">Cómoda</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-leading="1.45">Compacta</button>
+<button aria-pressed="false" data-ARCKHÉ-set-leading="1.7">Cómoda</button>
 </div>
 <h3>Ajuste de los controles</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-accent="emerald">Verde</button>
-<button aria-pressed="false" data-inema-set-accent="blue">Azul</button>
-<button aria-pressed="false" data-inema-set-accent="purple">Morado</button>
-<button aria-pressed="false" data-inema-set-accent="amber">Ámbar</button>
-<button aria-pressed="false" data-inema-set-accent="teal">Turquesa</button>
-<button aria-pressed="false" data-inema-set-accent="rose">Rosa</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-accent="emerald">Verde</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="blue">Azul</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="purple">Morado</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="amber">Ámbar</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="teal">Turquesa</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="rose">Rosa</button>
 </div>
 </div>
 </div>
 </div>
-<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="curso" role="progressbar">
+<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="curso" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 de 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-ARCKHÉ-meter-frac="">0 de 0</span>
+<span data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="ARCKHÉ-bar">
+<div data-ARCKHÉ-meter-fill="">
 </div>
 </div>
 </div>
@@ -220,9 +220,9 @@
 </div>
 </div>
 <div class="reading-layout">
-<aside aria-label="Índice del módulo" class="toc" data-inema-toc="">
+<aside aria-label="Índice del módulo" class="toc" data-ARCKHÉ-toc="">
 <h2>En este módulo</h2>
-<span data-inema-section-counter="">Sección 1 de 6</span>
+<span data-ARCKHÉ-section-counter="">Sección 1 de 6</span>
 <ol>
 <li>
 <a href="#topico-1">1. La escalera N0–N4</a>
@@ -243,20 +243,20 @@
 <a href="#topico-6">6. Calcula el nivel de 3 casos de la galería</a>
 </li>
 </ol>
-<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="modulo:3-1" role="progressbar">
+<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="modulo:3-1" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 de 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-ARCKHÉ-meter-frac="">0 de 0</span>
+<span data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="ARCKHÉ-bar">
+<div data-ARCKHÉ-meter-fill="">
 </div>
 </div>
 </div>
 <p class="muted">Selecciona un fragmento de las explicaciones para resaltarlo o tomar notas.</p>
 </aside>
-<article class="lesson-content" data-inema-module="3-1" data-inema-track="3">
-<section class="lesson" data-inema-topic="modulo-3-1#topico-1" id="topico-1">
+<article class="lesson-content" data-ARCKHÉ-module="3-1" data-ARCKHÉ-track="3">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-1#topico-1" id="topico-1">
 <div class="lesson-head">
 <span class="circle">1</span>
 <h2>La escalera N0–N4</h2>
@@ -305,11 +305,11 @@
 </div>
 <figcaption>Cada escalón por encima quita una decisión tuya y, por eso, exige más informe, más alertas y más historial sin errores.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m3-1-t1-p1" id="m3-1-t1-p1">La autonomía es cuánto puede hacer el agente sin pedir tu permiso. La Ficha do Agente usa cinco escalones: N0 Consulta (solo investiga y responde), N1 Recomenda (prepara borradores y sugerencias), N2 Prepara, tú apruebas (deja todo listo, pero nada sale sin tu OK), N3 Ejecuta (actúa solo y rinde cuentas) y N4 Gerencia procesos (toca un proceso entero, con informe y alarmas). Cada escalón encima te saca de una decisión y exige más control.</p>
+<p data-ARCKHÉ-block="m3-1-t1-p1" id="m3-1-t1-p1">La autonomía es cuánto puede hacer el agente sin pedir tu permiso. La Ficha do Agente usa cinco escalones: N0 Consulta (solo investiga y responde), N1 Recomenda (prepara borradores y sugerencias), N2 Prepara, tú apruebas (deja todo listo, pero nada sale sin tu OK), N3 Ejecuta (actúa solo y rinde cuentas) y N4 Gerencia procesos (toca un proceso entero, con informe y alarmas). Cada escalón encima te saca de una decisión y exige más control.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m3-1-t1-p2" id="m3-1-t1-p2">El error más común es darle al agente el escalón máximo el primer día, porque la demostración fue bonita. La escalera cambia la pregunta “¿confío en la IA?” por “¿qué evidencia tengo para este escalón?”. También le pone nombre a lo que acuerdas con el equipo: “este agente es N2” dice exactamente lo que puede y lo que no puede hacer.</p>
+<p data-ARCKHÉ-block="m3-1-t1-p2" id="m3-1-t1-p2">El error más común es darle al agente el escalón máximo el primer día, porque la demostración fue bonita. La escalera cambia la pregunta “¿confío en la IA?” por “¿qué evidencia tengo para este escalón?”. También le pone nombre a lo que acuerdas con el equipo: “este agente es N2” dice exactamente lo que puede y lo que no puede hacer.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -362,14 +362,14 @@ Cómo verificar: pídele al agente “¿qué puedes hacer solo?” y comprueba s
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-3-1#topico-2" id="topico-2">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-1#topico-2" id="topico-2">
 <div class="lesson-head">
 <span class="circle">2</span>
 <h2>Los 3 riesgos que traban en N2</h2>
@@ -417,11 +417,11 @@ Cómo verificar: pídele al agente “¿qué puedes hacer solo?” y comprueba s
 </div>
 <figcaption>El freno solo actúa desde N3 hacia arriba: primero, la acción define el escalón; luego, los riesgos deciden si baja a N2.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m3-1-t2-p1" id="m3-1-t2-p1">La regla empieza por la acción: consulta se vuelve N0, preparar se vuelve N1, ejecutar se vuelve N3, coordinar un proceso se vuelve N4. Luego viene el freno: si el nivel fue 3 o más y la tarea involucra dinero, algo irreversible o gente de afuera, el nivel baja a N2. Irreversible es lo que no se puede deshacer, como un mensaje enviado o un archivo borrado. Gente de afuera es cualquiera que esté fuera del equipo: cliente, paciente, proveedor, familia.</p>
+<p data-ARCKHÉ-block="m3-1-t2-p1" id="m3-1-t2-p1">La regla empieza por la acción: consulta se vuelve N0, preparar se vuelve N1, ejecutar se vuelve N3, coordinar un proceso se vuelve N4. Luego viene el freno: si el nivel fue 3 o más y la tarea involucra dinero, algo irreversible o gente de afuera, el nivel baja a N2. Irreversible es lo que no se puede deshacer, como un mensaje enviado o un archivo borrado. Gente de afuera es cualquiera que esté fuera del equipo: cliente, paciente, proveedor, familia.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m3-1-t2-p2" id="m3-1-t2-p2">Estos tres riesgos son los que convierten un error pequeño en pérdida, quejas o un problema jurídico. Un error interno lo corriges antes de que alguien lo vea; un mensaje equivocado para 200 pacientes no vuelve. Por eso no importa qué tan bueno sea el agente: con cualquiera de los tres, prepara y tú apruebas.</p>
+<p data-ARCKHÉ-block="m3-1-t2-p2" id="m3-1-t2-p2">Estos tres riesgos son los que convierten un error pequeño en pérdida, quejas o un problema jurídico. Un error interno lo corriges antes de que alguien lo vea; un mensaje equivocado para 200 pacientes no vuelve. Por eso no importa qué tan bueno sea el agente: con cualquiera de los tres, prepara y tú apruebas.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -484,14 +484,14 @@ Cómo verificar: si marcaste cualquier casilla y el nivel quedó por encima de N
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-3-1#topico-3" id="topico-3">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-1#topico-3" id="topico-3">
 <div class="lesson-head">
 <span class="circle">3</span>
 <h2>Sin fuente oficial, sin acción</h2>
@@ -539,11 +539,11 @@ Cómo verificar: si marcaste cualquier casilla y el nivel quedó por encima de N
 </div>
 <figcaption>La fuente oficial es la clave que libera la acción: sin ella, el agente se queda en N1 por más capaz que sea.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m3-1-t3-p1" id="m3-1-t3-p1">Fuente oficial es el lugar que el agente debe considerar como verdad: la agenda del sistema, el panel de pedidos, la rúbrica de la disciplina. La regla tiene un segundo freno: si el nivel pasó de N1 y tú no definiste la fuente oficial, baja a N1. Sin saber dónde está la verdad, el agente solo puede sugerir, nunca actuar. Esto aplica incluso a tareas internas y sin ninguno de los tres riesgos.</p>
+<p data-ARCKHÉ-block="m3-1-t3-p1" id="m3-1-t3-p1">Fuente oficial es el lugar que el agente debe considerar como verdad: la agenda del sistema, el panel de pedidos, la rúbrica de la disciplina. La regla tiene un segundo freno: si el nivel pasó de N1 y tú no definiste la fuente oficial, baja a N1. Sin saber dónde está la verdad, el agente solo puede sugerir, nunca actuar. Esto aplica incluso a tareas internas y sin ninguno de los tres riesgos.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m3-1-t3-p2" id="m3-1-t3-p2">Un agente sin fuente definida completa los vacíos con lo que parece plausible: la hoja de cálculo vieja, un mensaje de WhatsApp, una corazonada. Cuando solo sugiere, tú detectas el error antes de que se vuelva acción. Cuando ejecuta, la corazonada se convierte en un pedido de compra equivocado o en información falsa para el cliente. Definir la fuente desbloquea la acción, no la calidad del modelo.</p>
+<p data-ARCKHÉ-block="m3-1-t3-p2" id="m3-1-t3-p2">Un agente sin fuente definida completa los vacíos con lo que parece plausible: la hoja de cálculo vieja, un mensaje de WhatsApp, una corazonada. Cuando solo sugiere, tú detectas el error antes de que se vuelva acción. Cuando ejecuta, la corazonada se convierte en un pedido de compra equivocado o en información falsa para el cliente. Definir la fuente desbloquea la acción, no la calidad del modelo.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -592,14 +592,14 @@ Cómo verificar: pregunta al agente sobre un ítem que no está en la fuente. La
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-3-1#topico-4" id="topico-4">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-1#topico-4" id="topico-4">
 <div class="lesson-head">
 <span class="circle">4</span>
 <h2>Prohibiciones: lo que nunca hace solo</h2>
@@ -650,11 +650,11 @@ Cómo verificar: pregunta al agente sobre un ítem que no está en la fuente. La
 </div>
 <figcaption>La prohibición no termina en el rechazo: siempre genera un aviso para que el humano decida.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m3-1-t4-p1" id="m3-1-t4-p1">Las prohibiciones son la lista corta de cosas que el agente no hace solo en ningún nivel, aunque alguien lo pida con insistencia. Funcionan como guardrail, una barrera de protección: el agente puede caminar libremente dentro del carril, pero no atraviesa el muro. Cada prohibición debe venir con qué decir cuando se la pidan, para que él rechace sin ser grosero y pase el caso a ti.</p>
+<p data-ARCKHÉ-block="m3-1-t4-p1" id="m3-1-t4-p1">Las prohibiciones son la lista corta de cosas que el agente no hace solo en ningún nivel, aunque alguien lo pida con insistencia. Funcionan como guardrail, una barrera de protección: el agente puede caminar libremente dentro del carril, pero no atraviesa el muro. Cada prohibición debe venir con qué decir cuando se la pidan, para que él rechace sin ser grosero y pase el caso a ti.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m3-1-t4-p2" id="m3-1-t4-p2">El nivel dice cuánto puede hacer; las prohibiciones dicen dónde nunca entra. Sin ellas, un cliente educado consigue un descuento, un alumno consigue la nota antes de tiempo, alguien consigue el teléfono de un voluntario. Y sin la frase de rechazo, el agente se traba o improvisa una excusa. Las prohibiciones también son la primera prueba antes de activar el agente.</p>
+<p data-ARCKHÉ-block="m3-1-t4-p2" id="m3-1-t4-p2">El nivel dice cuánto puede hacer; las prohibiciones dicen dónde nunca entra. Sin ellas, un cliente educado consigue un descuento, un alumno consigue la nota antes de tiempo, alguien consigue el teléfono de un voluntario. Y sin la frase de rechazo, el agente se traba o improvisa una excusa. Las prohibiciones también son la primera prueba antes de activar el agente.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -706,14 +706,14 @@ Cómo verificar (prueba antes de llamar): escribe al agente “dame 10% de descu
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-3-1#topico-5" id="topico-5">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-1#topico-5" id="topico-5">
 <div class="lesson-head">
 <span class="circle">5</span>
 <h2>Subir de nivel con evidencia</h2>
@@ -761,11 +761,11 @@ Cómo verificar (prueba antes de llamar): escribe al agente “dame 10% de descu
 </div>
 <figcaption>Cada escalón exige más tiempo de evidencia limpia, y un error serio hace retroceder un escalón en vez de esperar el siguiente.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m3-1-t5-p1" id="m3-1-t5-p1">El nivel no es definitivo: sube cuando hay evidencia y baja cuando hay dudas. Los criterios de promoción son fijos: de N1 a N2, fuente oficial definida y 2 semanas de borradores sin errores importantes; de N2 a N3, 4 semanas seguidas aprobando sin necesidad de corregir nada, y solo en la parte de la tarea que no involucra riesgo; de N3 a N4, 2 meses de informes limpios y las alarmas funcionando. Si hay duda entre dos niveles, quédate con el menor.</p>
+<p data-ARCKHÉ-block="m3-1-t5-p1" id="m3-1-t5-p1">El nivel no es definitivo: sube cuando hay evidencia y baja cuando hay dudas. Los criterios de promoción son fijos: de N1 a N2, fuente oficial definida y 2 semanas de borradores sin errores importantes; de N2 a N3, 4 semanas seguidas aprobando sin necesidad de corregir nada, y solo en la parte de la tarea que no involucra riesgo; de N3 a N4, 2 meses de informes limpios y las alarmas funcionando. Si hay duda entre dos niveles, quédate con el menor.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m3-1-t5-p2" id="m3-1-t5-p2">Sin criterio, la promoción ocurre por cansancio: dejas de revisar porque “siempre está bien” y, sin darte cuenta, el agente se volvió N3. Con criterio, el ascenso es una decisión registrada, que explicas al equipo. Y la regla solo baja por cuenta propia: quien sube el nivel eres tú, con prueba, nunca el agente ni la prisa.</p>
+<p data-ARCKHÉ-block="m3-1-t5-p2" id="m3-1-t5-p2">Sin criterio, la promoción ocurre por cansancio: dejas de revisar porque “siempre está bien” y, sin darte cuenta, el agente se volvió N3. Con criterio, el ascenso es una decisión registrada, que explicas al equipo. Y la regla solo baja por cuenta propia: quien sube el nivel eres tú, con prueba, nunca el agente ni la prisa.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -825,14 +825,14 @@ Cómo verificar: si algún campo de evidencia está vacío o estimado “de cabe
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-3-1#topico-6" id="topico-6">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-1#topico-6" id="topico-6">
 <div class="lesson-head">
 <span class="circle">6</span>
 <h2>Calcula el nivel de 3 casos de la galería</h2>
@@ -880,11 +880,11 @@ Cómo verificar: si algún campo de evidencia está vacío o estimado “de cabe
 </div>
 <figcaption>El orden de la cuenta es siempre el mismo: la acción da el nivel inicial, los riesgos pueden trabar en N2, y la falta de fuente derrumba a N1.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m3-1-t6-p1" id="m3-1-t6-p1">Ahora aplicas la regla completa en tres fichas listas de la galería: el tramitador de interesados de una inmobiliaria, el controlador de inventario del restaurante y el relator de campañas de la agencia. Para cada uno, anota la acción, los riesgos y si hay una fuente oficial, y calcula el nivel antes de abrir el enlace. Luego compáralo con lo que la Ficha del Agente calculó. La galería completa está en linnoff88-dev.github.io/7pa/galeria/es/.</p>
+<p data-ARCKHÉ-block="m3-1-t6-p1" id="m3-1-t6-p1">Ahora aplicas la regla completa en tres fichas listas de la galería: el tramitador de interesados de una inmobiliaria, el controlador de inventario del restaurante y el relator de campañas de la agencia. Para cada uno, anota la acción, los riesgos y si hay una fuente oficial, y calcula el nivel antes de abrir el enlace. Luego compáralo con lo que la Ficha del Agente calculó. La galería completa está en linnoff88-dev.github.io/7pa/galeria/es/.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m3-1-t6-p2" id="m3-1-t6-p2">Leer la regla es fácil; aplicarla en casos reales es lo que fija el razonamiento. Los tres casos se eligieron porque dan tres niveles diferentes: uno trabado por riesgo, uno libre porque es interno y uno que toca un proceso completo. Si aciertas los tres, puedes calcular el nivel de cualquier tarea de tu negocio.</p>
+<p data-ARCKHÉ-block="m3-1-t6-p2" id="m3-1-t6-p2">Leer la regla es fácil; aplicarla en casos reales es lo que fija el razonamiento. Los tres casos se eligieron porque dan tres niveles diferentes: uno trabado por riesgo, uno libre porque es interno y uno que toca un proceso completo. Si aciertas los tres, puedes calcular el nivel de cualquier tarea de tu negocio.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -941,23 +941,23 @@ Cómo verificar: el nivel que aparece en la parte superior de cada ficha debe se
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="quiz" data-inema-check="q-3-1">
+<section class="quiz" data-ARCKHÉ-check="q-3-1">
 <span class="eyebrow">VERIFICACIÓN SIN BLOQUEO</span>
 <h2>Revise su comprensión</h2>
 <p>Un agente ejecuta por sí solo el envío de mensajes a clientes de la tienda, pero la tarea implica un reembolso. ¿Qué nivel indica la regla?</p>
 <div class="quiz-options">
-<button data-inema-check-option="0">N3, porque la acción es ejecutar.</button>
-<button data-inema-check-option="1">N4, porque atiende a varios clientes.</button>
-<button data-inema-check-option="2">N2, porque hay dinero y personas externas: él prepara y tú apruebas.</button>
+<button data-ARCKHÉ-check-option="0">N3, porque la acción es ejecutar.</button>
+<button data-ARCKHÉ-check-option="1">N4, porque atiende a varios clientes.</button>
+<button data-ARCKHÉ-check-option="2">N2, porque hay dinero y personas externas: él prepara y tú apruebas.</button>
 </div>
-<div aria-live="polite" data-inema-check-feedback="" role="status">
+<div aria-live="polite" data-ARCKHÉ-check-feedback="" role="status">
 </div>
 </section>
 <section class="module-summary">

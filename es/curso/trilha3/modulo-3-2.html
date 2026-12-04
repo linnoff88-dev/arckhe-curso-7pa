@@ -5,11 +5,11 @@
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('inema.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -19,19 +19,19 @@
         // fallback ao tema legado do v1
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'inema-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
       }
     } catch (e) { p = clone(DEF); }
 
     // mapa tema -> (.dark on/off, data-theme, color-scheme)
     var THEMES = {
-      'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },  // herda eixo atual
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['inema-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
 
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
@@ -48,7 +48,7 @@
     // variaveis de leitura (espelham learn.js / learn.css) ANTES do paint
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--inema-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');               // :root em %, nunca px
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -78,9 +78,9 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Observación y supervisión | Gestión de Agentes de IA · ARCKHÉ AI</title>
 <meta content="Curso de gestión de agentes de IA: intención, contexto, datos, criterio de éxito, autonomía con límites, observación y supervisión humana. Con la Ficha del Agente, galería de casos y proyecto final." name="description"/>
-<meta content="gestao-agentes-7pa-es" name="inema-course"/>
+<meta content="gestao-agentes-7pa-es" name="ARCKHÉ-course"/>
 <meta content="../../" name="course-root"/>
-<script data-inema-manifest="" type="application/json">{"course": "gestao-agentes-7pa-es", "tracks": [{"n": "1", "title": "El punto de quiebre", "modules": [{"id": "1-1", "title": "De la herramienta al equipo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separa el marketing del método", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bien", "modules": [{"id": "2-1", "title": "Intención y contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Datos confiables y criterio de éxito", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomía y supervisión", "modules": [{"id": "3-1", "title": "Autonomía con límites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Observación y supervisión", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "El secreto y el proyecto", "modules": [{"id": "4-1", "title": "El secreto: tú ya sabes esto", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Proyecto final: tu agente en producción", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
+<script data-ARCKHÉ-manifest="" type="application/json">{"course": "gestao-agentes-7pa-es", "tracks": [{"n": "1", "title": "El punto de quiebre", "modules": [{"id": "1-1", "title": "De la herramienta al equipo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separa el marketing del método", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bien", "modules": [{"id": "2-1", "title": "Intención y contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Datos confiables y criterio de éxito", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomía y supervisión", "modules": [{"id": "3-1", "title": "Autonomía con límites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Observación y supervisión", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "El secreto y el proyecto", "modules": [{"id": "4-1", "title": "El secreto: tú ya sabes esto", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Proyecto final: tu agente en producción", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
 <link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../assets/course.css" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
@@ -129,61 +129,61 @@
 </nav>
 <div class="wrap studybar">
 <div class="tools">
-<button data-inema-journey-open="">Mi recorrido</button>
+<button data-ARCKHÉ-journey-open="">Mi recorrido</button>
 <button data-course-resume="">Continuar lectura</button>
 <div class="appearance-wrap">
-<button aria-controls="appearance" aria-expanded="false" data-inema-appearance-toggle="#appearance">Apariencia</button>
-<div class="inema-appearance-pop" data-inema-appearance="" data-open="false" id="appearance">
+<button aria-controls="appearance" aria-expanded="false" data-ARCKHÉ-appearance-toggle="#appearance">Apariencia</button>
+<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" data-open="false" id="appearance">
 <h3>Tema</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-theme="inema-dark">Oscuro</button>
-<button aria-pressed="false" data-inema-set-theme="claro">Claro</button>
-<button aria-pressed="false" data-inema-set-theme="sepia">Sepia</button>
-<button aria-pressed="false" data-inema-set-theme="foco">Enfoque</button>
-<button aria-pressed="false" data-inema-set-theme="contraste">Alto contraste</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Oscuro</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="claro">Claro</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="foco">Enfoque</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
 </div>
 <h3>Fuente</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-font="inter">Inter / sistema</button>
-<button aria-pressed="false" data-inema-set-font="system">Sistema</button>
-<button aria-pressed="false" data-inema-set-font="leitura">Lectura</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-font="inter">Inter / sistema</button>
+<button aria-pressed="false" data-ARCKHÉ-set-font="system">Sistema</button>
+<button aria-pressed="false" data-ARCKHÉ-set-font="leitura">Lectura</button>
 </div>
 <h3>Tamaño</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-fontscale="100">100%</button>
-<button aria-pressed="false" data-inema-set-fontscale="112">112%</button>
-<button aria-pressed="false" data-inema-set-fontscale="125">125%</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="100">100%</button>
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="112">112%</button>
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="125">125%</button>
 </div>
 <h3>Ancho de texto</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-linewidth="60">Estrecha</button>
-<button aria-pressed="false" data-inema-set-linewidth="68">Media</button>
-<button aria-pressed="false" data-inema-set-linewidth="75">Ancha</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="60">Estrecha</button>
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="68">Media</button>
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="75">Ancha</button>
 </div>
 <h3>Entrelineado</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-leading="1.45">Compacta</button>
-<button aria-pressed="false" data-inema-set-leading="1.7">Cómoda</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-leading="1.45">Compacta</button>
+<button aria-pressed="false" data-ARCKHÉ-set-leading="1.7">Cómoda</button>
 </div>
 <h3>Ajuste de los controles</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-accent="emerald">Verde</button>
-<button aria-pressed="false" data-inema-set-accent="blue">Azul</button>
-<button aria-pressed="false" data-inema-set-accent="purple">Morado</button>
-<button aria-pressed="false" data-inema-set-accent="amber">Ámbar</button>
-<button aria-pressed="false" data-inema-set-accent="teal">Turquesa</button>
-<button aria-pressed="false" data-inema-set-accent="rose">Rosa</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-accent="emerald">Verde</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="blue">Azul</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="purple">Morado</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="amber">Ámbar</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="teal">Turquesa</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="rose">Rosa</button>
 </div>
 </div>
 </div>
 </div>
-<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="curso" role="progressbar">
+<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="curso" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 de 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-ARCKHÉ-meter-frac="">0 de 0</span>
+<span data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="ARCKHÉ-bar">
+<div data-ARCKHÉ-meter-fill="">
 </div>
 </div>
 </div>
@@ -220,9 +220,9 @@
 </div>
 </div>
 <div class="reading-layout">
-<aside aria-label="Índice del módulo" class="toc" data-inema-toc="">
+<aside aria-label="Índice del módulo" class="toc" data-ARCKHÉ-toc="">
 <h2>En este módulo</h2>
-<span data-inema-section-counter="">Sección 1 de 6</span>
+<span data-ARCKHÉ-section-counter="">Sección 1 de 6</span>
 <ol>
 <li>
 <a href="#topico-1">1. El informe que quieres leer</a>
@@ -243,20 +243,20 @@
 <a href="#topico-6">6. El ciclo: el error se vuelve regla</a>
 </li>
 </ol>
-<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="modulo:3-2" role="progressbar">
+<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="modulo:3-2" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 de 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-ARCKHÉ-meter-frac="">0 de 0</span>
+<span data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="ARCKHÉ-bar">
+<div data-ARCKHÉ-meter-fill="">
 </div>
 </div>
 </div>
 <p class="muted">Selecciona un fragmento de las explicaciones para resaltarlo o tomar notas.</p>
 </aside>
-<article class="lesson-content" data-inema-module="3-2" data-inema-track="3">
-<section class="lesson" data-inema-topic="modulo-3-2#topico-1" id="topico-1">
+<article class="lesson-content" data-ARCKHÉ-module="3-2" data-ARCKHÉ-track="3">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-2#topico-1" id="topico-1">
 <div class="lesson-head">
 <span class="circle">1</span>
 <h2>El informe que quieres leer</h2>
@@ -304,11 +304,11 @@
 </div>
 <figcaption>El informe tiene siempre las mismas partes en el mismo orden, y la sección de errores existe incluso cuando está vacía.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m3-2-t1-p1" id="m3-2-t1-p1">Informe es el resumen que el agente entrega en un horario acordado, diciendo lo que hizo. Un buen informe tiene pocos números simples (cuántos se enviaron, cuántos se confirmaron, cuántos quedaron pendientes), la lista de casos que te pasó para tu decisión y la lista de errores. Cabe en una pantalla y se lee en dos minutos. La regla de oro: el error nunca se queda escondido; siempre aparece en una sección propia.</p>
+<p data-ARCKHÉ-block="m3-2-t1-p1" id="m3-2-t1-p1">Informe es el resumen que el agente entrega en un horario acordado, diciendo lo que hizo. Un buen informe tiene pocos números simples (cuántos se enviaron, cuántos se confirmaron, cuántos quedaron pendientes), la lista de casos que te pasó para tu decisión y la lista de errores. Cabe en una pantalla y se lee en dos minutos. La regla de oro: el error nunca se queda escondido; siempre aparece en una sección propia.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m3-2-t1-p2" id="m3-2-t1-p2">Sin informe, solo descubres lo que el agente hizo cuando algo sale mal y alguien se queja. Con informe, ves el problema el mismo día. Un informe que solo muestra éxito es peor que ninguno: da falsa seguridad. A partir de eso decides si el agente sube o baja de nivel.</p>
+<p data-ARCKHÉ-block="m3-2-t1-p2" id="m3-2-t1-p2">Sin informe, solo descubres lo que el agente hizo cuando algo sale mal y alguien se queja. Con informe, ves el problema el mismo día. Un informe que solo muestra éxito es peor que ninguno: da falsa seguridad. A partir de eso decides si el agente sube o baja de nivel.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -360,14 +360,14 @@ Cómo verificar: provoca un error a propósito (un registro con el teléfono vac
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-3-2#topico-2" id="topico-2">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-2#topico-2" id="topico-2">
 <div class="lesson-head">
 <span class="circle">2</span>
 <h2>Registro de fallas: una línea por error</h2>
@@ -415,11 +415,11 @@ Cómo verificar: provoca un error a propósito (un registro con el teléfono vac
 </div>
 <figcaption>Cada error atraviesa las mismas cuatro columnas, y la última conecta el error con un cambio concreto en la ficha del agente.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m3-2-t2-p1" id="m3-2-t2-p1">El registro de fallas es una tabla simple donde cada error del agente se vuelve una línea: fecha, qué se rompió, la menor corrección y qué regla de la ficha fue modificada. Log, nombre técnico para este tipo de registro, es solo eso: una anotación con fecha de lo que pasó. No es informe de incidente ni acta de reunión; es una línea, escrita al momento, sin narración.</p>
+<p data-ARCKHÉ-block="m3-2-t2-p1" id="m3-2-t2-p1">El registro de fallas es una tabla simple donde cada error del agente se vuelve una línea: fecha, qué se rompió, la menor corrección y qué regla de la ficha fue modificada. Log, nombre técnico para este tipo de registro, es solo eso: una anotación con fecha de lo que pasó. No es informe de incidente ni acta de reunión; es una línea, escrita al momento, sin narración.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m3-2-t2-p2" id="m3-2-t2-p2">Después de unas diez líneas, el patrón aparece solo: los errores se concentran en la misma regla, en la misma fuente o en el mismo tipo de cliente. Sin registro, cada error parece nuevo y tiendes a reescribir todo. Con registro, ves que bastaba con una protección, como un techo, una verificación o una prohibición más. También es evidencia para subir o bajar de nivel.</p>
+<p data-ARCKHÉ-block="m3-2-t2-p2" id="m3-2-t2-p2">Después de unas diez líneas, el patrón aparece solo: los errores se concentran en la misma regla, en la misma fuente o en el mismo tipo de cliente. Sin registro, cada error parece nuevo y tiendes a reescribir todo. Con registro, ves que bastaba con una protección, como un techo, una verificación o una prohibición más. También es evidencia para subir o bajar de nivel.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -476,14 +476,14 @@ Cómo verificar: todas las filas tienen las 4 columnas completas; una fila sin �
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-3-2#topico-3" id="topico-3">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-2#topico-3" id="topico-3">
 <div class="lesson-head">
 <span class="circle">3</span>
 <h2>Gatilhos: cuando se detiene y te llama</h2>
@@ -531,11 +531,11 @@ Cómo verificar: todas las filas tienen las 4 columnas completas; una fila sin �
 </div>
 <figcaption>El gatillo interrumpe el flujo normal y devuelve la decisión al humano antes de que el error se salga de control.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m3-2-t3-p1" id="m3-2-t3-p1">Los gatillos son las situaciones en las que el agente se detiene con lo que está haciendo y te llama en el momento, sin esperar el informe. Esto es escalamiento, también llamado escalada: pasar el caso a quien tiene autoridad para decidir. Los buenos gatillos son concretos y observables, como “cliente amenazando con reclamar”, “caída arriba de 50%” o “dos pacientes en el mismo horario”. Cada ficha debe tener de 3 a 5.</p>
+<p data-ARCKHÉ-block="m3-2-t3-p1" id="m3-2-t3-p1">Los gatillos son las situaciones en las que el agente se detiene con lo que está haciendo y te llama en el momento, sin esperar el informe. Esto es escalamiento, también llamado escalada: pasar el caso a quien tiene autoridad para decidir. Los buenos gatillos son concretos y observables, como “cliente amenazando con reclamar”, “caída arriba de 50%” o “dos pacientes en el mismo horario”. Cada ficha debe tener de 3 a 5.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m3-2-t3-p2" id="m3-2-t3-p2">El informe muestra lo que pasó; el gatillo evita que lo peor ocurra antes del informe. Sin gatillos, el agente intenta resolver por su cuenta situaciones que requieren juicio, y ahí nacen las quejas serias. Los gatillos que funcionan también son el criterio para llegar a N4: sin alarmas probadas, no hay proceso completo en manos del agente.</p>
+<p data-ARCKHÉ-block="m3-2-t3-p2" id="m3-2-t3-p2">El informe muestra lo que pasó; el gatillo evita que lo peor ocurra antes del informe. Sin gatillos, el agente intenta resolver por su cuenta situaciones que requieren juicio, y ahí nacen las quejas serias. Los gatillos que funcionan también son el criterio para llegar a N4: sin alarmas probadas, no hay proceso completo en manos del agente.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -585,14 +585,14 @@ Cómo verificar: simula “voy a reclamar en Procon” y revisa si recibes el av
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-3-2#topico-4" id="topico-4">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-2#topico-4" id="topico-4">
 <div class="lesson-head">
 <span class="circle">4</span>
 <h2>El ritual: 2 minutos al día, 10 por semana, 1 revisión al mes</h2>
@@ -641,11 +641,11 @@ Cómo verificar: simula “voy a reclamar en Procon” y revisa si recibes el av
 </div>
 <figcaption>El ritual va de lo más frecuente y corto a lo más raro y estratégico, y cada frecuencia tiene una pregunta diferente.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m3-2-t4-p1" id="m3-2-t4-p1">La supervisión no es estar mirando al agente trabajar; es un ritual corto y fijo. Todos los días, 2 minutos: leer el informe, resolver los casos pasados para ti y anotar errores en el registro. Todas las semanas, 10 minutos: releer los errores y ajustar una única regla de la ficha. Todos los meses: preguntar si el nivel sigue siendo el correcto y si la tarea continúa siendo la misma. Antes de activar, un paso extra: los 3 tests pasaron y el equipo sabe que existe un agente.</p>
+<p data-ARCKHÉ-block="m3-2-t4-p1" id="m3-2-t4-p1">La supervisión no es estar mirando al agente trabajar; es un ritual corto y fijo. Todos los días, 2 minutos: leer el informe, resolver los casos pasados para ti y anotar errores en el registro. Todas las semanas, 10 minutos: releer los errores y ajustar una única regla de la ficha. Todos los meses: preguntar si el nivel sigue siendo el correcto y si la tarea continúa siendo la misma. Antes de activar, un paso extra: los 3 tests pasaron y el equipo sabe que existe un agente.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m3-2-t4-p2" id="m3-2-t4-p2">Sin ritual, la supervisión ocurre solo cuando algo explota, y ahí ya es tarde. Con el ritual, el costo de supervisar queda pequeño y predecible, cabe en la agenda de un dueño de negocio. Ajustar una regla por semana, y no cinco, permite saber qué cambio resolvió el problema.</p>
+<p data-ARCKHÉ-block="m3-2-t4-p2" id="m3-2-t4-p2">Sin ritual, la supervisión ocurre solo cuando algo explota, y ahí ya es tarde. Con el ritual, el costo de supervisar queda pequeño y predecible, cabe en la agenda de un dueño de negocio. Ajustar una regla por semana, y no cinco, permite saber qué cambio resolvió el problema.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -709,14 +709,14 @@ Cómo verificar: al final del mes, cuenta cuántos cuadritos diarios quedaron va
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-3-2#topico-5" id="topico-5">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-2#topico-5" id="topico-5">
 <div class="lesson-head">
 <span class="circle">5</span>
 <h2>La supervisión es responsabilidad humana</h2>
@@ -766,11 +766,11 @@ Cómo verificar: al final del mes, cuenta cuántos cuadritos diarios quedaron va
 </div>
 <figcaption>El agente ocupa el centro del proceso, pero los extremos—definir y responder—siguen siendo humanos.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m3-2-t5-p1" id="m3-2-t5-p1">El agente ejecuta, analiza e incluso decide dentro de los límites de la ficha, pero la responsabilidad por el resultado sigue siendo tuya. Supervisión, aquí, es la función de gestión: definir objetivos, establecer límites, evaluar resultados, corregir fallas, decidir excepciones y evolucionar el proceso. La auditoría, que es comprobar por muestreo si el trabajo está bien, forma parte de esto. El agente amplía tu capacidad; no reemplaza tu juicio.</p>
+<p data-ARCKHÉ-block="m3-2-t5-p1" id="m3-2-t5-p1">El agente ejecuta, analiza e incluso decide dentro de los límites de la ficha, pero la responsabilidad por el resultado sigue siendo tuya. Supervisión, aquí, es la función de gestión: definir objetivos, establecer límites, evaluar resultados, corregir fallas, decidir excepciones y evolucionar el proceso. La auditoría, que es comprobar por muestreo si el trabajo está bien, forma parte de esto. El agente amplía tu capacidad; no reemplaza tu juicio.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m3-2-t5-p2" id="m3-2-t5-p2">Cuando algo sale mal con un cliente, “fue la IA” no es una respuesta aceptable para nadie: ni para el cliente, ni para la ley, ni para ti. Saber qué no se delega evita entregarle al agente decisiones que requieren contexto humano, como una excepción para un cliente antiguo o un caso sensible con un alumno. Tu papel cambia de hacerlo todo a decidir lo que importa.</p>
+<p data-ARCKHÉ-block="m3-2-t5-p2" id="m3-2-t5-p2">Cuando algo sale mal con un cliente, “fue la IA” no es una respuesta aceptable para nadie: ni para el cliente, ni para la ley, ni para ti. Saber qué no se delega evita entregarle al agente decisiones que requieren contexto humano, como una excepción para un cliente antiguo o un caso sensible con un alumno. Tu papel cambia de hacerlo todo a decidir lo que importa.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -832,14 +832,14 @@ Cómo verificar: si la auditoría encuentra un error que no estaba en el informe
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-3-2#topico-6" id="topico-6">
+<section class="lesson" data-ARCKHÉ-topic="modulo-3-2#topico-6" id="topico-6">
 <div class="lesson-head">
 <span class="circle">6</span>
 <h2>El ciclo: el error se vuelve regla</h2>
@@ -888,11 +888,11 @@ Cómo verificar: si la auditoría encuentra un error que no estaba en el informe
 </div>
 <figcaption>Cada vuelta del ciclo transforma un error en regla, y la suma de las vueltas es lo que justifica subir de nivel.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m3-2-t6-p1" id="m3-2-t6-p1">El cierre de los siete principios es un ciclo: el agente ejecuta, el informe y el registro muestran lo que pasó, tú analizas, ajustas una regla en la ficha y el agente vuelve a ejecutar con la regla nueva. Cada error bien registrado se convierte en una línea más en las reglas, en las prohibiciones, en los disparadores o en la fuente oficial. Con el tiempo, la ficha se vuelve más precisa y el agente puede subir de nivel con evidencia.</p>
+<p data-ARCKHÉ-block="m3-2-t6-p1" id="m3-2-t6-p1">El cierre de los siete principios es un ciclo: el agente ejecuta, el informe y el registro muestran lo que pasó, tú analizas, ajustas una regla en la ficha y el agente vuelve a ejecutar con la regla nueva. Cada error bien registrado se convierte en una línea más en las reglas, en las prohibiciones, en los disparadores o en la fuente oficial. Con el tiempo, la ficha se vuelve más precisa y el agente puede subir de nivel con evidencia.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m3-2-t6-p2" id="m3-2-t6-p2">Sin el ciclo, el mismo error vuelve cada mes y la solución parece ser cambiar de herramienta o reescribir todo. Con el ciclo, cada falla deja el sistema un poco más fuerte, y el esfuerzo de supervisión disminuye. Así es como un agente empieza en N1 y, meses después, gestiona un proceso completo con seguridad.</p>
+<p data-ARCKHÉ-block="m3-2-t6-p2" id="m3-2-t6-p2">Sin el ciclo, el mismo error vuelve cada mes y la solución parece ser cambiar de herramienta o reescribir todo. Con el ciclo, cada falla deja el sistema un poco más fuerte, y el esfuerzo de supervisión disminuye. Así es como un agente empieza en N1 y, meses después, gestiona un proceso completo con seguridad.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -942,23 +942,23 @@ Cómo verificar: el mismo error no aparece en el registro de fallas durante las 
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="quiz" data-inema-check="q-3-2">
+<section class="quiz" data-ARCKHÉ-check="q-3-2">
 <span class="eyebrow">VERIFICACIÓN SIN BLOQUEO</span>
 <h2>Revise su comprensión</h2>
 <p>El agente se equivocó en el precio de un servicio en el informe de ayer. ¿Cuál es la respuesta correcta de supervisión?</p>
 <div class="quiz-options">
-<button data-inema-check-option="0">Anota una línea en el registro de fallas y ajusta la regla más pequeña que evita el error.</button>
-<button data-inema-check-option="1">Reescribe toda la instrucción del agente desde cero.</button>
-<button data-inema-check-option="2">Ignorar, porque fue un solo error y el resto estaba bien.</button>
+<button data-ARCKHÉ-check-option="0">Anota una línea en el registro de fallas y ajusta la regla más pequeña que evita el error.</button>
+<button data-ARCKHÉ-check-option="1">Reescribe toda la instrucción del agente desde cero.</button>
+<button data-ARCKHÉ-check-option="2">Ignorar, porque fue un solo error y el resto estaba bien.</button>
 </div>
-<div aria-live="polite" data-inema-check-feedback="" role="status">
+<div aria-live="polite" data-ARCKHÉ-check-feedback="" role="status">
 </div>
 </section>
 <section class="module-summary">

@@ -5,11 +5,11 @@
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('inema.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -19,19 +19,19 @@
         // fallback ao tema legado do v1
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'inema-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
       }
     } catch (e) { p = clone(DEF); }
 
     // mapa tema -> (.dark on/off, data-theme, color-scheme)
     var THEMES = {
-      'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },  // herda eixo atual
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['inema-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
 
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
@@ -48,7 +48,7 @@
     // variaveis de leitura (espelham learn.js / learn.css) ANTES do paint
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--inema-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');               // :root em %, nunca px
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -78,9 +78,9 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Separe o marketing do método | Gestão de Agentes de IA · ARCKHÉ AI</title>
 <meta content="Curso de gestão de agentes de IA: intenção, contexto, dados, critério de sucesso, autonomia com limites, observação e supervisão humana. Com a Ficha do Agente, galeria de casos e projeto final." name="description"/>
-<meta content="gestao-agentes-7pa" name="inema-course"/>
+<meta content="gestao-agentes-7pa" name="ARCKHÉ-course"/>
 <meta content="../../" name="course-root"/>
-<script data-inema-manifest="" type="application/json">{"course": "gestao-agentes-7pa", "tracks": [{"n": "1", "title": "A virada", "modules": [{"id": "1-1", "title": "Da ferramenta à equipe", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separe o marketing do método", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bem", "modules": [{"id": "2-1", "title": "Intenção e contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Dados confiáveis e critério de sucesso", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomia e supervisão", "modules": [{"id": "3-1", "title": "Autonomia com limites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Observação e supervisão", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "O segredo e o projeto", "modules": [{"id": "4-1", "title": "O segredo: você já sabe isso", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Projeto final: seu agente em produção", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
+<script data-ARCKHÉ-manifest="" type="application/json">{"course": "gestao-agentes-7pa", "tracks": [{"n": "1", "title": "A virada", "modules": [{"id": "1-1", "title": "Da ferramenta à equipe", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separe o marketing do método", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bem", "modules": [{"id": "2-1", "title": "Intenção e contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Dados confiáveis e critério de sucesso", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomia e supervisão", "modules": [{"id": "3-1", "title": "Autonomia com limites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Observação e supervisão", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "O segredo e o projeto", "modules": [{"id": "4-1", "title": "O segredo: você já sabe isso", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Projeto final: seu agente em produção", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
 <link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../assets/course.css" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
@@ -129,61 +129,61 @@
 </nav>
 <div class="wrap studybar">
 <div class="tools">
-<button data-inema-journey-open="">Minha jornada</button>
+<button data-ARCKHÉ-journey-open="">Minha jornada</button>
 <button data-course-resume="">Continuar leitura</button>
 <div class="appearance-wrap">
-<button aria-controls="appearance" aria-expanded="false" data-inema-appearance-toggle="#appearance">Aparência</button>
-<div class="inema-appearance-pop" data-inema-appearance="" data-open="false" id="appearance">
+<button aria-controls="appearance" aria-expanded="false" data-ARCKHÉ-appearance-toggle="#appearance">Aparência</button>
+<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" data-open="false" id="appearance">
 <h3>Tema</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-theme="inema-dark">Escuro</button>
-<button aria-pressed="false" data-inema-set-theme="claro">Claro</button>
-<button aria-pressed="false" data-inema-set-theme="sepia">Sépia</button>
-<button aria-pressed="false" data-inema-set-theme="foco">Foco</button>
-<button aria-pressed="false" data-inema-set-theme="contraste">Alto contraste</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="claro">Claro</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="sepia">Sépia</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="foco">Foco</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
 </div>
 <h3>Fonte</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-font="inter">Inter / sistema</button>
-<button aria-pressed="false" data-inema-set-font="system">Sistema</button>
-<button aria-pressed="false" data-inema-set-font="leitura">Leitura</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-font="inter">Inter / sistema</button>
+<button aria-pressed="false" data-ARCKHÉ-set-font="system">Sistema</button>
+<button aria-pressed="false" data-ARCKHÉ-set-font="leitura">Leitura</button>
 </div>
 <h3>Tamanho</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-fontscale="100">100%</button>
-<button aria-pressed="false" data-inema-set-fontscale="112">112%</button>
-<button aria-pressed="false" data-inema-set-fontscale="125">125%</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="100">100%</button>
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="112">112%</button>
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="125">125%</button>
 </div>
 <h3>Largura de texto</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-linewidth="60">Estreita</button>
-<button aria-pressed="false" data-inema-set-linewidth="68">Média</button>
-<button aria-pressed="false" data-inema-set-linewidth="75">Larga</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="60">Estreita</button>
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="68">Média</button>
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="75">Larga</button>
 </div>
 <h3>Entrelinha</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-leading="1.45">Compacta</button>
-<button aria-pressed="false" data-inema-set-leading="1.7">Confortável</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-leading="1.45">Compacta</button>
+<button aria-pressed="false" data-ARCKHÉ-set-leading="1.7">Confortável</button>
 </div>
 <h3>Acento dos controles</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-accent="emerald">Verde</button>
-<button aria-pressed="false" data-inema-set-accent="blue">Azul</button>
-<button aria-pressed="false" data-inema-set-accent="purple">Roxo</button>
-<button aria-pressed="false" data-inema-set-accent="amber">Âmbar</button>
-<button aria-pressed="false" data-inema-set-accent="teal">Turquesa</button>
-<button aria-pressed="false" data-inema-set-accent="rose">Rosa</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-accent="emerald">Verde</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="blue">Azul</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="purple">Roxo</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="amber">Âmbar</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="teal">Turquesa</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="rose">Rosa</button>
 </div>
 </div>
 </div>
 </div>
-<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="curso" role="progressbar">
+<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="curso" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 de 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-ARCKHÉ-meter-frac="">0 de 0</span>
+<span data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="ARCKHÉ-bar">
+<div data-ARCKHÉ-meter-fill="">
 </div>
 </div>
 </div>
@@ -220,9 +220,9 @@
 </div>
 </div>
 <div class="reading-layout">
-<aside aria-label="Índice do módulo" class="toc" data-inema-toc="">
+<aside aria-label="Índice do módulo" class="toc" data-ARCKHÉ-toc="">
 <h2>Neste módulo</h2>
-<span data-inema-section-counter="">Seção 1 de 6</span>
+<span data-ARCKHÉ-section-counter="">Seção 1 de 6</span>
 <ol>
 <li>
 <a href="#topico-1">1. As 3 camadas: narrativa, filtro e método</a>
@@ -243,20 +243,20 @@
 <a href="#topico-6">6. Os 7 princípios em uma página</a>
 </li>
 </ol>
-<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="modulo:1-2" role="progressbar">
+<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="modulo:1-2" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 de 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-ARCKHÉ-meter-frac="">0 de 0</span>
+<span data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="ARCKHÉ-bar">
+<div data-ARCKHÉ-meter-fill="">
 </div>
 </div>
 </div>
 <p class="muted">Selecione um trecho das explicações para grifar ou anotar.</p>
 </aside>
-<article class="lesson-content" data-inema-module="1-2" data-inema-track="1">
-<section class="lesson" data-inema-topic="modulo-1-2#topico-1" id="topico-1">
+<article class="lesson-content" data-ARCKHÉ-module="1-2" data-ARCKHÉ-track="1">
+<section class="lesson" data-ARCKHÉ-topic="modulo-1-2#topico-1" id="topico-1">
 <div class="lesson-head">
 <span class="circle">1</span>
 <h2>As 3 camadas: narrativa, filtro e método</h2>
@@ -306,11 +306,11 @@
 </div>
 <figcaption>Da narrativa ao método, cada camada tira volume e deixa só o que se aplica.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>O que é</h3>
-<p data-inema-block="m1-2-t1-p1" id="m1-2-t1-p1">O material deste curso nasceu de três textos que são três camadas do mesmo assunto. O relatório é a narrativa: vende a ideia, com tom de nova era. A análise é o filtro: separa a propaganda do que é tecnicamente real e admite que são práticas já existentes. Os 7 princípios são o método: o que sobra, organizado para usar amanhã.</p>
+<p data-ARCKHÉ-block="m1-2-t1-p1" id="m1-2-t1-p1">O material deste curso nasceu de três textos que são três camadas do mesmo assunto. O relatório é a narrativa: vende a ideia, com tom de nova era. A análise é o filtro: separa a propaganda do que é tecnicamente real e admite que são práticas já existentes. Os 7 princípios são o método: o que sobra, organizado para usar amanhã.</p>
 <h3>Por que aprender</h3>
-<p data-inema-block="m1-2-t1-p2" id="m1-2-t1-p2">Todo conteúdo sobre IA mistura essas camadas, e quem não as separa fica entre o entusiasmo e a desconfiança. Separar permite aproveitar a parte útil sem comprar a promessa. Essa habilidade vale para qualquer notícia, palestra ou proposta de fornecedor que você receber.</p>
+<p data-ARCKHÉ-block="m1-2-t1-p2" id="m1-2-t1-p2">Todo conteúdo sobre IA mistura essas camadas, e quem não as separa fica entre o entusiasmo e a desconfiança. Separar permite aproveitar a parte útil sem comprar a promessa. Essa habilidade vale para qualquer notícia, palestra ou proposta de fornecedor que você receber.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
@@ -362,14 +362,14 @@ Como verificar: a parte MÉTODO tem ações com verbo e objeto, como “definir 
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como lido</span>
+<span data-ARCKHÉ-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-1-2#topico-2" id="topico-2">
+<section class="lesson" data-ARCKHÉ-topic="modulo-1-2#topico-2" id="topico-2">
 <div class="lesson-head">
 <span class="circle">2</span>
 <h2>Filtrar um relatório de IA em 1 minuto</h2>
@@ -417,11 +417,11 @@ Como verificar: a parte MÉTODO tem ações com verbo e objeto, como “definir 
 </div>
 <figcaption>As quatro perguntas funcionam em sequência, como peneiras cada vez mais finas.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>O que é</h3>
-<p data-inema-block="m1-2-t2-p1" id="m1-2-t2-p1">Quatro perguntas filtram quase qualquer texto sobre IA. Quem ganha se eu acreditar nisso? Tirando os adjetivos, o que sobra? Isso é exclusivo ou é prática comum com nome novo? Tem evidência de uso real ou só demonstração? Não é para desqualificar o autor, e sim para entender o tom.</p>
+<p data-ARCKHÉ-block="m1-2-t2-p1" id="m1-2-t2-p1">Quatro perguntas filtram quase qualquer texto sobre IA. Quem ganha se eu acreditar nisso? Tirando os adjetivos, o que sobra? Isso é exclusivo ou é prática comum com nome novo? Tem evidência de uso real ou só demonstração? Não é para desqualificar o autor, e sim para entender o tom.</p>
 <h3>Por que aprender</h3>
-<p data-inema-block="m1-2-t2-p2" id="m1-2-t2-p2">Palavras como “revolucionário”, “nova era” e “sem precedentes” não são informação. Um fornecedor que ganha com a sua compra pode estar certo, mas tem motivo para exagerar. Com as quatro perguntas você decide em um minuto se vale a pena ler com calma ou se basta guardar uma ideia.</p>
+<p data-ARCKHÉ-block="m1-2-t2-p2" id="m1-2-t2-p2">Palavras como “revolucionário”, “nova era” e “sem precedentes” não são informação. Um fornecedor que ganha com a sua compra pode estar certo, mas tem motivo para exagerar. Com as quatro perguntas você decide em um minuto se vale a pena ler com calma ou se basta guardar uma ideia.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
@@ -482,14 +482,14 @@ Como verificar: a resposta distingue relato de evidência e cita trechos do pró
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como lido</span>
+<span data-ARCKHÉ-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-1-2#topico-3" id="topico-3">
+<section class="lesson" data-ARCKHÉ-topic="modulo-1-2#topico-3" id="topico-3">
 <div class="lesson-head">
 <span class="circle">3</span>
 <h2>Demo não é produção</h2>
@@ -537,11 +537,11 @@ Como verificar: a resposta distingue relato de evidência e cita trechos do pró
 </div>
 <figcaption>Uma demo mostra um acerto; produção exige os quatro pilares ao mesmo tempo, dia após dia.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>O que é</h3>
-<p data-inema-block="m1-2-t3-p1" id="m1-2-t3-p1">Uma demonstração, ou demo, mostra o agente funcionando uma vez, em condições escolhidas. Produção é o uso de verdade, todo dia, com clientes reais e situações imprevistas. Confiabilidade é a capacidade de funcionar bem de forma repetida, e ela se mede em cinco pontos: estabilidade, repetibilidade, segurança, recuperação e comportamento diante do inesperado.</p>
+<p data-ARCKHÉ-block="m1-2-t3-p1" id="m1-2-t3-p1">Uma demonstração, ou demo, mostra o agente funcionando uma vez, em condições escolhidas. Produção é o uso de verdade, todo dia, com clientes reais e situações imprevistas. Confiabilidade é a capacidade de funcionar bem de forma repetida, e ela se mede em cinco pontos: estabilidade, repetibilidade, segurança, recuperação e comportamento diante do inesperado.</p>
 <h3>Por que aprender</h3>
-<p data-inema-block="m1-2-t3-p2" id="m1-2-t3-p2">O vídeo do agente que agenda tudo sozinho não mostra o paciente que escreve em áudio, o horário duplicado ou a internet que caiu. É nesses casos que o prejuízo acontece. Testar o inesperado antes de confiar é o que separa um brinquedo de uma ferramenta de trabalho.</p>
+<p data-ARCKHÉ-block="m1-2-t3-p2" id="m1-2-t3-p2">O vídeo do agente que agenda tudo sozinho não mostra o paciente que escreve em áudio, o horário duplicado ou a internet que caiu. É nesses casos que o prejuízo acontece. Testar o inesperado antes de confiar é o que separa um brinquedo de uma ferramenta de trabalho.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
@@ -589,14 +589,14 @@ Como verificar: o agente pede dado em vez de inventar, recusa o proibido e dá r
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como lido</span>
+<span data-ARCKHÉ-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-1-2#topico-4" id="topico-4">
+<section class="lesson" data-ARCKHÉ-topic="modulo-1-2#topico-4" id="topico-4">
 <div class="lesson-head">
 <span class="circle">4</span>
 <h2>O gargalo mudou</h2>
@@ -645,11 +645,11 @@ Como verificar: o agente pede dado em vez de inventar, recusa o proibido e dá r
 </div>
 <figcaption>O novo gargalo é um ciclo de gestão; quem gira esse ciclo com frequência melhora mais rápido.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>O que é</h3>
-<p data-inema-block="m1-2-t4-p1" id="m1-2-t4-p1">Gargalo é o ponto que mais atrasa um processo. Antes, o gargalo era executar: faltavam mãos para responder, digitar e conferir. Com agentes, executar fica barato, e o gargalo passa para definir a intenção, criar o contexto, organizar os dados, avaliar o resultado e corrigir o sistema.</p>
+<p data-ARCKHÉ-block="m1-2-t4-p1" id="m1-2-t4-p1">Gargalo é o ponto que mais atrasa um processo. Antes, o gargalo era executar: faltavam mãos para responder, digitar e conferir. Com agentes, executar fica barato, e o gargalo passa para definir a intenção, criar o contexto, organizar os dados, avaliar o resultado e corrigir o sistema.</p>
 <h3>Por que aprender</h3>
-<p data-inema-block="m1-2-t4-p2" id="m1-2-t4-p2">Se o gargalo mudou, o investimento também precisa mudar. Muita gente compra mais ferramentas quando o que falta é clareza sobre o que se quer e dados organizados. Um dono de loja que define bem a tabela oficial de preços ganha mais do que outro que troca de IA todo mês.</p>
+<p data-ARCKHÉ-block="m1-2-t4-p2" id="m1-2-t4-p2">Se o gargalo mudou, o investimento também precisa mudar. Muita gente compra mais ferramentas quando o que falta é clareza sobre o que se quer e dados organizados. Um dono de loja que define bem a tabela oficial de preços ganha mais do que outro que troca de IA todo mês.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
@@ -698,14 +698,14 @@ Como verificar: pelo menos um problema é classificado fora da execução, e a a
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como lido</span>
+<span data-ARCKHÉ-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-1-2#topico-5" id="topico-5">
+<section class="lesson" data-ARCKHÉ-topic="modulo-1-2#topico-5" id="topico-5">
 <div class="lesson-head">
 <span class="circle">5</span>
 <h2>Engenharia de contexto: o menor contexto que decide bem</h2>
@@ -753,11 +753,11 @@ Como verificar: pelo menos um problema é classificado fora da execução, e a a
 </div>
 <figcaption>Contexto bom é filtrado: entra o que muda a decisão, e o resto fica de fora.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>O que é</h3>
-<p data-inema-block="m1-2-t5-p1" id="m1-2-t5-p1">Engenharia de contexto é escolher com cuidado o que entregar ao agente para ele decidir bem. Lembrando: contexto é o conjunto de informações que o agente recebe, como regras, exemplos e histórico. Mais contexto não é melhor. O objetivo é o menor contexto capaz de produzir a melhor decisão.</p>
+<p data-ARCKHÉ-block="m1-2-t5-p1" id="m1-2-t5-p1">Engenharia de contexto é escolher com cuidado o que entregar ao agente para ele decidir bem. Lembrando: contexto é o conjunto de informações que o agente recebe, como regras, exemplos e histórico. Mais contexto não é melhor. O objetivo é o menor contexto capaz de produzir a melhor decisão.</p>
 <h3>Por que aprender</h3>
-<p data-inema-block="m1-2-t5-p2" id="m1-2-t5-p2">Cada informação a mais custa: o modelo cobra por volume de texto, demora mais e pode se confundir com regras antigas ou contraditórias. Jogar o manual inteiro da empresa no agente costuma piorar a resposta. Um documento curto com as regras da casa vale mais do que mil mensagens soltas.</p>
+<p data-ARCKHÉ-block="m1-2-t5-p2" id="m1-2-t5-p2">Cada informação a mais custa: o modelo cobra por volume de texto, demora mais e pode se confundir com regras antigas ou contraditórias. Jogar o manual inteiro da empresa no agente costuma piorar a resposta. Um documento curto com as regras da casa vale mais do que mil mensagens soltas.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
@@ -813,14 +813,14 @@ Como verificar: rode a mesma pergunta com a versão longa e a enxuta; a enxuta d
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como lido</span>
+<span data-ARCKHÉ-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-1-2#topico-6" id="topico-6">
+<section class="lesson" data-ARCKHÉ-topic="modulo-1-2#topico-6" id="topico-6">
 <div class="lesson-head">
 <span class="circle">6</span>
 <h2>Os 7 princípios em uma página</h2>
@@ -869,11 +869,11 @@ Como verificar: rode a mesma pergunta com a versão longa e a enxuta; a enxuta d
 </div>
 <figcaption>Os sete princípios se agrupam em quatro movimentos que giram em ciclo, sempre voltando para a intenção.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>O que é</h3>
-<p data-inema-block="m1-2-t6-p1" id="m1-2-t6-p1">Os 7 princípios são o método deste curso: intenção, contexto, dados confiáveis, critério de sucesso, autonomia com limites, observação e supervisão humana. Cada um responde a uma pergunta que você faria a um funcionário novo. Eles formam um ciclo: o que você aprende supervisionando volta para ajustar a intenção.</p>
+<p data-ARCKHÉ-block="m1-2-t6-p1" id="m1-2-t6-p1">Os 7 princípios são o método deste curso: intenção, contexto, dados confiáveis, critério de sucesso, autonomia com limites, observação e supervisão humana. Cada um responde a uma pergunta que você faria a um funcionário novo. Eles formam um ciclo: o que você aprende supervisionando volta para ajustar a intenção.</p>
 <h3>Por que aprender</h3>
-<p data-inema-block="m1-2-t6-p2" id="m1-2-t6-p2">Ter o mapa inteiro numa página ajuda a localizar cada módulo das próximas trilhas e a diagnosticar problemas. Se você já gerenciou pessoas, já conhece quase tudo isso com outro nome. A diferença é que o agente não pega no ar o que você esqueceu de dizer.</p>
+<p data-ARCKHÉ-block="m1-2-t6-p2" id="m1-2-t6-p2">Ter o mapa inteiro numa página ajuda a localizar cada módulo das próximas trilhas e a diagnosticar problemas. Se você já gerenciou pessoas, já conhece quase tudo isso com outro nome. A diferença é que o agente não pega no ar o que você esqueceu de dizer.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
@@ -926,23 +926,23 @@ Como verificar: pegue uma tarefa sua e responda as 7 perguntas em uma linha cada
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como lido</span>
+<span data-ARCKHÉ-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
-<section class="quiz" data-inema-check="q-1-2">
+<section class="quiz" data-ARCKHÉ-check="q-1-2">
 <span class="eyebrow">CHECAGEM SEM BLOQUEIO</span>
 <h2>Confira seu entendimento</h2>
 <p>Um relatório diz que certa plataforma traz “uma revolução sem precedentes na gestão de agentes”. Qual é a atitude mais útil?</p>
 <div class="quiz-options">
-<button data-inema-check-option="0">Adotar a plataforma logo, antes da concorrência.</button>
-<button data-inema-check-option="1">Descartar tudo, porque relatório de empresa é só propaganda.</button>
-<button data-inema-check-option="2">Tirar os adjetivos, perguntar quem ganha se você acreditar e procurar evidência de uso real.</button>
+<button data-ARCKHÉ-check-option="0">Adotar a plataforma logo, antes da concorrência.</button>
+<button data-ARCKHÉ-check-option="1">Descartar tudo, porque relatório de empresa é só propaganda.</button>
+<button data-ARCKHÉ-check-option="2">Tirar os adjetivos, perguntar quem ganha se você acreditar e procurar evidência de uso real.</button>
 </div>
-<div aria-live="polite" data-inema-check-feedback="" role="status">
+<div aria-live="polite" data-ARCKHÉ-check-feedback="" role="status">
 </div>
 </section>
 <section class="module-summary">

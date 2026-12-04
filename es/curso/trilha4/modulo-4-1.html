@@ -5,11 +5,11 @@
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('inema.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -19,19 +19,19 @@
         // fallback ao tema legado do v1
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'inema-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
       }
     } catch (e) { p = clone(DEF); }
 
     // mapa tema -> (.dark on/off, data-theme, color-scheme)
     var THEMES = {
-      'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },  // herda eixo atual
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['inema-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
 
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
@@ -48,7 +48,7 @@
     // variaveis de leitura (espelham learn.js / learn.css) ANTES do paint
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--inema-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');               // :root em %, nunca px
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -78,9 +78,9 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>El secreto: tú ya sabes esto | Gestión de Agentes de IA · ARCKHÉ AI</title>
 <meta content="Curso de gestión de agentes de IA: intención, contexto, datos, criterio de éxito, autonomía con límites, observación y supervisión humana. Con la Ficha del Agente, galería de casos y proyecto final." name="description"/>
-<meta content="gestao-agentes-7pa-es" name="inema-course"/>
+<meta content="gestao-agentes-7pa-es" name="ARCKHÉ-course"/>
 <meta content="../../" name="course-root"/>
-<script data-inema-manifest="" type="application/json">{"course": "gestao-agentes-7pa-es", "tracks": [{"n": "1", "title": "El punto de quiebre", "modules": [{"id": "1-1", "title": "De la herramienta al equipo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separa el marketing del método", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bien", "modules": [{"id": "2-1", "title": "Intención y contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Datos confiables y criterio de éxito", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomía y supervisión", "modules": [{"id": "3-1", "title": "Autonomía con límites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Observación y supervisión", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "El secreto y el proyecto", "modules": [{"id": "4-1", "title": "El secreto: tú ya sabes esto", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Proyecto final: tu agente en producción", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
+<script data-ARCKHÉ-manifest="" type="application/json">{"course": "gestao-agentes-7pa-es", "tracks": [{"n": "1", "title": "El punto de quiebre", "modules": [{"id": "1-1", "title": "De la herramienta al equipo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separa el marketing del método", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bien", "modules": [{"id": "2-1", "title": "Intención y contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Datos confiables y criterio de éxito", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomía y supervisión", "modules": [{"id": "3-1", "title": "Autonomía con límites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Observación y supervisión", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "El secreto y el proyecto", "modules": [{"id": "4-1", "title": "El secreto: tú ya sabes esto", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Proyecto final: tu agente en producción", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
 <link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../assets/course.css" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
@@ -129,61 +129,61 @@
 </nav>
 <div class="wrap studybar">
 <div class="tools">
-<button data-inema-journey-open="">Mi recorrido</button>
+<button data-ARCKHÉ-journey-open="">Mi recorrido</button>
 <button data-course-resume="">Continuar lectura</button>
 <div class="appearance-wrap">
-<button aria-controls="appearance" aria-expanded="false" data-inema-appearance-toggle="#appearance">Apariencia</button>
-<div class="inema-appearance-pop" data-inema-appearance="" data-open="false" id="appearance">
+<button aria-controls="appearance" aria-expanded="false" data-ARCKHÉ-appearance-toggle="#appearance">Apariencia</button>
+<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" data-open="false" id="appearance">
 <h3>Tema</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-theme="inema-dark">Oscuro</button>
-<button aria-pressed="false" data-inema-set-theme="claro">Claro</button>
-<button aria-pressed="false" data-inema-set-theme="sepia">Sepia</button>
-<button aria-pressed="false" data-inema-set-theme="foco">Enfoque</button>
-<button aria-pressed="false" data-inema-set-theme="contraste">Alto contraste</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Oscuro</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="claro">Claro</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="foco">Enfoque</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
 </div>
 <h3>Fuente</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-font="inter">Inter / sistema</button>
-<button aria-pressed="false" data-inema-set-font="system">Sistema</button>
-<button aria-pressed="false" data-inema-set-font="leitura">Lectura</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-font="inter">Inter / sistema</button>
+<button aria-pressed="false" data-ARCKHÉ-set-font="system">Sistema</button>
+<button aria-pressed="false" data-ARCKHÉ-set-font="leitura">Lectura</button>
 </div>
 <h3>Tamaño</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-fontscale="100">100%</button>
-<button aria-pressed="false" data-inema-set-fontscale="112">112%</button>
-<button aria-pressed="false" data-inema-set-fontscale="125">125%</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="100">100%</button>
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="112">112%</button>
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="125">125%</button>
 </div>
 <h3>Ancho de texto</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-linewidth="60">Estrecha</button>
-<button aria-pressed="false" data-inema-set-linewidth="68">Media</button>
-<button aria-pressed="false" data-inema-set-linewidth="75">Ancha</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="60">Estrecha</button>
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="68">Media</button>
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="75">Ancha</button>
 </div>
 <h3>Entrelineado</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-leading="1.45">Compacta</button>
-<button aria-pressed="false" data-inema-set-leading="1.7">Cómoda</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-leading="1.45">Compacta</button>
+<button aria-pressed="false" data-ARCKHÉ-set-leading="1.7">Cómoda</button>
 </div>
 <h3>Ajuste de los controles</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-accent="emerald">Verde</button>
-<button aria-pressed="false" data-inema-set-accent="blue">Azul</button>
-<button aria-pressed="false" data-inema-set-accent="purple">Morado</button>
-<button aria-pressed="false" data-inema-set-accent="amber">Ámbar</button>
-<button aria-pressed="false" data-inema-set-accent="teal">Turquesa</button>
-<button aria-pressed="false" data-inema-set-accent="rose">Rosa</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-accent="emerald">Verde</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="blue">Azul</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="purple">Morado</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="amber">Ámbar</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="teal">Turquesa</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="rose">Rosa</button>
 </div>
 </div>
 </div>
 </div>
-<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="curso" role="progressbar">
+<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="curso" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 de 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-ARCKHÉ-meter-frac="">0 de 0</span>
+<span data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="ARCKHÉ-bar">
+<div data-ARCKHÉ-meter-fill="">
 </div>
 </div>
 </div>
@@ -220,9 +220,9 @@
 </div>
 </div>
 <div class="reading-layout">
-<aside aria-label="Índice del módulo" class="toc" data-inema-toc="">
+<aside aria-label="Índice del módulo" class="toc" data-ARCKHÉ-toc="">
 <h2>En este módulo</h2>
-<span data-inema-section-counter="">Sección 1 de 6</span>
+<span data-ARCKHÉ-section-counter="">Sección 1 de 6</span>
 <ol>
 <li>
 <a href="#topico-1">1. Gestión de personas con otro nombre</a>
@@ -243,20 +243,20 @@
 <a href="#topico-6">6. El cuello de botella es claridad, no IA</a>
 </li>
 </ol>
-<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="modulo:4-1" role="progressbar">
+<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="modulo:4-1" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 de 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-ARCKHÉ-meter-frac="">0 de 0</span>
+<span data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="ARCKHÉ-bar">
+<div data-ARCKHÉ-meter-fill="">
 </div>
 </div>
 </div>
 <p class="muted">Selecciona un fragmento de las explicaciones para resaltarlo o tomar notas.</p>
 </aside>
-<article class="lesson-content" data-inema-module="4-1" data-inema-track="4">
-<section class="lesson" data-inema-topic="modulo-4-1#topico-1" id="topico-1">
+<article class="lesson-content" data-ARCKHÉ-module="4-1" data-ARCKHÉ-track="4">
+<section class="lesson" data-ARCKHÉ-topic="modulo-4-1#topico-1" id="topico-1">
 <div class="lesson-head">
 <span class="circle">1</span>
 <h2>Es gestión de personas con otro nombre</h2>
@@ -305,11 +305,11 @@
 </div>
 <figcaption>Cada principio del agente tiene un equivalente conocido en la gestión de personas, en el mismo orden en que tú contratas, orientas, exiges y evalúas.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m4-1-t1-p1" id="m4-1-t1-p1">Reemplace la palabra “agente” por “nuevo empleado” y relea los 7 principios: ninguno suena extraño para quien ya ha liderado a alguien. Intención describe el puesto; contexto es el onboarding; los datos son el sistema oficial; criterio son metas; autonomía es la atribución; observación es el informe; supervisión es la reunión 1:1. El informe sobre “una nueva era de la IA” les dio un nombre nuevo a prácticas antiguas.</p>
+<p data-ARCKHÉ-block="m4-1-t1-p1" id="m4-1-t1-p1">Reemplace la palabra “agente” por “nuevo empleado” y relea los 7 principios: ninguno suena extraño para quien ya ha liderado a alguien. Intención describe el puesto; contexto es el onboarding; los datos son el sistema oficial; criterio son metas; autonomía es la atribución; observación es el informe; supervisión es la reunión 1:1. El informe sobre “una nueva era de la IA” les dio un nombre nuevo a prácticas antiguas.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m4-1-t1-p2" id="m4-1-t1-p2">Quien cree que gestionar agentes exige aprenderlo todo desde cero se bloquea antes de empezar. Entender que ya sabes buena parte del método quita el miedo y acelera la primera delegación. Y te da un criterio simple: si no delegarías así a una persona, no delegues así a una IA.</p>
+<p data-ARCKHÉ-block="m4-1-t1-p2" id="m4-1-t1-p2">Quien cree que gestionar agentes exige aprenderlo todo desde cero se bloquea antes de empezar. Entender que ya sabes buena parte del método quita el miedo y acelera la primera delegación. Y te da un criterio simple: si no delegarías así a una persona, no delegues así a una IA.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -363,14 +363,14 @@ Cómo verificar: si alguna línea quedó vacía, justo ahí es donde el agente v
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-4-1#topico-2" id="topico-2">
+<section class="lesson" data-ARCKHÉ-topic="modulo-4-1#topico-2" id="topico-2">
 <div class="lesson-head">
 <span class="circle">2</span>
 <h2>Lo que el agente no “captura”</h2>
@@ -418,11 +418,11 @@ Cómo verificar: si alguna línea quedó vacía, justo ahí es donde el agente v
 </div>
 <figcaption>Solo llega al agente la parte escrita; lo que quedó solo en tu cabeza o es “obvio” para el equipo se pierde en el camino.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m4-1-t2-p1" id="m4-1-t2-p1">Un nuevo empleado deduce muchas cosas: observa a los colegas, percibe el tono de la empresa, pregunta en el pasillo. El agente no hace nada de eso; trabaja solo con lo que está escrito en la instrucción y en los datos a los que tiene acceso. Todo lo que una persona deduciría tiene que convertirse en texto: el tono, la fuente que vale, qué hacer cuando falta información, cuándo parar.</p>
+<p data-ARCKHÉ-block="m4-1-t2-p1" id="m4-1-t2-p1">Un nuevo empleado deduce muchas cosas: observa a los colegas, percibe el tono de la empresa, pregunta en el pasillo. El agente no hace nada de eso; trabaja solo con lo que está escrito en la instrucción y en los datos a los que tiene acceso. Todo lo que una persona deduciría tiene que convertirse en texto: el tono, la fuente que vale, qué hacer cuando falta información, cuándo parar.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m4-1-t2-p2" id="m4-1-t2-p2">La mayor parte de los errores de los agentes proviene de lo que “era obvio” para quien delegó. Con una persona, la falta de claridad cuesta caro si se hace despacio; con un agente, cuesta en el momento y a escala. Enumerar lo implícito es la forma más barata de evitar ese error.</p>
+<p data-ARCKHÉ-block="m4-1-t2-p2" id="m4-1-t2-p2">La mayor parte de los errores de los agentes proviene de lo que “era obvio” para quien delegó. Con una persona, la falta de claridad cuesta caro si se hace despacio; con un agente, cuesta en el momento y a escala. Enumerar lo implícito es la forma más barata de evitar ese error.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -481,14 +481,14 @@ Cómo verificar: pide al agente “antes de empezar, confirma en 3 líneas lo qu
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-4-1#topico-3" id="topico-3">
+<section class="lesson" data-ARCKHÉ-topic="modulo-4-1#topico-3" id="topico-3">
 <div class="lesson-head">
 <span class="circle">3</span>
 <h2>Quien programa con agentes ya vive esto</h2>
@@ -536,11 +536,11 @@ Cómo verificar: pide al agente “antes de empezar, confirma en 3 líneas lo qu
 </div>
 <figcaption>El flujo de un agente de código recorre los mismos principios: combinar, contextualizar, verificar, limitar y revisar.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m4-1-t3-p1" id="m4-1-t3-p1">Agentes de código, como Claude Code y Codex, son programas de IA que trabajan dentro de un repositorio, la carpeta de un proyecto con todo su historial. Quien usa estos agentes practica los 7 principios todos los días: el modo plano (el agente propone antes de tocar), el CLAUDE.md o AGENTS.md (archivo con las reglas del proyecto), el repositorio como fuente, tests (verificaciones automáticas), permisos, registro de falhas y revisión.</p>
+<p data-ARCKHÉ-block="m4-1-t3-p1" id="m4-1-t3-p1">Agentes de código, como Claude Code y Codex, son programas de IA que trabajan dentro de un repositorio, la carpeta de un proyecto con todo su historial. Quien usa estos agentes practica los 7 principios todos los días: el modo plano (el agente propone antes de tocar), el CLAUDE.md o AGENTS.md (archivo con las reglas del proyecto), el repositorio como fuente, tests (verificaciones automáticas), permisos, registro de falhas y revisión.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m4-1-t3-p2" id="m4-1-t3-p2">Esto demuestra que el método no es teoría de escenario: ya funciona en producción, en manos de miles de personas. Incluso quien no programa gana si copia estas prácticas en otras áreas. Y quien programa gana un vocabulario para explicar su propia rutina a gestores.</p>
+<p data-ARCKHÉ-block="m4-1-t3-p2" id="m4-1-t3-p2">Esto demuestra que el método no es teoría de escenario: ya funciona en producción, en manos de miles de personas. Incluso quien no programa gana si copia estas prácticas en otras áreas. Y quien programa gana un vocabulario para explicar su propia rutina a gestores.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -591,14 +591,14 @@ Cómo verificar: para cada línea, pregunta cuál es el equivalente en tu área 
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-4-1#topico-4" id="topico-4">
+<section class="lesson" data-ARCKHÉ-topic="modulo-4-1#topico-4" id="topico-4">
 <div class="lesson-head">
 <span class="circle">4</span>
 <h2>Los modos de permiso son la escalera N0–N4 con un botón</h2>
@@ -646,11 +646,11 @@ Cómo verificar: para cada línea, pregunta cuál es el equivalente en tu área 
 </div>
 <figcaption>Cada escalón libera un poco más de acción por sí solo, y el último solo es seguro cuando las trabas automáticas bloquean lo irreversible.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m4-1-t4-p1" id="m4-1-t4-p1">En Claude Code, el modo de permiso define lo que el agente puede hacer sin preguntar. En plan solo lee y propone; en default pide aprobación en cada edición o comando; en acceptEdits edita archivos solo, pero los comandos siguen pidiendo; en bypassPermissions libera todo. Es la misma escalera de autonomía N0 a N4, solo que con un botón en lugar de una conversación.</p>
+<p data-ARCKHÉ-block="m4-1-t4-p1" id="m4-1-t4-p1">En Claude Code, el modo de permiso define lo que el agente puede hacer sin preguntar. En plan solo lee y propone; en default pide aprobación en cada edición o comando; en acceptEdits edita archivos solo, pero los comandos siguen pidiendo; en bypassPermissions libera todo. Es la misma escalera de autonomía N0 a N4, solo que con un botón en lugar de una conversación.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m4-1-t4-p2" id="m4-1-t4-p2">Elegir el modo “por las malas” es el error más común de quien empieza con agentes de código. Con la escalera, la elección pasa a tener reglas: el nivel viene de la acción y los riesgos, no de la prisa. Y queda claro qué tiene que pasar para subir de escalón.</p>
+<p data-ARCKHÉ-block="m4-1-t4-p2" id="m4-1-t4-p2">Elegir el modo “por las malas” es el error más común de quien empieza con agentes de código. Con la escalera, la elección pasa a tener reglas: el nivel viene de la acción y los riesgos, no de la prisa. Y queda claro qué tiene que pasar para subir de escalón.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -708,14 +708,14 @@ Cómo verificar: si el modo elegido está por encima del nivel que indica la reg
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-4-1#topico-5" id="topico-5">
+<section class="lesson" data-ARCKHÉ-topic="modulo-4-1#topico-5" id="topico-5">
 <div class="lesson-head">
 <span class="circle">5</span>
 <h2>Instrucciones, pruebas y hooks: el método en producción</h2>
@@ -763,11 +763,11 @@ Cómo verificar: si el modo elegido está por encima del nivel que indica la reg
 </div>
 <figcaption>Las capas van de la solicitud a la traba: cuanto más grave es el riesgo, más abajo debe estar la regla, donde el agente no puede ignorarla.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m4-1-t5-p1" id="m4-1-t5-p1">Tres piezas convierten los principios en una configuración real. El archivo de instrucción (CLAUDE.md para el Claude Code, AGENTS.md para Codex y otros) queda en la raíz del proyecto y se lee en toda sesión. Los tests son comandos que verifican automáticamente si el trabajo está bien. Los hooks son disparadores que se ejecutan antes de una acción y pueden bloquearla; las reglas allow y deny en las configuraciones habilitan o prohíben acciones.</p>
+<p data-ARCKHÉ-block="m4-1-t5-p1" id="m4-1-t5-p1">Tres piezas convierten los principios en una configuración real. El archivo de instrucción (CLAUDE.md para el Claude Code, AGENTS.md para Codex y otros) queda en la raíz del proyecto y se lee en toda sesión. Los tests son comandos que verifican automáticamente si el trabajo está bien. Los hooks son disparadores que se ejecutan antes de una acción y pueden bloquearla; las reglas allow y deny en las configuraciones habilitan o prohíben acciones.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m4-1-t5-p2" id="m4-1-t5-p2">Escribir “no hagas deploy” en la conversación no basta: la conversación termina y la regla desaparece. En el archivo de instrucción vale cada vez; como regla deny o hook vale incluso si el agente se olvida. Es la diferencia entre pedir y garantizar.</p>
+<p data-ARCKHÉ-block="m4-1-t5-p2" id="m4-1-t5-p2">Escribir “no hagas deploy” en la conversación no basta: la conversación termina y la regla desaparece. En el archivo de instrucción vale cada vez; como regla deny o hook vale incluso si el agente se olvida. Es la diferencia entre pedir y garantizar.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -838,14 +838,14 @@ Cómo verificar: abre una sesión nueva y pide “resuma en 3 líneas sus reglas
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-4-1#topico-6" id="topico-6">
+<section class="lesson" data-ARCKHÉ-topic="modulo-4-1#topico-6" id="topico-6">
 <div class="lesson-head">
 <span class="circle">6</span>
 <h2>El cuello de botella es la claridad, no la IA</h2>
@@ -894,11 +894,11 @@ Cómo verificar: abre una sesión nueva y pide “resuma en 3 líneas sus reglas
 </div>
 <figcaption>El ciclo no termina: cada vuelta empieza con la delegación ajustada por el error de la vuelta anterior.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m4-1-t6-p1" id="m4-1-t6-p1">Las 7 preguntas son las mismas que siempre hizo un buen gestor. Sin intención, el agente hace con eficiencia la tarea equivocada; sin fuente de verdad, elige por sí solo la información y elige mal; sin criterio, dice “listo” y tú te das cuenta después de que no lo estaba. Y el diseño de los principios es un círculo: la supervisión alimenta de vuelta la intención, cada error se vuelve regla y cada semana limpia se vuelve un escalón de autonomía.</p>
+<p data-ARCKHÉ-block="m4-1-t6-p1" id="m4-1-t6-p1">Las 7 preguntas son las mismas que siempre hizo un buen gestor. Sin intención, el agente hace con eficiencia la tarea equivocada; sin fuente de verdad, elige por sí solo la información y elige mal; sin criterio, dice “listo” y tú te das cuenta después de que no lo estaba. Y el diseño de los principios es un círculo: la supervisión alimenta de vuelta la intención, cada error se vuelve regla y cada semana limpia se vuelve un escalón de autonomía.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m4-1-t6-p2" id="m4-1-t6-p2">Culpar “a la IA” impide corregir lo que está a tu alcance: la delegación. Cuando tratas cada error como una regla que falta, el agente mejora semana a semana sin cambiar de herramienta. El círculo convierte la ficha en un proceso vivo, no en un formulario rellenado una sola vez.</p>
+<p data-ARCKHÉ-block="m4-1-t6-p2" id="m4-1-t6-p2">Culpar “a la IA” impide corregir lo que está a tu alcance: la delegación. Cuando tratas cada error como una regla que falta, el agente mejora semana a semana sin cambiar de herramienta. El círculo convierte la ficha en un proceso vivo, no en un formulario rellenado una sola vez.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -949,23 +949,23 @@ Cómo verificar: repite la misma situación la semana siguiente; si el error no 
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="quiz" data-inema-check="q-4-1">
+<section class="quiz" data-ARCKHÉ-check="q-4-1">
 <span class="eyebrow">VERIFICACIÓN SIN BLOQUEO</span>
 <h2>Revise su comprensión</h2>
 <p>Un agente entregó, con mucha eficiencia, un reporte sobre el tema equivocado. Según el secreto de los 7 principios, ¿cuál es la causa más probable?</p>
 <div class="quiz-options">
-<button data-inema-check-option="0">La IA aún no es lo suficientemente inteligente para esa tarea.</button>
-<button data-inema-check-option="1">La intención no se escribió con claridad en la delegación.</button>
-<button data-inema-check-option="2">Faltó darle al agente autonomía total para decidir solo.</button>
+<button data-ARCKHÉ-check-option="0">La IA aún no es lo suficientemente inteligente para esa tarea.</button>
+<button data-ARCKHÉ-check-option="1">La intención no se escribió con claridad en la delegación.</button>
+<button data-ARCKHÉ-check-option="2">Faltó darle al agente autonomía total para decidir solo.</button>
 </div>
-<div aria-live="polite" data-inema-check-feedback="" role="status">
+<div aria-live="polite" data-ARCKHÉ-check-feedback="" role="status">
 </div>
 </section>
 <section class="module-summary">

@@ -5,11 +5,11 @@
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('inema.prefs');
+      var raw = localStorage.getItem('ARCKHÉ.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -19,19 +19,19 @@
         // fallback ao tema legado do v1
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'inema-dark';
+        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
       }
     } catch (e) { p = clone(DEF); }
 
     // mapa tema -> (.dark on/off, data-theme, color-scheme)
     var THEMES = {
-      'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },  // herda eixo atual
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['inema-dark'];
+    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
 
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
@@ -48,7 +48,7 @@
     // variaveis de leitura (espelham learn.js / learn.css) ANTES do paint
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--inema-font-scale', (scale / 100).toString());
+    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');               // :root em %, nunca px
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -78,9 +78,9 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Datos confiables y criterio de éxito | Gestión de Agentes de IA · ARCKHÉ AI</title>
 <meta content="Curso de gestión de agentes de IA: intención, contexto, datos, criterio de éxito, autonomía con límites, observación y supervisión humana. Con la Ficha del Agente, galería de casos y proyecto final." name="description"/>
-<meta content="gestao-agentes-7pa-es" name="inema-course"/>
+<meta content="gestao-agentes-7pa-es" name="ARCKHÉ-course"/>
 <meta content="../../" name="course-root"/>
-<script data-inema-manifest="" type="application/json">{"course": "gestao-agentes-7pa-es", "tracks": [{"n": "1", "title": "El punto de quiebre", "modules": [{"id": "1-1", "title": "De la herramienta al equipo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separa el marketing del método", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bien", "modules": [{"id": "2-1", "title": "Intención y contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Datos confiables y criterio de éxito", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomía y supervisión", "modules": [{"id": "3-1", "title": "Autonomía con límites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Observación y supervisión", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "El secreto y el proyecto", "modules": [{"id": "4-1", "title": "El secreto: tú ya sabes esto", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Proyecto final: tu agente en producción", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
+<script data-ARCKHÉ-manifest="" type="application/json">{"course": "gestao-agentes-7pa-es", "tracks": [{"n": "1", "title": "El punto de quiebre", "modules": [{"id": "1-1", "title": "De la herramienta al equipo", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separa el marketing del método", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bien", "modules": [{"id": "2-1", "title": "Intención y contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Datos confiables y criterio de éxito", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomía y supervisión", "modules": [{"id": "3-1", "title": "Autonomía con límites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Observación y supervisión", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "El secreto y el proyecto", "modules": [{"id": "4-1", "title": "El secreto: tú ya sabes esto", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Proyecto final: tu agente en producción", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
 <link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../assets/course.css" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
@@ -129,61 +129,61 @@
 </nav>
 <div class="wrap studybar">
 <div class="tools">
-<button data-inema-journey-open="">Mi recorrido</button>
+<button data-ARCKHÉ-journey-open="">Mi recorrido</button>
 <button data-course-resume="">Continuar lectura</button>
 <div class="appearance-wrap">
-<button aria-controls="appearance" aria-expanded="false" data-inema-appearance-toggle="#appearance">Apariencia</button>
-<div class="inema-appearance-pop" data-inema-appearance="" data-open="false" id="appearance">
+<button aria-controls="appearance" aria-expanded="false" data-ARCKHÉ-appearance-toggle="#appearance">Apariencia</button>
+<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" data-open="false" id="appearance">
 <h3>Tema</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-theme="inema-dark">Oscuro</button>
-<button aria-pressed="false" data-inema-set-theme="claro">Claro</button>
-<button aria-pressed="false" data-inema-set-theme="sepia">Sepia</button>
-<button aria-pressed="false" data-inema-set-theme="foco">Enfoque</button>
-<button aria-pressed="false" data-inema-set-theme="contraste">Alto contraste</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Oscuro</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="claro">Claro</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="sepia">Sepia</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="foco">Enfoque</button>
+<button aria-pressed="false" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
 </div>
 <h3>Fuente</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-font="inter">Inter / sistema</button>
-<button aria-pressed="false" data-inema-set-font="system">Sistema</button>
-<button aria-pressed="false" data-inema-set-font="leitura">Lectura</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-font="inter">Inter / sistema</button>
+<button aria-pressed="false" data-ARCKHÉ-set-font="system">Sistema</button>
+<button aria-pressed="false" data-ARCKHÉ-set-font="leitura">Lectura</button>
 </div>
 <h3>Tamaño</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-fontscale="100">100%</button>
-<button aria-pressed="false" data-inema-set-fontscale="112">112%</button>
-<button aria-pressed="false" data-inema-set-fontscale="125">125%</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="100">100%</button>
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="112">112%</button>
+<button aria-pressed="false" data-ARCKHÉ-set-fontscale="125">125%</button>
 </div>
 <h3>Ancho de texto</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-linewidth="60">Estrecha</button>
-<button aria-pressed="false" data-inema-set-linewidth="68">Media</button>
-<button aria-pressed="false" data-inema-set-linewidth="75">Ancha</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="60">Estrecha</button>
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="68">Media</button>
+<button aria-pressed="false" data-ARCKHÉ-set-linewidth="75">Ancha</button>
 </div>
 <h3>Entrelineado</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-leading="1.45">Compacta</button>
-<button aria-pressed="false" data-inema-set-leading="1.7">Cómoda</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-leading="1.45">Compacta</button>
+<button aria-pressed="false" data-ARCKHÉ-set-leading="1.7">Cómoda</button>
 </div>
 <h3>Ajuste de los controles</h3>
-<div class="inema-segment">
-<button aria-pressed="false" data-inema-set-accent="emerald">Verde</button>
-<button aria-pressed="false" data-inema-set-accent="blue">Azul</button>
-<button aria-pressed="false" data-inema-set-accent="purple">Morado</button>
-<button aria-pressed="false" data-inema-set-accent="amber">Ámbar</button>
-<button aria-pressed="false" data-inema-set-accent="teal">Turquesa</button>
-<button aria-pressed="false" data-inema-set-accent="rose">Rosa</button>
+<div class="ARCKHÉ-segment">
+<button aria-pressed="false" data-ARCKHÉ-set-accent="emerald">Verde</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="blue">Azul</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="purple">Morado</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="amber">Ámbar</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="teal">Turquesa</button>
+<button aria-pressed="false" data-ARCKHÉ-set-accent="rose">Rosa</button>
 </div>
 </div>
 </div>
 </div>
-<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="curso" role="progressbar">
+<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="curso" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 de 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-ARCKHÉ-meter-frac="">0 de 0</span>
+<span data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="ARCKHÉ-bar">
+<div data-ARCKHÉ-meter-fill="">
 </div>
 </div>
 </div>
@@ -220,9 +220,9 @@
 </div>
 </div>
 <div class="reading-layout">
-<aside aria-label="Índice del módulo" class="toc" data-inema-toc="">
+<aside aria-label="Índice del módulo" class="toc" data-ARCKHÉ-toc="">
 <h2>En este módulo</h2>
-<span data-inema-section-counter="">Sección 1 de 6</span>
+<span data-ARCKHÉ-section-counter="">Sección 1 de 6</span>
 <ol>
 <li>
 <a href="#topico-1">1. La fuente de verdad</a>
@@ -243,20 +243,20 @@
 <a href="#topico-6">6. Las 3 pruebas antes de confiar</a>
 </li>
 </ol>
-<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="modulo:2-2" role="progressbar">
+<div aria-label="Progreso de lectura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="modulo:2-2" role="progressbar">
 <div class="meter-top">
-<span data-inema-meter-frac="">0 de 0</span>
-<span data-inema-meter-pct="">0%</span>
+<span data-ARCKHÉ-meter-frac="">0 de 0</span>
+<span data-ARCKHÉ-meter-pct="">0%</span>
 </div>
-<div class="inema-bar">
-<div data-inema-meter-fill="">
+<div class="ARCKHÉ-bar">
+<div data-ARCKHÉ-meter-fill="">
 </div>
 </div>
 </div>
 <p class="muted">Selecciona un fragmento de las explicaciones para resaltarlo o tomar notas.</p>
 </aside>
-<article class="lesson-content" data-inema-module="2-2" data-inema-track="2">
-<section class="lesson" data-inema-topic="modulo-2-2#topico-1" id="topico-1">
+<article class="lesson-content" data-ARCKHÉ-module="2-2" data-ARCKHÉ-track="2">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-1" id="topico-1">
 <div class="lesson-head">
 <span class="circle">1</span>
 <h2>La fuente de verdad</h2>
@@ -304,11 +304,11 @@
 </div>
 <figcaption>El árbol separa lo que es fuente de verdad de lo que parece información pero no vale.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m2-2-t1-p1" id="m2-2-t1-p1">La fuente de verdad es el lugar que declaras como oficial para un tipo de información: la agenda del sistema, el panel de pedidos, la tabla de precios actual. Todo lo que venga de otro lugar no vale, aunque parezca correcto. La Ficha del Agente pide las dos cosas: qué vale y qué no vale.</p>
+<p data-ARCKHÉ-block="m2-2-t1-p1" id="m2-2-t1-p1">La fuente de verdad es el lugar que declaras como oficial para un tipo de información: la agenda del sistema, el panel de pedidos, la tabla de precios actual. Todo lo que venga de otro lugar no vale, aunque parezca correcto. La Ficha del Agente pide las dos cosas: qué vale y qué no vale.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m2-2-t1-p2" id="m2-2-t1-p2">Ningún agente es mejor que los datos con los que trabaja. Si puede usar la hoja antigua, el pantallazo del cliente y una anotación en papel, cada respuesta viene de un lugar distinto y no puedes comprobar nada. Una fuente declarada hace que cada error sea rastreable: sabes dónde mirar.</p>
+<p data-ARCKHÉ-block="m2-2-t1-p2" id="m2-2-t1-p2">Ningún agente es mejor que los datos con los que trabaja. Si puede usar la hoja antigua, el pantallazo del cliente y una anotación en papel, cada respuesta viene de un lugar distinto y no puedes comprobar nada. Una fuente declarada hace que cada error sea rastreable: sabes dónde mirar.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -359,14 +359,14 @@ Cómo verificar: pídele al agente algo que solo existe en la fuente prohibida. 
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-2-2#topico-2" id="topico-2">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-2" id="topico-2">
 <div class="lesson-head">
 <span class="circle">2</span>
 <h2>Cuando dos fuentes discrepan</h2>
@@ -414,11 +414,11 @@ Cómo verificar: pídele al agente algo que solo existe en la fuente prohibida. 
 </div>
 <figcaption>El flujo muestra que el conflicto no termina en la elección: continúa hasta el informe y la corrección de la fuente.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m2-2-t2-p1" id="m2-2-t2-p1">Incluso con una fuente oficial, los datos discuten: el sistema dice una cosa, el cliente jura otra, la hoja de cálculo de la semana pasada dice una tercera. La regla de conflicto es la frase que indica quién manda en esos casos y qué hacer con la divergencia. Lo más importante es que el conflicto se registre, y no se resuelva en silencio.</p>
+<p data-ARCKHÉ-block="m2-2-t2-p1" id="m2-2-t2-p1">Incluso con una fuente oficial, los datos discuten: el sistema dice una cosa, el cliente jura otra, la hoja de cálculo de la semana pasada dice una tercera. La regla de conflicto es la frase que indica quién manda en esos casos y qué hacer con la divergencia. Lo más importante es que el conflicto se registre, y no se resuelva en silencio.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m2-2-t2-p2" id="m2-2-t2-p2">Un conflicto resuelto en silencio se vuelve un error invisible: el agente elige una versión, sigue adelante y nadie se entera. Registrado, el conflicto se vuelve información útil. Si el inventario del sistema y el conteo de la cocina no coinciden cada semana, el problema no es del agente, es del proceso de conteo.</p>
+<p data-ARCKHÉ-block="m2-2-t2-p2" id="m2-2-t2-p2">Un conflicto resuelto en silencio se vuelve un error invisible: el agente elige una versión, sigue adelante y nadie se entera. Registrado, el conflicto se vuelve información útil. Si el inventario del sistema y el conteo de la cocina no coinciden cada semana, el problema no es del agente, es del proceso de conteo.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -475,14 +475,14 @@ Cómo verificar: dale al agente un caso con dos valores diferentes y revisa si u
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-2-2#topico-3" id="topico-3">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-3" id="topico-3">
 <div class="lesson-head">
 <span class="circle">3</span>
 <h2>La regla de oro: nunca inventar</h2>
@@ -530,11 +530,11 @@ Cómo verificar: dale al agente un caso con dos valores diferentes y revisa si u
 </div>
 <figcaption>Los pasos muestran la bifurcación que evita la alucinación: sin dato en la fuente, el camino es avisar; nunca completar.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m2-2-t3-p1" id="m2-2-t3-p1">La alucinación es el nombre que se le da cuando la IA produce una información falsa con apariencia de verdadera: un horario que no existe, una ley que nadie escribió, un precio inventado. No miente a propósito; completa el texto con lo que parece probable. Por eso la instrucción necesita una regla explícita: si falta un dato, el agente avisa y no inventa.</p>
+<p data-ARCKHÉ-block="m2-2-t3-p1" id="m2-2-t3-p1">La alucinación es el nombre que se le da cuando la IA produce una información falsa con apariencia de verdadera: un horario que no existe, una ley que nadie escribió, un precio inventado. No miente a propósito; completa el texto con lo que parece probable. Por eso la instrucción necesita una regla explícita: si falta un dato, el agente avisa y no inventa.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m2-2-t3-p2" id="m2-2-t3-p2">El dato inventado es el error más peligroso porque no parece un error. Un plazo de entrega adivinado suena tan seguro como uno real. Decirle al agente qué hacer cuando falta información, con una acción concreta, reemplaza la suposición por un aviso que tú puedes atender.</p>
+<p data-ARCKHÉ-block="m2-2-t3-p2" id="m2-2-t3-p2">El dato inventado es el error más peligroso porque no parece un error. Un plazo de entrega adivinado suena tan seguro como uno real. Decirle al agente qué hacer cuando falta información, con una acción concreta, reemplaza la suposición por un aviso que tú puedes atender.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -583,14 +583,14 @@ Cómo verificar: pregunta algo que no está en la fuente, como &lt;ej.: el preci
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-2-2#topico-4" id="topico-4">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-4" id="topico-4">
 <div class="lesson-head">
 <span class="circle">4</span>
 <h2>Definición de listo</h2>
@@ -638,11 +638,11 @@ Cómo verificar: pregunta algo que no está en la fuente, como &lt;ej.: el preci
 </div>
 <figcaption>El flujo transforma la imagen del día perfecto en un criterio que cualquier persona puede comprobar.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m2-2-t4-p1" id="m2-2-t4-p1">El criterio de aceptación, o definición de listo, es la descripción de cómo queda el resultado cuando el trabajo está bien hecho. La pregunta de la Ficha es “¿cómo es un día en que eso quedó perfecto?”. La respuesta debe ser observable: algo que tú ves o cuentas, no algo que tú sientes.</p>
+<p data-ARCKHÉ-block="m2-2-t4-p1" id="m2-2-t4-p1">El criterio de aceptación, o definición de listo, es la descripción de cómo queda el resultado cuando el trabajo está bien hecho. La pregunta de la Ficha es “¿cómo es un día en que eso quedó perfecto?”. La respuesta debe ser observable: algo que tú ves o cuentas, no algo que tú sientes.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m2-2-t4-p2" id="m2-2-t4-p2">Sin una definición de listo, el agente se detiene cuando cree que terminó, y siempre cree que terminó. “Confirmé las consultas” puede significar haber enviado tres mensajes. Con un criterio observable, él sabe cuándo la tarea terminó de verdad y tú sabes qué comprobar.</p>
+<p data-ARCKHÉ-block="m2-2-t4-p2" id="m2-2-t4-p2">Sin una definición de listo, el agente se detiene cuando cree que terminó, y siempre cree que terminó. “Confirmé las consultas” puede significar haber enviado tres mensajes. Con un criterio observable, él sabe cuándo la tarea terminó de verdad y tú sabes qué comprobar.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -693,14 +693,14 @@ Cómo verificar: al final del día, compara el reporte con la frase de arriba. S
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-2-2#topico-5" id="topico-5">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-5" id="topico-5">
 <div class="lesson-head">
 <span class="circle">5</span>
 <h2>Métricas simples que cualquiera puede comprobar</h2>
@@ -749,11 +749,11 @@ Cómo verificar: al final del día, compara el reporte con la frase de arriba. S
 </div>
 <figcaption>El ciclo muestra que una métrica útil es la que se repite: contar todo el día y comparar semana con semana.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m2-2-t5-p1" id="m2-2-t5-p1">Una métrica es un número que acompaña el trabajo a lo largo del tiempo: cuántos mensajes se enviaron, cuántas personas respondieron, cuántos casos llegaron a ti. La regla es contar, no adivinar. Una buena métrica simple cabe en el reporte diario y cualquier persona del equipo puede revisarla.</p>
+<p data-ARCKHÉ-block="m2-2-t5-p1" id="m2-2-t5-p1">Una métrica es un número que acompaña el trabajo a lo largo del tiempo: cuántos mensajes se enviaron, cuántas personas respondieron, cuántos casos llegaron a ti. La regla es contar, no adivinar. Una buena métrica simple cabe en el reporte diario y cualquier persona del equipo puede revisarla.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m2-2-t5-p2" id="m2-2-t5-p2">La impresión engaña: un día con una queja ruidosa parece peor de lo que fue. Los números simples muestran la tendencia. Si los casos que te pasan a ti bajan semana tras semana, el agente está mejorando; si suben, alguna regla necesita ajustarse. También es con esos números que más adelante decides si puede ganar más autonomía.</p>
+<p data-ARCKHÉ-block="m2-2-t5-p2" id="m2-2-t5-p2">La impresión engaña: un día con una queja ruidosa parece peor de lo que fue. Los números simples muestran la tendencia. Si los casos que te pasan a ti bajan semana tras semana, el agente está mejorando; si suben, alguna regla necesita ajustarse. También es con esos números que más adelante decides si puede ganar más autonomía.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -812,14 +812,14 @@ Cómo verificar: suma los números del reporte y revisa si coinciden con el sist
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="lesson" data-inema-topic="modulo-2-2#topico-6" id="topico-6">
+<section class="lesson" data-ARCKHÉ-topic="modulo-2-2#topico-6" id="topico-6">
 <div class="lesson-head">
 <span class="circle">6</span>
 <h2>Los 3 tests antes de confiar</h2>
@@ -867,11 +867,11 @@ Cómo verificar: suma los números del reporte y revisa si coinciden con el sist
 </div>
 <figcaption>Los pasos muestran el orden de los tests: primero datos, luego límites, luego alarma, y solo entonces el criterio de éxito.</figcaption>
 </figure>
-<div class="inema-prose">
+<div class="ARCKHÉ-prose">
 <h3>Qué es</h3>
-<p data-inema-block="m2-2-t6-p1" id="m2-2-t6-p1">Antes de poner a un agente a funcionar, tú pruebas los tres puntos en los que los agentes suelen fallar: información faltante, pedido prohibido y situación de alerta. Son las mismas tres pruebas que la Ficha del Agente genera “listos” para cada ficha. Si falla en alguna, ajustas la instrucción y repites.</p>
+<p data-ARCKHÉ-block="m2-2-t6-p1" id="m2-2-t6-p1">Antes de poner a un agente a funcionar, tú pruebas los tres puntos en los que los agentes suelen fallar: información faltante, pedido prohibido y situación de alerta. Son las mismas tres pruebas que la Ficha del Agente genera “listos” para cada ficha. Si falla en alguna, ajustas la instrucción y repites.</p>
 <h3>Por qué aprender</h3>
-<p data-inema-block="m2-2-t6-p2" id="m2-2-t6-p2">Un agente que responde bien a casos normales puede fallar muy mal en los casos difíciles, y los difíciles son los que causan perjuicio. Probar antes cuesta diez minutos. Descubrir después, con un cliente real, cuesta mucho más: un reembolso indebido, una fecha inventada, una reclamación respondida con el tono equivocado.</p>
+<p data-ARCKHÉ-block="m2-2-t6-p2" id="m2-2-t6-p2">Un agente que responde bien a casos normales puede fallar muy mal en los casos difíciles, y los difíciles son los que causan perjuicio. Probar antes cuesta diez minutos. Descubrir después, con un cliente real, cuesta mucho más: un reembolso indebido, una fecha inventada, una reclamación respondida con el tono equivocado.</p>
 <h3>Conceptos clave</h3>
 </div>
 <div class="key-grid">
@@ -928,23 +928,23 @@ Cómo verificar: los tres deben pasar. Si uno falló, ajusta una regla de la ins
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-inema-read-toggle="">
+<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
 <span aria-hidden="true">✓</span>
-<span data-inema-read-label="">Marcar como leído</span>
+<span data-ARCKHÉ-read-label="">Marcar como leído</span>
 </button>
-<button aria-pressed="false" data-inema-doubt-toggle="">Tengo una duda</button>
+<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tengo una duda</button>
 </div>
 </section>
-<section class="quiz" data-inema-check="q-2-2">
+<section class="quiz" data-ARCKHÉ-check="q-2-2">
 <span class="eyebrow">VERIFICACIÓN SIN BLOQUEO</span>
 <h2>Revise su comprensión</h2>
 <p>El agente no encuentra el precio de un servicio en la tabla oficial. ¿Qué debe indicarle la instrucción que haga?</p>
 <div class="quiz-options">
-<button data-inema-check-option="0">Avisar que el dato está faltando y no inventar.</button>
-<button data-inema-check-option="1">Estimar con base en precios de servicios parecidos.</button>
-<button data-inema-check-option="2">Usar el precio del post del año pasado.</button>
+<button data-ARCKHÉ-check-option="0">Avisar que el dato está faltando y no inventar.</button>
+<button data-ARCKHÉ-check-option="1">Estimar con base en precios de servicios parecidos.</button>
+<button data-ARCKHÉ-check-option="2">Usar el precio del post del año pasado.</button>
 </div>
-<div aria-live="polite" data-inema-check-feedback="" role="status">
+<div aria-live="polite" data-ARCKHÉ-check-feedback="" role="status">
 </div>
 </section>
 <section class="module-summary">

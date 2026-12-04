@@ -9,10 +9,10 @@ FICHA='https://inematds.github.io/7pa/'
 anti=(ROOT/'assets/head.js').read_text()
 manifest={'course':COURSE,'tracks':[{'n':str(i),'title':t[0],'modules':[{'id':m['id'],'title':m['title'],'topics':len(m['topics']),'href':f"curso/trilha{i}/modulo-{m['id']}.html"} for m in MODULES if m['id'].startswith(str(i))]} for i,t in enumerate(TRACKS,1)]}
 def meter(scope):
- return f'<div class="meter" data-inema-meter="{scope}" role="progressbar" aria-label="Progresso de leitura" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="meter-top"><span data-inema-meter-frac>0 de 0</span><span data-inema-meter-pct>0%</span></div><div class="inema-bar"><div data-inema-meter-fill></div></div></div>'
+ return f'<div class="meter" data-ARCKHÉ-meter="{scope}" role="progressbar" aria-label="Progresso de leitura" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="meter-top"><span data-ARCKHÉ-meter-frac>0 de 0</span><span data-ARCKHÉ-meter-pct>0%</span></div><div class="ARCKHÉ-bar"><div data-ARCKHÉ-meter-fill></div></div></div>'
 def appearance():
- groups=[('Tema','theme',[('inema-dark','Escuro'),('claro','Claro'),('sepia','Sépia'),('foco','Foco'),('contraste','Alto contraste')]),('Fonte','font',[('inter','Inter / sistema'),('system','Sistema'),('leitura','Leitura')]),('Tamanho','fontscale',[(100,'100%'),(112,'112%'),(125,'125%')]),('Largura de texto','linewidth',[(60,'Estreita'),(68,'Média'),(75,'Larga')]),('Entrelinha','leading',[(1.45,'Compacta'),(1.7,'Confortável')]),('Acento dos controles','accent',[(x,y) for x,y in [('emerald','Verde'),('blue','Azul'),('purple','Roxo'),('amber','Âmbar'),('teal','Turquesa'),('rose','Rosa')]])]
- return '<div class="appearance-wrap"><button data-inema-appearance-toggle="#appearance" aria-controls="appearance" aria-expanded="false">Aparência</button><div id="appearance" class="inema-appearance-pop" data-inema-appearance data-open="false">'+''.join(f'<h3>{title}</h3><div class="inema-segment">'+''.join(f'<button data-inema-set-{attr}="{v}" aria-pressed="false">{s}</button>' for v,s in opts)+'</div>' for title,attr,opts in groups)+'</div></div>'
+ groups=[('Tema','theme',[('ARCKHÉ-dark','Escuro'),('claro','Claro'),('sepia','Sépia'),('foco','Foco'),('contraste','Alto contraste')]),('Fonte','font',[('inter','Inter / sistema'),('system','Sistema'),('leitura','Leitura')]),('Tamanho','fontscale',[(100,'100%'),(112,'112%'),(125,'125%')]),('Largura de texto','linewidth',[(60,'Estreita'),(68,'Média'),(75,'Larga')]),('Entrelinha','leading',[(1.45,'Compacta'),(1.7,'Confortável')]),('Acento dos controles','accent',[(x,y) for x,y in [('emerald','Verde'),('blue','Azul'),('purple','Roxo'),('amber','Âmbar'),('teal','Turquesa'),('rose','Rosa')]])]
+ return '<div class="appearance-wrap"><button data-ARCKHÉ-appearance-toggle="#appearance" aria-controls="appearance" aria-expanded="false">Aparência</button><div id="appearance" class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance data-open="false">'+''.join(f'<h3>{title}</h3><div class="ARCKHÉ-segment">'+''.join(f'<button data-ARCKHÉ-set-{attr}="{v}" aria-pressed="false">{s}</button>' for v,s in opts)+'</div>' for title,attr,opts in groups)+'</div></div>'
 def nav(rel,track):
  links=''.join(f'<a class="{"active" if i==track else ""}" href="{rel}curso/trilha{i}/index.html"'+(' aria-current="page"' if i==track else '')+f'><span class="nav-full">{t[0]}</span><span class="nav-short">T{i}</span></a>' for i,t in enumerate(TRACKS,1))
  return f'''<a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -20,7 +20,7 @@ def nav(rel,track):
 <a class="brand" href="{rel}index.html" aria-label="7 Princípios, início"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2.2"/><circle cx="16" cy="16" r="3.2" fill="currentColor"/><path d="M16 4v5M16 23v5M4 16h5M23 16h5" stroke="currentColor" stroke-width="2.2"/></svg><span class="brand-name">7 PRINCÍPIOS</span></a>
 <a class="text-sky-400" href="https://linnoff88-dev.github.io/arckhe-curso-7pa" target="_blank" rel="noopener">ARCKHÉ AI.CLUB</a><span class="nav-sep" aria-hidden="true">-</span><a class="nav-pro text-amber-700 dark:text-slate-300" href="https://linnoff88-dev.github.io/arckhe-curso-7pa" target="_blank" rel="noopener">PRO</a><div class="nav-links">{links}</div>
 <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema claro e escuro"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2" stroke="currentColor" stroke-width="1.6"/></svg></button></div></nav>
-<div class="wrap studybar"><div class="tools"><button data-inema-journey-open>Minha jornada</button><button data-course-resume>Continuar leitura</button>{appearance()}</div>{meter('curso')}</div>'''
+<div class="wrap studybar"><div class="tools"><button data-ARCKHÉ-journey-open>Minha jornada</button><button data-course-resume>Continuar leitura</button>{appearance()}</div>{meter('curso')}</div>'''
 def page(title,body,rel='',track=0,quiz=None):
  q=''
  if quiz:
@@ -32,8 +32,8 @@ def page(title,body,rel='',track=0,quiz=None):
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)} | Gestão de Agentes de IA · ARCKHÉ AI</title>
 <meta name="description" content="Curso de gestão de agentes de IA: intenção, contexto, dados, critério de sucesso, autonomia com limites, observação e supervisão humana. Com a Ficha do Agente, galeria de casos e projeto final.">
-<meta name="inema-course" content="{COURSE}"><meta name="course-root" content="{rel or './'}">
-<script type="application/json" data-inema-manifest>{json.dumps(manifest,ensure_ascii=False)}</script>
+<meta name="ARCKHÉ-course" content="{COURSE}"><meta name="course-root" content="{rel or './'}">
+<script type="application/json" data-ARCKHÉ-manifest>{json.dumps(manifest,ensure_ascii=False)}</script>
 <link rel="icon" href="{rel}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{rel}assets/course.css"><link rel="stylesheet" href="{rel}assets/learn.css"><link rel="stylesheet" href="{rel}assets/patches.css">
 </head><body class="track-{track}">
@@ -104,7 +104,7 @@ def trackpage(i):
  for m in mods:body+=f'<a class="map-card" href="#modulo-{m["id"]}"><div class="meta-row"><span>{m["id"].replace("-",".")}</span><span>~{m["minutes"]} min</span></div><h3>🧭 {m["title"]}</h3><p>{m["punch"]}</p></a>'
  body+='</div><h2 class="text-2xl font-bold">Conteúdo detalhado</h2>'
  for m in mods:
-  mid=m['id'];body+=f'<article id="modulo-{mid}" class="module-card" data-inema-module="{mid}" data-inema-track="{i}"><span class="eyebrow">MÓDULO {mid.replace("-",".")}</span><h2 class="text-2xl font-bold">{m["title"]}</h2><p>{m["desc"]}</p>{meter("modulo:"+mid)}'
+  mid=m['id'];body+=f'<article id="modulo-{mid}" class="module-card" data-ARCKHÉ-module="{mid}" data-ARCKHÉ-track="{i}"><span class="eyebrow">MÓDULO {mid.replace("-",".")}</span><h2 class="text-2xl font-bold">{m["title"]}</h2><p>{m["desc"]}</p>{meter("modulo:"+mid)}'
   for j,t in enumerate(m['topics'],1):
    pid=f'panel-{mid}-{j}'
    body+=f'<div class="topic-item"><button class="topic-toggle" aria-expanded="false" aria-controls="{pid}" onclick="toggleTopic(this)"><span class="circle">{j}</span><span>{t["title"]}</span></button><div id="{pid}" class="topic-explanation"><h3>O que é</h3><p>{t["what"]}</p><h3>Por que aprender</h3><p>{t["why"]}</p><h3>Conceitos-chave</h3><ul>'+''.join(f'<li>{v}</li>' for v in t['keys'])+f'</ul><a href="modulo-{mid}.html#topico-{j}">Estudar este tópico e fazer o exercício →</a></div></div>'
@@ -114,12 +114,12 @@ def trackpage(i):
 def modulepage(m):
  mid=m['id'];i=int(mid[0]);title=m['title']
  body=f'<div class="breadcrumb"><a href="../../index.html">Início</a> / <a href="index.html">{TRACKS[i-1][0]}</a> / Módulo {mid.replace("-",".")}</div><header class="hero"><span class="pill">MÓDULO {mid.replace("-",".")}</span><h1>{title}</h1><p class="lead">{m["desc"]}</p><p><strong>Ao final:</strong> {m["goal"]}</p></header>'+stats([('6','tópicos'),(str(m['minutes'])+' min','estimativa com prática'),('6','exercícios comentados'),('1','checagem final')])
- body+='<div class="reading-layout"><aside class="toc" data-inema-toc aria-label="Índice do módulo"><h2>Neste módulo</h2><span data-inema-section-counter>Seção 1 de 6</span><ol>'+''.join(f'<li><a href="#topico-{j}">{j}. {t["title"]}</a></li>' for j,t in enumerate(m['topics'],1))+'</ol>'+meter('modulo:'+mid)+'<p class="muted">Selecione um trecho das explicações para grifar ou anotar.</p></aside>'+f'<article class="lesson-content" data-inema-module="{mid}" data-inema-track="{i}">'
+ body+='<div class="reading-layout"><aside class="toc" data-ARCKHÉ-toc aria-label="Índice do módulo"><h2>Neste módulo</h2><span data-ARCKHÉ-section-counter>Seção 1 de 6</span><ol>'+''.join(f'<li><a href="#topico-{j}">{j}. {t["title"]}</a></li>' for j,t in enumerate(m['topics'],1))+'</ol>'+meter('modulo:'+mid)+'<p class="muted">Selecione um trecho das explicações para grifar ou anotar.</p></aside>'+f'<article class="lesson-content" data-ARCKHÉ-module="{mid}" data-ARCKHÉ-track="{i}">'
  for j,t in enumerate(m['topics'],1):
   tid=f'modulo-{mid}#topico-{j}';bid=f'm{mid}-t{j}'
-  body+=f'<section class="lesson" id="topico-{j}" data-inema-topic="{tid}"><div class="lesson-head"><span class="circle">{j}</span><h2>{t["title"]}</h2></div>'
+  body+=f'<section class="lesson" id="topico-{j}" data-ARCKHÉ-topic="{tid}"><div class="lesson-head"><span class="circle">{j}</span><h2>{t["title"]}</h2></div>'
   body+=diagram(t['labels'],t['caption'],f'd{mid}-{j}',i,t['kind'])
-  body+=f'<div class="inema-prose"><h3>O que é</h3><p id="{bid}-p1" data-inema-block="{bid}-p1">{t["what"]}</p><h3>Por que aprender</h3><p id="{bid}-p2" data-inema-block="{bid}-p2">{t["why"]}</p><h3>Conceitos-chave</h3></div><div class="key-grid">'
+  body+=f'<div class="ARCKHÉ-prose"><h3>O que é</h3><p id="{bid}-p1" data-ARCKHÉ-block="{bid}-p1">{t["what"]}</p><h3>Por que aprender</h3><p id="{bid}-p2" data-ARCKHÉ-block="{bid}-p2">{t["why"]}</p><h3>Conceitos-chave</h3></div><div class="key-grid">'
   for key in t['keys']:
    a,_,b=key.partition(':');body+=f'<div class="key"><strong>{a}</strong>{b.strip()}</div>'
   body+='</div>'
@@ -128,9 +128,9 @@ def modulepage(m):
    body+='<div class="timeline"><h3>Do conceito à ação</h3><ol>'+''.join(f'<li>{e(s)}</li>' for s in [t['labels'][0]+': identificar a condição inicial.',t['labels'][1]+': aplicar a decisão descrita.',t['labels'][2]+': conferir o efeito no exemplo.',t['labels'][3]+': registrar a evidência de saída.'])+'</ol></div>'
   body+=f'<div class="comparison"><div class="compare-good"><h3>✓ Faça assim</h3><p>{t["do"]}</p></div><div class="compare-bad"><h3>✗ Evite este erro</h3><p>{t["avoid"]}</p></div></div>'
   if j in [1,4]:body+=f'<aside class="tip"><strong>Leve para o seu agente.</strong> {t["caption"]} Use essa ideia para revisar a ficha do seu agente antes de avançar.</aside>'
-  body+=f'<div class="practice"><h3>Pratique antes de revelar</h3><p>{t["exercise"]}</p><details><summary>Ver resposta comentada</summary><p>{t["answer"]}</p></details></div><div class="read-controls"><button data-inema-read-toggle aria-pressed="false"><span aria-hidden="true">✓</span><span data-inema-read-label>Marcar como lido</span></button><button data-inema-doubt-toggle aria-pressed="false">Tenho uma dúvida</button></div></section>'
+  body+=f'<div class="practice"><h3>Pratique antes de revelar</h3><p>{t["exercise"]}</p><details><summary>Ver resposta comentada</summary><p>{t["answer"]}</p></details></div><div class="read-controls"><button data-ARCKHÉ-read-toggle aria-pressed="false"><span aria-hidden="true">✓</span><span data-ARCKHÉ-read-label>Marcar como lido</span></button><button data-ARCKHÉ-doubt-toggle aria-pressed="false">Tenho uma dúvida</button></div></section>'
  question,opts,answer,expl=m['quiz'];qid='q-'+mid
- body+=f'<section class="quiz" data-inema-check="{qid}"><span class="eyebrow">CHECAGEM SEM BLOQUEIO</span><h2>Confira seu entendimento</h2><p>{question}</p><div class="quiz-options">'+''.join(f'<button data-inema-check-option="{n}">{e(o)}</button>' for n,o in enumerate(opts))+'</div><div data-inema-check-feedback role="status" aria-live="polite"></div></section>'
+ body+=f'<section class="quiz" data-ARCKHÉ-check="{qid}"><span class="eyebrow">CHECAGEM SEM BLOQUEIO</span><h2>Confira seu entendimento</h2><p>{question}</p><div class="quiz-options">'+''.join(f'<button data-ARCKHÉ-check-option="{n}">{e(o)}</button>' for n,o in enumerate(opts))+'</div><div data-ARCKHÉ-check-feedback role="status" aria-live="polite"></div></section>'
  body+=f'<section class="module-summary"><h2>O que você leva deste módulo</h2><p>{m["goal"]}</p><ul>'+''.join(f'<li>{t["title"]}.</li>' for t in m['topics'])+'</ul><p>Próxima ação: aplique o que aprendeu na ficha do seu agente e anote o que ainda precisa de revisão.</p></section>'
  idx=MODULES.index(m);body+='<div class="actions"><a class="btn" href="index.html">← Mapa da trilha</a>'
  if idx<len(MODULES)-1:
