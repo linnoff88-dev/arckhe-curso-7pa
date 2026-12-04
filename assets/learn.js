@@ -1,11 +1,11 @@
 /*!
- * ARCKHê learn.js ê¢â¬â camada de aprendizagem v2 (formato-curso-v2)
+ * ARCKHê learn.js — camada de aprendizagem v2 (formato-curso-v2)
  * ------------------------------------------------------------------
  * Namespace unico: window.ARCKHê (IIFE inline, sem build, sem deps).
  * Enhancement progressivo: se isto quebrar ou o localStorage estiver
  * bloqueado, o curso continua 100% legivel. Toda I/O em wrappers
- * no-throw; falha sempre para o estado seguro. Modelo de dados = êÂ§1
- * do DESIGN-SPEC; API = êÂ§2; markup = êÂ§4.
+ * no-throw; falha sempre para o estado seguro. Modelo de dados = §1
+ * do DESIGN-SPEC; API = §2; markup = §4.
  *
  * Chaves localStorage:
  *   ARCKHê.<courseId>.read   { "modulo-1-1#topico-3": true, ... }
@@ -29,7 +29,7 @@
 
   var SCHEMA_VERSION = 1;
 
-  // Nomes canonicos das CSS vars (espelham êÂ§3.5 / learn.css).
+  // Nomes canonicos das CSS vars (espelham §3.5 / learn.css).
   var coreVars = {
     fontScale: '--ARCKHê-font-scale',   // multiplicador no :root (1 | 1.12 | 1.25)
     measure: '--measure',              // largura da prosa (ch)
@@ -94,7 +94,7 @@
   };
 
   // ===================================================================
-  // 1. UTILITARIOS BLINDADOS (êÂ§2.10) ê¢â¬â nao-publicos, no-throw
+  // 1. UTILITARIOS BLINDADOS (§2.10) — nao-publicos, no-throw
   // ===================================================================
 
   function warn() {
@@ -313,7 +313,7 @@
   function setMeta(o) { return storageSet(key('meta'), o); }
 
   // ===================================================================
-  // 3. PREFS / TEMA (êÂ§2.8, êÂ§3) ê¢â¬â global ARCKHê.prefs + fallback legado
+  // 3. PREFS / TEMA (§2.8, §3) — global ARCKHê.prefs + fallback legado
   // ===================================================================
 
   function migratePrefs(p) {
@@ -397,7 +397,7 @@
       // CSS vars (leitura).
       var st = html.style;
       st.setProperty(coreVars.fontScale, (p.fontScale / 100).toString());
-      // font-size do :root em % (resto em rem escala junto) ê¢â¬â nunca px
+      // font-size do :root em % (resto em rem escala junto) — nunca px
       st.setProperty('font-size', p.fontScale + '%');
       st.setProperty(coreVars.measure, p.lineWidth + 'ch');
       st.setProperty(coreVars.leading, p.leading.toString());
@@ -416,7 +416,7 @@
           : '"Inter", system-ui, sans-serif');
       st.setProperty(coreVars.fontBody, fam);
 
-      // Acento (HSL) ê¢â¬â travado na familia ARCKHê.
+      // Acento (HSL) — travado na familia ARCKHê.
       var a = ACCENTS[p.accent] || ACCENTS.emerald;
       st.setProperty(coreVars.accentH, a.h + '');
       st.setProperty(coreVars.accentS, a.s + '%');
@@ -463,7 +463,7 @@
   }
 
   // ===================================================================
-  // 4. PROGRESSO (derivado do DOM) ê¢â¬â êÂ§2.2
+  // 4. PROGRESSO (derivado do DOM) — §2.2
   // ===================================================================
 
   // Lista todos os ids de topico (data-ARCKHê-topic) no DOM, com escopo.
@@ -514,7 +514,7 @@
   // Cada pagina pode declarar a estrutura COMPLETA do curso via
   //   <script type="application/json" data-ARCKHê-manifest>{...}</script>
   // ou window.ARCKHê_MANIFEST. Sem manifesto, o progresso degrada para o DOM
-  // da pagina atual (so o modulo corrente) ê¢â¬â por isso a agregacao curso/trilha
+  // da pagina atual (so o modulo corrente) — por isso a agregacao curso/trilha
   // entre paginas SO funciona com manifesto.
   var _manifest; // undefined = nao tentou; null = ausente
   function getManifest() {
@@ -717,7 +717,7 @@
   }
 
   // ===================================================================
-  // 5. DUVIDA ê¢â¬â êÂ§2.3
+  // 5. DUVIDA — §2.3
   // ===================================================================
 
   function toggleDoubt(itemId) {
@@ -790,7 +790,7 @@
   }
 
   // ===================================================================
-  // 6. NOTAS / HIGHLIGHT ê¢â¬â êÂ§2.4 (TreeWalker, nunca surroundContents)
+  // 6. NOTAS / HIGHLIGHT — §2.4 (TreeWalker, nunca surroundContents)
   // ===================================================================
 
   // Acha o bloco anotavel (data-ARCKHê-block) que contem o node.
@@ -923,7 +923,7 @@
     return rec.id;
   }
 
-  // Re-ancoragem por busca literal do quote (fallbacks êÂ§1.4).
+  // Re-ancoragem por busca literal do quote (fallbacks §1.4).
   function applyByQuote(block, rec) {
     var text = block.textContent || '';
     var idx = text.indexOf(rec.quote);
@@ -1205,7 +1205,7 @@
   }
 
   // ===================================================================
-  // 7. JORNADA ê¢â¬â êÂ§2.5 (modal acessivel)
+  // 7. JORNADA — §2.5 (modal acessivel)
   // ===================================================================
 
   function getFocusable(root) {
@@ -1584,7 +1584,7 @@
 
   function truncate(s, n) {
     s = String(s);
-    return s.length > n ? s.slice(0, n - 1) + 'ê¢â¬Â¦' : s;
+    return s.length > n ? s.slice(0, n - 1) + '…' : s;
   }
 
   // pula para um item (topico ou nota) por ancora estavel
@@ -1648,7 +1648,7 @@
   }
 
   // ===================================================================
-  // 8. CONTINUAR DE ONDE PAREI ê¢â¬â êÂ§2.6
+  // 8. CONTINUAR DE ONDE PAREI — §2.6
   // ===================================================================
 
   function saveCheckpoint(topicId) {
@@ -1698,7 +1698,7 @@
   }
 
   // ===================================================================
-  // 9. EXPORT / IMPORT ê¢â¬â êÂ§2.7 (round-trip lossless)
+  // 9. EXPORT / IMPORT — §2.7 (round-trip lossless)
   // ===================================================================
 
   function buildExportObject() {
@@ -1794,7 +1794,7 @@
         });
       });
     }
-    if (!valid) { res.errors.push('Arquivo incompatêÂ­vel: curso, versêÂ£o ou estrutura invêÂ¡lida.'); return res; }
+    if (!valid) { res.errors.push('Arquivo incompatível: curso, versão ou estrutura inválida.'); return res; }
     var extra = storageGet(key('extra'), {});
     Object.keys(parsed).forEach(function (k) { if (['schemaVersion','courseId','exportedAt','read','doubts','notes','checks','meta'].indexOf(k) < 0) extra[k] = parsed[k]; });
 
@@ -1882,7 +1882,7 @@
   }
 
   // ===================================================================
-  // 10. CHECAGEM LEVE ê¢â¬â êÂ§2.9 (nunca bloqueia)
+  // 10. CHECAGEM LEVE — §2.9 (nunca bloqueia)
   // ===================================================================
 
   function registerCheck(id, def) {
@@ -1902,7 +1902,7 @@
     if (def) correct = (choice === def.answer);
     checks[id] = { choice: choice, correct: correct, ts: Date.now() };
     setChecks(checks);
-    // feedback explicativo por opcao ê¢â¬â NUNCA bloqueia avanco
+    // feedback explicativo por opcao — NUNCA bloqueia avanco
     paintCheckFeedback(id, choice, correct, def);
     emit('progress', { kind: 'check', id: id, correct: correct });
     return { correct: correct };
@@ -1935,7 +1935,7 @@
   }
 
   // ===================================================================
-  // 11. SELETOR DE APARENCIA (popover na nav) ê¢â¬â êÂ§3.8
+  // 11. SELETOR DE APARENCIA (popover na nav) — §3.8
   // ===================================================================
 
   function syncAppearanceUI() {
@@ -2265,7 +2265,7 @@
   }
 
   // ===================================================================
-  // 13. INIT ê¢â¬â idempotente e re-entrant
+  // 13. INIT — idempotente e re-entrant
   // ===================================================================
 
   function init(opts) {

@@ -1,16 +1,15 @@
 <!DOCTYPE html>
 <html class="dark" lang="pt-BR">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <script>
 (function () {
   try {
     var html = document.documentElement;
-    var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+    var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
     function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
     var p = clone(DEF);
     try {
-      var raw = localStorage.getItem('ARCKHÉ.prefs');
+      var raw = localStorage.getItem('inema.prefs');
       if (raw) {
         var parsed = JSON.parse(raw);
         if (parsed && typeof parsed === 'object') {
@@ -20,19 +19,19 @@
         // fallback ao tema legado do v1
         var legacy = localStorage.getItem('theme');
         if (legacy === 'light') p.theme = 'claro';
-        else if (legacy === 'dark') p.theme = 'ARCKHÉ-dark';
+        else if (legacy === 'dark') p.theme = 'inema-dark';
       }
     } catch (e) { p = clone(DEF); }
 
     // mapa tema -> (.dark on/off, data-theme, color-scheme)
     var THEMES = {
-      'ARCKHÉ-dark': { dark: true,  attr: null,        cs: 'dark'  },
+      'inema-dark': { dark: true,  attr: null,        cs: 'dark'  },
       'claro':      { dark: false, attr: null,        cs: 'light' },
       'sepia':      { dark: false, attr: 'sepia',     cs: 'light' },
       'foco':       { dark: null,  attr: 'foco',      cs: null    },  // herda eixo atual
       'contraste':  { dark: true,  attr: 'contraste', cs: 'dark'  }
     };
-    var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
+    var t = THEMES[p.theme] || THEMES['inema-dark'];
 
     if (t.dark === true) html.classList.add('dark');
     else if (t.dark === false) html.classList.remove('dark');
@@ -49,7 +48,7 @@
     // variaveis de leitura (espelham learn.js / learn.css) ANTES do paint
     var s = html.style;
     var scale = (+p.fontScale || 100);
-    s.setProperty('--ARCKHÉ-font-scale', (scale / 100).toString());
+    s.setProperty('--inema-font-scale', (scale / 100).toString());
     s.setProperty('font-size', scale + '%');               // :root em %, nunca px
     s.setProperty('--measure', (+p.lineWidth || 68) + 'ch');
     s.setProperty('--lh-body', (+p.leading || 1.7).toString());
@@ -77,60 +76,31 @@
 </script>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>O segredo: vocêÂª jêÂ¡ sabe isso | GestêÂ£o de Agentes de IA êÂ· ARCKHÉ</title>
-<meta content="Curso de gestêÂ£o de agentes de IA: intenêÂ§êÂ£o, contexto, dados, critêÂ©rio de sucesso, autonomia com limites, observaêÂ§êÂ£o e supervisêÂ£o humana. Com a Ficha do Agente, galeria de casos e projeto final." name="description"/>
-<meta content="gestao-agentes-7pa" name="ARCKHÉ-course"/>
+<title>O segredo: você já sabe isso | Gestão de Agentes de IA · ARCKHÉ AI</title>
+<meta content="Curso de gestão de agentes de IA: intenção, contexto, dados, critério de sucesso, autonomia com limites, observação e supervisão humana. Com a Ficha do Agente, galeria de casos e projeto final." name="description"/>
+<meta content="gestao-agentes-7pa" name="inema-course"/>
 <meta content="../../" name="course-root"/>
-<script data-ARCKHÉ-manifest="" type="application/json">{"course": "gestao-agentes-7pa", "tracks": [{"n": "1", "title": "A virada", "modules": [{"id": "1-1", "title": "Da ferramenta êÂ  equipe", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separe o marketing do mêÂ©todo", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bem", "modules": [{"id": "2-1", "title": "IntenêÂ§êÂ£o e contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Dados confiêÂ¡veis e critêÂ©rio de sucesso", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomia e supervisêÂ£o", "modules": [{"id": "3-1", "title": "Autonomia com limites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "ObservaêÂ§êÂ£o e supervisêÂ£o", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "O segredo e o projeto", "modules": [{"id": "4-1", "title": "O segredo: vocêÂª jêÂ¡ sabe isso", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Projeto final: seu agente em produêÂ§êÂ£o", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
+<script data-inema-manifest="" type="application/json">{"course": "gestao-agentes-7pa", "tracks": [{"n": "1", "title": "A virada", "modules": [{"id": "1-1", "title": "Da ferramenta à equipe", "topics": 6, "href": "curso/trilha1/modulo-1-1.html"}, {"id": "1-2", "title": "Separe o marketing do método", "topics": 6, "href": "curso/trilha1/modulo-1-2.html"}]}, {"n": "2", "title": "Delegar bem", "modules": [{"id": "2-1", "title": "Intenção e contexto", "topics": 6, "href": "curso/trilha2/modulo-2-1.html"}, {"id": "2-2", "title": "Dados confiáveis e critério de sucesso", "topics": 6, "href": "curso/trilha2/modulo-2-2.html"}]}, {"n": "3", "title": "Autonomia e supervisão", "modules": [{"id": "3-1", "title": "Autonomia com limites", "topics": 6, "href": "curso/trilha3/modulo-3-1.html"}, {"id": "3-2", "title": "Observação e supervisão", "topics": 6, "href": "curso/trilha3/modulo-3-2.html"}]}, {"n": "4", "title": "O segredo e o projeto", "modules": [{"id": "4-1", "title": "O segredo: você já sabe isso", "topics": 6, "href": "curso/trilha4/modulo-4-1.html"}, {"id": "4-2", "title": "Projeto final: seu agente em produção", "topics": 6, "href": "curso/trilha4/modulo-4-2.html"}]}]}</script>
 <link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="../../assets/course.css" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
 <link href="../../assets/patches.css" rel="stylesheet"/>
-<link href="https://linnoff88-dev.github.io/arckhe-curso-7pa/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-7pa/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-7pa/" hreflang="es" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-7pa/" hreflang="x-default" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-curso-7pa/" rel="canonical"/><style id="course-language-css">[data-course-languages]{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:1.25rem;padding:.65rem;justify-content:center;background:#111827;color:#f3f4f6}[data-course-languages] a{color:inherit;font:14px system-ui}[data-course-languages] [aria-current]{font-weight:bold;text-decoration:underline}[data-course-languages] a:focus-visible{outline:2px solid #697B93;outline-offset:4px}body{padding-bottom:75px}
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
+<link href="https://inematds.github.io/curso-7pa/curso/trilha4/modulo-4-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/curso-7pa/en/curso/trilha4/modulo-4-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/curso-7pa/es/curso/trilha4/modulo-4-1.html" hreflang="es" rel="alternate"/><link href="https://inematds.github.io/curso-7pa/curso/trilha4/modulo-4-1.html" hreflang="x-default" rel="alternate"/><link href="https://inematds.github.io/curso-7pa/curso/trilha4/modulo-4-1.html" rel="canonical"/><style id="course-language-css">[data-course-languages]{position:fixed;bottom:0;left:0;right:0;z-index:60;display:flex;gap:1.25rem;padding:.65rem;justify-content:center;background:#111827;color:#f3f4f6}[data-course-languages] a{color:inherit;font:14px system-ui}[data-course-languages] [aria-current]{font-weight:bold;text-decoration:underline}[data-course-languages] a:focus-visible{outline:2px solid #38bdf8;outline-offset:4px}body{padding-bottom:75px}</style></head>
 <body class="track-4">
-<a class="skip" href="#conteudo">Pular para o conteêÂºdo</a>
-<nav aria-label="NavegaêÂ§êÂ£o principal" class="site-nav">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<nav aria-label="Navegação principal" class="site-nav">
 <div class="wrap nav-row">
-<a aria-label="7 PrincêÂ­pios, inêÂ­cio" class="brand" href="../../index.html">
+<a aria-label="7 Princípios, início" class="brand" href="../../index.html">
 <svg aria-hidden="true" fill="none" viewbox="0 0 32 32">
 <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2.2"></circle>
 <circle cx="16" cy="16" fill="currentColor" r="3.2"></circle>
 <path d="M16 4v5M16 23v5M4 16h5M23 16h5" stroke="currentColor" stroke-width="2.2"></path>
 </svg>
-<span class="brand-name">7 PRINCêÂPIOS</span>
+<span class="brand-name">7 PRINCÍPIOS</span>
 </a>
-<a class="text-sky-400" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">ARCKHÉ AI</a>
+<a class="text-sky-400" href="https://linnoff88-dev.github.io/arckhe-curso-7pa" rel="noopener" target="_blank">ARCKHÉ AI.CLUB</a>
 <span aria-hidden="true" class="nav-sep">-</span>
-<a class="nav-pro text-amber-700 dark:text-slate-300" href="https://linnoff88-dev.github.io/arckhe-ai/" rel="noopener" target="_blank">PRO</a>
+<a class="nav-pro text-amber-700 dark:text-slate-300" href="https://linnoff88-dev.github.io/arckhe-curso-7pa" rel="noopener" target="_blank">PRO</a>
 <div class="nav-links">
 <a class="" href="../../curso/trilha1/index.html">
 <span class="nav-full">A virada</span>
@@ -141,7 +111,7 @@
 <span class="nav-short">T2</span>
 </a>
 <a class="" href="../../curso/trilha3/index.html">
-<span class="nav-full">Autonomia e supervisêÂ£o</span>
+<span class="nav-full">Autonomia e supervisão</span>
 <span class="nav-short">T3</span>
 </a>
 <a aria-current="page" class="active" href="../../curso/trilha4/index.html">
@@ -159,90 +129,90 @@
 </nav>
 <div class="wrap studybar">
 <div class="tools">
-<button data-ARCKHÉ-journey-open="">Minha jornada</button>
+<button data-inema-journey-open="">Minha jornada</button>
 <button data-course-resume="">Continuar leitura</button>
 <div class="appearance-wrap">
-<button aria-controls="appearance" aria-expanded="false" data-ARCKHÉ-appearance-toggle="#appearance">AparêÂªncia</button>
-<div class="ARCKHÉ-appearance-pop" data-ARCKHÉ-appearance="" data-open="false" id="appearance">
+<button aria-controls="appearance" aria-expanded="false" data-inema-appearance-toggle="#appearance">Aparência</button>
+<div class="inema-appearance-pop" data-inema-appearance="" data-open="false" id="appearance">
 <h3>Tema</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-theme="ARCKHÉ-dark">Escuro</button>
-<button aria-pressed="false" data-ARCKHÉ-set-theme="claro">Claro</button>
-<button aria-pressed="false" data-ARCKHÉ-set-theme="sepia">SêÂ©pia</button>
-<button aria-pressed="false" data-ARCKHÉ-set-theme="foco">Foco</button>
-<button aria-pressed="false" data-ARCKHÉ-set-theme="contraste">Alto contraste</button>
+<div class="inema-segment">
+<button aria-pressed="false" data-inema-set-theme="inema-dark">Escuro</button>
+<button aria-pressed="false" data-inema-set-theme="claro">Claro</button>
+<button aria-pressed="false" data-inema-set-theme="sepia">Sépia</button>
+<button aria-pressed="false" data-inema-set-theme="foco">Foco</button>
+<button aria-pressed="false" data-inema-set-theme="contraste">Alto contraste</button>
 </div>
 <h3>Fonte</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-font="inter">Inter / sistema</button>
-<button aria-pressed="false" data-ARCKHÉ-set-font="system">Sistema</button>
-<button aria-pressed="false" data-ARCKHÉ-set-font="leitura">Leitura</button>
+<div class="inema-segment">
+<button aria-pressed="false" data-inema-set-font="inter">Inter / sistema</button>
+<button aria-pressed="false" data-inema-set-font="system">Sistema</button>
+<button aria-pressed="false" data-inema-set-font="leitura">Leitura</button>
 </div>
 <h3>Tamanho</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-fontscale="100">100%</button>
-<button aria-pressed="false" data-ARCKHÉ-set-fontscale="112">112%</button>
-<button aria-pressed="false" data-ARCKHÉ-set-fontscale="125">125%</button>
+<div class="inema-segment">
+<button aria-pressed="false" data-inema-set-fontscale="100">100%</button>
+<button aria-pressed="false" data-inema-set-fontscale="112">112%</button>
+<button aria-pressed="false" data-inema-set-fontscale="125">125%</button>
 </div>
 <h3>Largura de texto</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-linewidth="60">Estreita</button>
-<button aria-pressed="false" data-ARCKHÉ-set-linewidth="68">MêÂ©dia</button>
-<button aria-pressed="false" data-ARCKHÉ-set-linewidth="75">Larga</button>
+<div class="inema-segment">
+<button aria-pressed="false" data-inema-set-linewidth="60">Estreita</button>
+<button aria-pressed="false" data-inema-set-linewidth="68">Média</button>
+<button aria-pressed="false" data-inema-set-linewidth="75">Larga</button>
 </div>
 <h3>Entrelinha</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-leading="1.45">Compacta</button>
-<button aria-pressed="false" data-ARCKHÉ-set-leading="1.7">ConfortêÂ¡vel</button>
+<div class="inema-segment">
+<button aria-pressed="false" data-inema-set-leading="1.45">Compacta</button>
+<button aria-pressed="false" data-inema-set-leading="1.7">Confortável</button>
 </div>
 <h3>Acento dos controles</h3>
-<div class="ARCKHÉ-segment">
-<button aria-pressed="false" data-ARCKHÉ-set-accent="emerald">Verde</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="blue">Azul</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="purple">Roxo</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="amber">êâmbar</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="teal">Turquesa</button>
-<button aria-pressed="false" data-ARCKHÉ-set-accent="rose">Rosa</button>
+<div class="inema-segment">
+<button aria-pressed="false" data-inema-set-accent="emerald">Verde</button>
+<button aria-pressed="false" data-inema-set-accent="blue">Azul</button>
+<button aria-pressed="false" data-inema-set-accent="purple">Roxo</button>
+<button aria-pressed="false" data-inema-set-accent="amber">Âmbar</button>
+<button aria-pressed="false" data-inema-set-accent="teal">Turquesa</button>
+<button aria-pressed="false" data-inema-set-accent="rose">Rosa</button>
 </div>
 </div>
 </div>
 </div>
-<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="curso" role="progressbar">
+<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="curso" role="progressbar">
 <div class="meter-top">
-<span data-ARCKHÉ-meter-frac="">0 de 0</span>
-<span data-ARCKHÉ-meter-pct="">0%</span>
+<span data-inema-meter-frac="">0 de 0</span>
+<span data-inema-meter-pct="">0%</span>
 </div>
-<div class="ARCKHÉ-bar">
-<div data-ARCKHÉ-meter-fill="">
+<div class="inema-bar">
+<div data-inema-meter-fill="">
 </div>
 </div>
 </div>
 </div>
 <noscript>
-<p class="wrap no-script">VocêÂª pode ler todas as aulas sem JavaScript. Progresso, notas e controles de aparêÂªncia precisam de JavaScript.</p>
+<p class="wrap no-script">Você pode ler todas as aulas sem JavaScript. Progresso, notas e controles de aparência precisam de JavaScript.</p>
 </noscript>
 <main class="wrap" id="conteudo">
 <div class="breadcrumb">
-<a href="../../index.html">InêÂ­cio</a> / <a href="index.html">O segredo e o projeto</a> / MêÂ³dulo 4.1</div>
+<a href="../../index.html">Início</a> / <a href="index.html">O segredo e o projeto</a> / Módulo 4.1</div>
 <header class="hero">
-<span class="pill">MêâDULO 4.1</span>
-<h1>O segredo: vocêÂª jêÂ¡ sabe isso</h1>
-<p class="lead">Descubra que os 7 princêÂ­pios sêÂ£o gestêÂ£o de gente escrita para quem nêÂ£o deduz nada.</p>
+<span class="pill">MÓDULO 4.1</span>
+<h1>O segredo: você já sabe isso</h1>
+<p class="lead">Descubra que os 7 princípios são gestão de gente escrita para quem não deduz nada.</p>
 <p>
-<strong>Ao final:</strong> Reconhecer cada princêÂ­pio numa prêÂ¡tica de gestêÂ£o que vocêÂª jêÂ¡ usa e traduzi-la em instruêÂ§êÂ£o escrita para um agente, inclusive num agente de cêÂ³digo.</p>
+<strong>Ao final:</strong> Reconhecer cada princípio numa prática de gestão que você já usa e traduzi-la em instrução escrita para um agente, inclusive num agente de código.</p>
 </header>
 <div class="stats">
 <div class="stat">
 <strong>6</strong>
-<span>têÂ³picos</span>
+<span>tópicos</span>
 </div>
 <div class="stat">
 <strong>50 min</strong>
-<span>estimativa com prêÂ¡tica</span>
+<span>estimativa com prática</span>
 </div>
 <div class="stat">
 <strong>6</strong>
-<span>exercêÂ­cios comentados</span>
+<span>exercícios comentados</span>
 </div>
 <div class="stat">
 <strong>1</strong>
@@ -250,53 +220,53 @@
 </div>
 </div>
 <div class="reading-layout">
-<aside aria-label="êÂndice do mêÂ³dulo" class="toc" data-ARCKHÉ-toc="">
-<h2>Neste mêÂ³dulo</h2>
-<span data-ARCKHÉ-section-counter="">SeêÂ§êÂ£o 1 de 6</span>
+<aside aria-label="Índice do módulo" class="toc" data-inema-toc="">
+<h2>Neste módulo</h2>
+<span data-inema-section-counter="">Seção 1 de 6</span>
 <ol>
 <li>
-<a href="#topico-1">1. êâ° gestêÂ£o de gente com outro nome</a>
+<a href="#topico-1">1. É gestão de gente com outro nome</a>
 </li>
 <li>
-<a href="#topico-2">2. O que o agente nêÂ£o ê¢â¬Åpega no arê¢â¬Â</a>
+<a href="#topico-2">2. O que o agente não “pega no ar”</a>
 </li>
 <li>
-<a href="#topico-3">3. Quem programa com agentes jêÂ¡ vive isso</a>
+<a href="#topico-3">3. Quem programa com agentes já vive isso</a>
 </li>
 <li>
-<a href="#topico-4">4. Modos de permissêÂ£o sêÂ£o a escada N0ê¢â¬âN4 com botêÂ£o</a>
+<a href="#topico-4">4. Modos de permissão são a escada N0–N4 com botão</a>
 </li>
 <li>
-<a href="#topico-5">5. InstruêÂ§êÂµes, testes e hooks: o mêÂ©todo em produêÂ§êÂ£o</a>
+<a href="#topico-5">5. Instruções, testes e hooks: o método em produção</a>
 </li>
 <li>
-<a href="#topico-6">6. O gargalo êÂ© clareza, nêÂ£o a IA</a>
+<a href="#topico-6">6. O gargalo é clareza, não a IA</a>
 </li>
 </ol>
-<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-ARCKHÉ-meter="modulo:4-1" role="progressbar">
+<div aria-label="Progresso de leitura" aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="meter" data-inema-meter="modulo:4-1" role="progressbar">
 <div class="meter-top">
-<span data-ARCKHÉ-meter-frac="">0 de 0</span>
-<span data-ARCKHÉ-meter-pct="">0%</span>
+<span data-inema-meter-frac="">0 de 0</span>
+<span data-inema-meter-pct="">0%</span>
 </div>
-<div class="ARCKHÉ-bar">
-<div data-ARCKHÉ-meter-fill="">
+<div class="inema-bar">
+<div data-inema-meter-fill="">
 </div>
 </div>
 </div>
-<p class="muted">Selecione um trecho das explicaêÂ§êÂµes para grifar ou anotar.</p>
+<p class="muted">Selecione um trecho das explicações para grifar ou anotar.</p>
 </aside>
-<article class="lesson-content" data-ARCKHÉ-module="4-1" data-ARCKHÉ-track="4">
-<section class="lesson" data-ARCKHÉ-topic="modulo-4-1#topico-1" id="topico-1">
+<article class="lesson-content" data-inema-module="4-1" data-inema-track="4">
+<section class="lesson" data-inema-topic="modulo-4-1#topico-1" id="topico-1">
 <div class="lesson-head">
 <span class="circle">1</span>
-<h2>êâ° gestêÂ£o de gente com outro nome</h2>
+<h2>É gestão de gente com outro nome</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Cargo e onboarding ê¢â â Sistema oficial e metas ê¢â â AlêÂ§ada ê¢â â RelatêÂ³rio e 1:1" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Cargo e onboarding → Sistema oficial e metas → Alçada → Relatório e 1:1" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-1-1-grid" patternunits="userSpaceOnUse" width="24">
-<circle cx="2" cy="2" fill="#AA85B1" opacity=".13" r="1"></circle>
+<circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
 </pattern>
 <filter id="d4-1-1-glow">
 <fegaussianblur result="b" stddeviation="1.8"></fegaussianblur>
@@ -306,111 +276,111 @@
 </femerge>
 </filter>
 <marker id="d4-1-1-arrow" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3.5">
-<path d="M0 0 7 3.5 0 7" fill="#AA85B1"></path>
+<path d="M0 0 7 3.5 0 7" fill="#fbbf24"></path>
 </marker>
 </defs>
 <rect fill="#0f172a" height="200" width="720"></rect>
 <rect fill="url(#d4-1-1-grid)" height="200" width="720"></rect>
-<path d="M175 100 H193" fill="none" marker-end="url(#d4-1-1-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M175 100 H193" fill="none" marker-end="url(#d4-1-1-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" filter="url(#d4-1-1-glow)" height="74" rx="10" stroke="#AA85B1" stroke-width="2" width="150" x="20" y="63"></rect>
+<rect fill="#111827" filter="url(#d4-1-1-glow)" height="74" rx="10" stroke="#fbbf24" stroke-width="2" width="150" x="20" y="63"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="95.0" y="105.0">Cargo e onboarding</text>
 </g>
-<path d="M350 100 H368" fill="none" marker-end="url(#d4-1-1-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M350 100 H368" fill="none" marker-end="url(#d4-1-1-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="74" rx="10" stroke="#697B93" stroke-width="2" width="150" x="195" y="63"></rect>
+<rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="195" y="63"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="270.0" y="96.0">Sistema oficial e</text>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="270.0" y="115.0">metas</text>
 </g>
-<path d="M525 100 H543" fill="none" marker-end="url(#d4-1-1-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M525 100 H543" fill="none" marker-end="url(#d4-1-1-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="74" rx="10" stroke="#697B93" stroke-width="2" width="150" x="370" y="63"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="105.0">AlêÂ§ada</text>
+<rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="370" y="63"></rect>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="105.0">Alçada</text>
 </g>
 <g>
-<rect fill="#111827" height="74" rx="10" stroke="#697B93" stroke-width="2" width="150" x="545" y="63"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="620.0" y="105.0">RelatêÂ³rio e 1:1</text>
+<rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="545" y="63"></rect>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="620.0" y="105.0">Relatório e 1:1</text>
 </g>
 </svg>
 </div>
-<figcaption>Cada princêÂ­pio do agente tem um par conhecido na gestêÂ£o de pessoas, na mesma ordem em que vocêÂª contrata, orienta, cobra e avalia.</figcaption>
+<figcaption>Cada princípio do agente tem um par conhecido na gestão de pessoas, na mesma ordem em que você contrata, orienta, cobra e avalia.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que êÂ©</h3>
-<p data-ARCKHÉ-block="m4-1-t1-p1" id="m4-1-t1-p1">Troque a palavra ê¢â¬Åagenteê¢â¬Â por ê¢â¬ÅfuncionêÂ¡rio novoê¢â¬Â e releia os 7 princêÂ­pios: nenhum soa estranho para quem jêÂ¡ liderou alguêÂ©m. IntenêÂ§êÂ£o êÂ© a descriêÂ§êÂ£o do cargo; contexto êÂ© o onboarding; dados sêÂ£o o sistema oficial; critêÂ©rio sêÂ£o metas; autonomia êÂ© a alêÂ§ada; observaêÂ§êÂ£o êÂ© o relatêÂ³rio; supervisêÂ£o êÂ© a reuniêÂ£o 1:1. O relatêÂ³rio sobre ê¢â¬Ånova era da IAê¢â¬Â deu nome novo a prêÂ¡ticas antigas.</p>
+<div class="inema-prose">
+<h3>O que é</h3>
+<p data-inema-block="m4-1-t1-p1" id="m4-1-t1-p1">Troque a palavra “agente” por “funcionário novo” e releia os 7 princípios: nenhum soa estranho para quem já liderou alguém. Intenção é a descrição do cargo; contexto é o onboarding; dados são o sistema oficial; critério são metas; autonomia é a alçada; observação é o relatório; supervisão é a reunião 1:1. O relatório sobre “nova era da IA” deu nome novo a práticas antigas.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m4-1-t1-p2" id="m4-1-t1-p2">Quem acha que gerenciar agentes exige aprender tudo do zero trava antes de comeêÂ§ar. Perceber que vocêÂª jêÂ¡ sabe boa parte do mêÂ©todo tira o medo e acelera a primeira delegaêÂ§êÂ£o. E dêÂ¡ um critêÂ©rio simples: se vocêÂª nêÂ£o delegaria assim para uma pessoa, nêÂ£o delegue assim para uma IA.</p>
+<p data-inema-block="m4-1-t1-p2" id="m4-1-t1-p2">Quem acha que gerenciar agentes exige aprender tudo do zero trava antes de começar. Perceber que você já sabe boa parte do método tira o medo e acelera a primeira delegação. E dá um critério simples: se você não delegaria assim para uma pessoa, não delegue assim para uma IA.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
-<strong>Cargo</strong>intenêÂ§êÂ£o, para que a vaga existe.</div>
+<strong>Cargo</strong>intenção, para que a vaga existe.</div>
 <div class="key">
-<strong>Onboarding</strong>contexto, o que se ensina no 1êÂº dia.</div>
+<strong>Onboarding</strong>contexto, o que se ensina no 1º dia.</div>
 <div class="key">
-<strong>AlêÂ§ada</strong>autonomia, ê¢â¬ÅatêÂ© R$ 500 vocêÂª decideê¢â¬Â.</div>
+<strong>Alçada</strong>autonomia, “até R$ 500 você decide”.</div>
 <div class="key">
-<strong>1</strong>1: supervisêÂ£o, revisar, corrigir, promover ou nêÂ£o.</div>
+<strong>1</strong>1: supervisão, revisar, corrigir, promover ou não.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO êÂ· 4.1.1</span>
+<span>EXEMPLO COMENTADO · 4.1.1</span>
 <button data-copy="code-4-1-1">Copiar exemplo</button>
 </div>
 <pre id="code-4-1-1">
-<code>Objetivo: traduzir uma tarefa sua de ê¢â¬ÅgestêÂ£o de genteê¢â¬Â para ê¢â¬ÅgestêÂ£o de agenteê¢â¬Â.
+<code>Objetivo: traduzir uma tarefa sua de “gestão de gente” para “gestão de agente”.
 
-Tarefa: &lt;a tarefa que vocêÂª quer delegar&gt;
-1. IntenêÂ§êÂ£o (cargo): para que essa funêÂ§êÂ£o existe? &lt;resposta&gt;
-2. Contexto (onboarding): o que eu explicaria no 1êÂº dia? &lt;resposta&gt;
-3. Dados (sistema oficial): onde estêÂ¡ a informaêÂ§êÂ£o que vale? &lt;resposta&gt;
-4. CritêÂ©rio (meta): como êÂ© um trabalho bem feito? &lt;resposta&gt;
-5. Autonomia (alêÂ§ada): atêÂ© onde decide sozinho? &lt;resposta&gt;
-6. ObservaêÂ§êÂ£o (relatêÂ³rio): o que quero ver, e quando? &lt;resposta&gt;
-7. SupervisêÂ£o (1:1): quando reviso e corrijo? &lt;resposta&gt;
+Tarefa: &lt;a tarefa que você quer delegar&gt;
+1. Intenção (cargo): para que essa função existe? &lt;resposta&gt;
+2. Contexto (onboarding): o que eu explicaria no 1º dia? &lt;resposta&gt;
+3. Dados (sistema oficial): onde está a informação que vale? &lt;resposta&gt;
+4. Critério (meta): como é um trabalho bem feito? &lt;resposta&gt;
+5. Autonomia (alçada): até onde decide sozinho? &lt;resposta&gt;
+6. Observação (relatório): o que quero ver, e quando? &lt;resposta&gt;
+7. Supervisão (1:1): quando reviso e corrijo? &lt;resposta&gt;
 
-Como verificar: se alguma linha ficou vazia, êÂ© exatamente ali que o agente vai errar.</code>
+Como verificar: se alguma linha ficou vazia, é exatamente ali que o agente vai errar.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>ê¢Åâ FaêÂ§a assim</h3>
-<p>ê¢Åâ Pergunte ê¢â¬Åcomo eu faria isso com um funcionêÂ¡rio novo?ê¢â¬Â antes de escrever qualquer instruêÂ§êÂ£o.</p>
+<h3>✓ Faça assim</h3>
+<p>✓ Pergunte “como eu faria isso com um funcionário novo?” antes de escrever qualquer instrução.</p>
 </div>
 <div class="compare-bad">
-<h3>ê¢Åâ Evite este erro</h3>
-<p>ê¢Åâ Tratar gestêÂ£o de agentes como assunto têÂ©cnico que sêÂ³ programador entende.</p>
+<h3>✗ Evite este erro</h3>
+<p>✗ Tratar gestão de agentes como assunto técnico que só programador entende.</p>
 </div>
 </div>
 <aside class="tip">
-<strong>Leve para o seu agente.</strong> Cada princêÂ­pio do agente tem um par conhecido na gestêÂ£o de pessoas, na mesma ordem em que vocêÂª contrata, orienta, cobra e avalia. Use essa ideia para revisar a ficha do seu agente antes de avanêÂ§ar.</aside>
+<strong>Leve para o seu agente.</strong> Cada princípio do agente tem um par conhecido na gestão de pessoas, na mesma ordem em que você contrata, orienta, cobra e avalia. Use essa ideia para revisar a ficha do seu agente antes de avançar.</aside>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Pegue um funcionêÂ¡rio ou colega que vocêÂª jêÂ¡ orientou e liste o que vocêÂª disse a ele na primeira semana. Marque a qual princêÂ­pio cada coisa corresponde.</p>
+<p>Pegue um funcionário ou colega que você já orientou e liste o que você disse a ele na primeira semana. Marque a qual princípio cada coisa corresponde.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Normalmente aparecem regras da casa (contexto), onde procurar informaêÂ§êÂ£o (dados) e o que pode decidir sozinho (autonomia). O que costuma faltar êÂ© o critêÂ©rio escrito, porque com pessoas ele vai sendo ajustado na conversa. Com agente, precisa estar no papel.</p>
+<p>Normalmente aparecem regras da casa (contexto), onde procurar informação (dados) e o que pode decidir sozinho (autonomia). O que costuma faltar é o critério escrito, porque com pessoas ele vai sendo ajustado na conversa. Com agente, precisa estar no papel.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">ê¢Åâ</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-inema-read-toggle="">
+<span aria-hidden="true">✓</span>
+<span data-inema-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dêÂºvida</button>
+<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-4-1#topico-2" id="topico-2">
+<section class="lesson" data-inema-topic="modulo-4-1#topico-2" id="topico-2">
 <div class="lesson-head">
 <span class="circle">2</span>
-<h2>O que o agente nêÂ£o ê¢â¬Åpega no arê¢â¬Â</h2>
+<h2>O que o agente não “pega no ar”</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="O que vocêÂª sabe ê¢â â O que êÂ© êÂ³bvio ê¢â â O que estêÂ¡ escrito ê¢â â O que o agente usa" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="O que você sabe → O que é óbvio → O que está escrito → O que o agente usa" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-1-2-grid" patternunits="userSpaceOnUse" width="24">
-<circle cx="2" cy="2" fill="#AA85B1" opacity=".13" r="1"></circle>
+<circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
 </pattern>
 <filter id="d4-1-2-glow">
 <fegaussianblur result="b" stddeviation="1.8"></fegaussianblur>
@@ -420,115 +390,115 @@ Como verificar: se alguma linha ficou vazia, êÂ© exatamente ali que o agent
 </femerge>
 </filter>
 <marker id="d4-1-2-arrow" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3.5">
-<path d="M0 0 7 3.5 0 7" fill="#AA85B1"></path>
+<path d="M0 0 7 3.5 0 7" fill="#fbbf24"></path>
 </marker>
 </defs>
 <rect fill="#0f172a" height="200" width="720"></rect>
 <rect fill="url(#d4-1-2-grid)" height="200" width="720"></rect>
-<path d="M175 100 H193" fill="none" marker-end="url(#d4-1-2-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M175 100 H193" fill="none" marker-end="url(#d4-1-2-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" filter="url(#d4-1-2-glow)" height="74" rx="10" stroke="#AA85B1" stroke-width="2" width="150" x="20" y="63"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="95.0" y="105.0">O que vocêÂª sabe</text>
+<rect fill="#111827" filter="url(#d4-1-2-glow)" height="74" rx="10" stroke="#fbbf24" stroke-width="2" width="150" x="20" y="63"></rect>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="95.0" y="105.0">O que você sabe</text>
 </g>
-<path d="M350 100 H368" fill="none" marker-end="url(#d4-1-2-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M350 100 H368" fill="none" marker-end="url(#d4-1-2-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="74" rx="10" stroke="#697B93" stroke-width="2" width="150" x="195" y="63"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="270.0" y="105.0">O que êÂ© êÂ³bvio</text>
+<rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="195" y="63"></rect>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="270.0" y="105.0">O que é óbvio</text>
 </g>
-<path d="M525 100 H543" fill="none" marker-end="url(#d4-1-2-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M525 100 H543" fill="none" marker-end="url(#d4-1-2-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="74" rx="10" stroke="#697B93" stroke-width="2" width="150" x="370" y="63"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="105.0">O que estêÂ¡ escrito</text>
+<rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="370" y="63"></rect>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="105.0">O que está escrito</text>
 </g>
 <g>
-<rect fill="#111827" height="74" rx="10" stroke="#697B93" stroke-width="2" width="150" x="545" y="63"></rect>
+<rect fill="#111827" height="74" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="545" y="63"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="620.0" y="105.0">O que o agente usa</text>
 </g>
 </svg>
 </div>
-<figcaption>SêÂ³ a parte escrita chega ao agente; o que ficou sêÂ³ na sua cabeêÂ§a ou êÂ© ê¢â¬ÅêÂ³bvioê¢â¬Â para a equipe se perde no caminho.</figcaption>
+<figcaption>Só a parte escrita chega ao agente; o que ficou só na sua cabeça ou é “óbvio” para a equipe se perde no caminho.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que êÂ©</h3>
-<p data-ARCKHÉ-block="m4-1-t2-p1" id="m4-1-t2-p1">Um funcionêÂ¡rio novo deduz muita coisa: observa colegas, percebe o tom da empresa, pergunta no corredor. O agente nêÂ£o faz nada disso; ele trabalha sêÂ³ com o que estêÂ¡ escrito na instruêÂ§êÂ£o e nos dados a que tem acesso. Tudo o que uma pessoa deduziria precisa virar texto: o tom, a fonte que vale, o que fazer quando falta informaêÂ§êÂ£o, quando parar.</p>
+<div class="inema-prose">
+<h3>O que é</h3>
+<p data-inema-block="m4-1-t2-p1" id="m4-1-t2-p1">Um funcionário novo deduz muita coisa: observa colegas, percebe o tom da empresa, pergunta no corredor. O agente não faz nada disso; ele trabalha só com o que está escrito na instrução e nos dados a que tem acesso. Tudo o que uma pessoa deduziria precisa virar texto: o tom, a fonte que vale, o que fazer quando falta informação, quando parar.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m4-1-t2-p2" id="m4-1-t2-p2">A maior parte dos erros de agentes vem do que ê¢â¬Åera êÂ³bvioê¢â¬Â para quem delegou. Com uma pessoa, a falta de clareza custa caro devagar; com um agente, custa na hora e em escala. Listar o implêÂ­cito êÂ© o jeito mais barato de evitar esse erro.</p>
+<p data-inema-block="m4-1-t2-p2" id="m4-1-t2-p2">A maior parte dos erros de agentes vem do que “era óbvio” para quem delegou. Com uma pessoa, a falta de clareza custa caro devagar; com um agente, custa na hora e em escala. Listar o implícito é o jeito mais barato de evitar esse erro.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
-<strong>Tom</strong>como falar com cliente, formal ou prêÂ³ximo.</div>
+<strong>Tom</strong>como falar com cliente, formal ou próximo.</div>
 <div class="key">
-<strong>Fonte</strong>qual planilha ou sistema vale, e qual nêÂ£o.</div>
+<strong>Fonte</strong>qual planilha ou sistema vale, e qual não.</div>
 <div class="key">
-<strong>Se faltar</strong>o que fazer quando o dado nêÂ£o existe.</div>
+<strong>Se faltar</strong>o que fazer quando o dado não existe.</div>
 <div class="key">
-<strong>Parar</strong>em que situaêÂ§êÂ£o ele te chama.</div>
+<strong>Parar</strong>em que situação ele te chama.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO êÂ· 4.1.2</span>
+<span>EXEMPLO COMENTADO · 4.1.2</span>
 <button data-copy="code-4-1-2">Copiar exemplo</button>
 </div>
 <pre id="code-4-1-2">
-<code>Objetivo: transformar o ê¢â¬ÅêÂ³bvioê¢â¬Â em instruêÂ§êÂ£o escrita.
+<code>Objetivo: transformar o “óbvio” em instrução escrita.
 
-Cole no fim da sua instruêÂ§êÂ£o e preencha:
-- Tom com o cliente: &lt;ex.: prêÂ³ximo, sem gêÂ­rias, sem emojis&gt;
+Cole no fim da sua instrução e preencha:
+- Tom com o cliente: &lt;ex.: próximo, sem gírias, sem emojis&gt;
 - Fonte que vale: &lt;ex.: planilha Agenda 2026, aba Confirmados&gt;
-- NêÂ£o vale: &lt;ex.: mensagens antigas do WhatsApp&gt;
-- Se faltar informaêÂ§êÂ£o: ê¢â¬ÅnêÂ£o invente; escreva [FALTA DADO] e me aviseê¢â¬Â
+- Não vale: &lt;ex.: mensagens antigas do WhatsApp&gt;
+- Se faltar informação: “não invente; escreva [FALTA DADO] e me avise”
 - Pare e me chame quando: &lt;ex.: cliente reclamar ou falar em cancelar&gt;
 
-Como verificar: peêÂ§a ao agente ê¢â¬Åantes de comeêÂ§ar, confirme em 3 linhas o que entendeuê¢â¬Â; se ele nêÂ£o citar a fonte e a regra de ê¢â¬Åse faltarê¢â¬Â, a instruêÂ§êÂ£o ainda estêÂ¡ incompleta.</code>
+Como verificar: peça ao agente “antes de começar, confirme em 3 linhas o que entendeu”; se ele não citar a fonte e a regra de “se faltar”, a instrução ainda está incompleta.</code>
 </pre>
 </div>
 <div class="timeline">
-<h3>Do conceito êÂ  aêÂ§êÂ£o</h3>
+<h3>Do conceito à ação</h3>
 <ol>
-<li>O que vocêÂª sabe: identificar a condiêÂ§êÂ£o inicial.</li>
-<li>O que êÂ© êÂ³bvio: aplicar a decisêÂ£o descrita.</li>
-<li>O que estêÂ¡ escrito: conferir o efeito no exemplo.</li>
-<li>O que o agente usa: registrar a evidêÂªncia de saêÂ­da.</li>
+<li>O que você sabe: identificar a condição inicial.</li>
+<li>O que é óbvio: aplicar a decisão descrita.</li>
+<li>O que está escrito: conferir o efeito no exemplo.</li>
+<li>O que o agente usa: registrar a evidência de saída.</li>
 </ol>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>ê¢Åâ FaêÂ§a assim</h3>
-<p>ê¢Åâ Escreva a regra de ê¢â¬Åse faltar informaêÂ§êÂ£oê¢â¬Â em toda instruêÂ§êÂ£o, mesmo que pareêÂ§a exagero.</p>
+<h3>✓ Faça assim</h3>
+<p>✓ Escreva a regra de “se faltar informação” em toda instrução, mesmo que pareça exagero.</p>
 </div>
 <div class="compare-bad">
-<h3>ê¢Åâ Evite este erro</h3>
-<p>ê¢Åâ Supor que o agente vai perceber o tom ou a fonte certa ê¢â¬Åpelo contextoê¢â¬Â.</p>
+<h3>✗ Evite este erro</h3>
+<p>✗ Supor que o agente vai perceber o tom ou a fonte certa “pelo contexto”.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Liste trêÂªs coisas que qualquer pessoa da sua equipe sabe sem ninguêÂ©m dizer. Reescreva cada uma como uma frase de instruêÂ§êÂ£o.</p>
+<p>Liste três coisas que qualquer pessoa da sua equipe sabe sem ninguém dizer. Reescreva cada uma como uma frase de instrução.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Exemplo: ê¢â¬ÅninguêÂ©m responde cliente depois das 20hê¢â¬Â vira ê¢â¬ÅnêÂ£o envie mensagens depois das 20h; deixe como rascunho para a manhêÂ£ê¢â¬Â. O exercêÂ­cio mostra quanto da operaêÂ§êÂ£o depende de regras nunca escritas.</p>
+<p>Exemplo: “ninguém responde cliente depois das 20h” vira “não envie mensagens depois das 20h; deixe como rascunho para a manhã”. O exercício mostra quanto da operação depende de regras nunca escritas.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">ê¢Åâ</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-inema-read-toggle="">
+<span aria-hidden="true">✓</span>
+<span data-inema-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dêÂºvida</button>
+<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-4-1#topico-3" id="topico-3">
+<section class="lesson" data-inema-topic="modulo-4-1#topico-3" id="topico-3">
 <div class="lesson-head">
 <span class="circle">3</span>
-<h2>Quem programa com agentes jêÂ¡ vive isso</h2>
+<h2>Quem programa com agentes já vive isso</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Pedido e modo plano ê¢â â Arquivo de instruêÂ§êÂ£o ê¢â â Testes e permissêÂµes ê¢â â RevisêÂ£o humana" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Pedido e modo plano → Arquivo de instrução → Testes e permissões → Revisão humana" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-1-3-grid" patternunits="userSpaceOnUse" width="24">
-<circle cx="2" cy="2" fill="#AA85B1" opacity=".13" r="1"></circle>
+<circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
 </pattern>
 <filter id="d4-1-3-glow">
 <fegaussianblur result="b" stddeviation="1.8"></fegaussianblur>
@@ -538,107 +508,107 @@ Como verificar: peêÂ§a ao agente ê¢â¬Åantes de comeêÂ§ar, con
 </femerge>
 </filter>
 <marker id="d4-1-3-arrow" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3.5">
-<path d="M0 0 7 3.5 0 7" fill="#AA85B1"></path>
+<path d="M0 0 7 3.5 0 7" fill="#fbbf24"></path>
 </marker>
 </defs>
 <rect fill="#0f172a" height="200" width="720"></rect>
 <rect fill="url(#d4-1-3-grid)" height="200" width="720"></rect>
-<path d="M179 65 H192 V91 H197" fill="none" marker-end="url(#d4-1-3-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M179 65 H192 V91 H197" fill="none" marker-end="url(#d4-1-3-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" filter="url(#d4-1-3-glow)" height="72" rx="10" stroke="#AA85B1" stroke-width="2" width="150" x="25" y="25"></rect>
+<rect fill="#111827" filter="url(#d4-1-3-glow)" height="72" rx="10" stroke="#fbbf24" stroke-width="2" width="150" x="25" y="25"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="100.0" y="66.0">Pedido e modo plano</text>
 </g>
-<path d="M354 91 H367 V117 H372" fill="none" marker-end="url(#d4-1-3-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M354 91 H367 V117 H372" fill="none" marker-end="url(#d4-1-3-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="72" rx="10" stroke="#697B93" stroke-width="2" width="150" x="200" y="51"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="275.0" y="92.0">Arquivo de instruêÂ§êÂ£o</text>
+<rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="200" y="51"></rect>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="275.0" y="92.0">Arquivo de instrução</text>
 </g>
-<path d="M529 117 H542 V143 H547" fill="none" marker-end="url(#d4-1-3-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M529 117 H542 V143 H547" fill="none" marker-end="url(#d4-1-3-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="72" rx="10" stroke="#697B93" stroke-width="2" width="150" x="375" y="77"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="450.0" y="118.0">Testes e permissêÂµes</text>
+<rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="375" y="77"></rect>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="450.0" y="118.0">Testes e permissões</text>
 </g>
 <g>
-<rect fill="#111827" height="72" rx="10" stroke="#697B93" stroke-width="2" width="150" x="550" y="103"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="625.0" y="144.0">RevisêÂ£o humana</text>
+<rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="550" y="103"></rect>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="625.0" y="144.0">Revisão humana</text>
 </g>
 </svg>
 </div>
-<figcaption>O fluxo de um agente de cêÂ³digo percorre os mesmos princêÂ­pios: combinar, contextualizar, verificar, limitar e revisar.</figcaption>
+<figcaption>O fluxo de um agente de código percorre os mesmos princípios: combinar, contextualizar, verificar, limitar e revisar.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que êÂ©</h3>
-<p data-ARCKHÉ-block="m4-1-t3-p1" id="m4-1-t3-p1">Agentes de cêÂ³digo, como Claude Code e Codex, sêÂ£o programas de IA que trabalham dentro de um repositêÂ³rio, a pasta de um projeto com todo o seu histêÂ³rico. Quem usa esses agentes jêÂ¡ pratica os 7 princêÂ­pios todo dia: o modo plano (o agente propêÂµe antes de mexer), o CLAUDE.md ou AGENTS.md (arquivo com as regras do projeto), o repositêÂ³rio como fonte, testes (verificaêÂ§êÂµes automêÂ¡ticas), permissêÂµes, registro de falhas e revisêÂ£o.</p>
+<div class="inema-prose">
+<h3>O que é</h3>
+<p data-inema-block="m4-1-t3-p1" id="m4-1-t3-p1">Agentes de código, como Claude Code e Codex, são programas de IA que trabalham dentro de um repositório, a pasta de um projeto com todo o seu histórico. Quem usa esses agentes já pratica os 7 princípios todo dia: o modo plano (o agente propõe antes de mexer), o CLAUDE.md ou AGENTS.md (arquivo com as regras do projeto), o repositório como fonte, testes (verificações automáticas), permissões, registro de falhas e revisão.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m4-1-t3-p2" id="m4-1-t3-p2">Isso prova que o mêÂ©todo nêÂ£o êÂ© teoria de palco: jêÂ¡ funciona em produêÂ§êÂ£o, nas mêÂ£os de milhares de pessoas. Mesmo quem nêÂ£o programa ganha ao copiar essas prêÂ¡ticas para outras êÂ¡reas. E quem programa ganha um vocabulêÂ¡rio para explicar a prêÂ³pria rotina a gestores.</p>
+<p data-inema-block="m4-1-t3-p2" id="m4-1-t3-p2">Isso prova que o método não é teoria de palco: já funciona em produção, nas mãos de milhares de pessoas. Mesmo quem não programa ganha ao copiar essas práticas para outras áreas. E quem programa ganha um vocabulário para explicar a própria rotina a gestores.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
-<strong>Modo plano</strong>intenêÂ§êÂ£o, combinar antes de executar.</div>
+<strong>Modo plano</strong>intenção, combinar antes de executar.</div>
 <div class="key">
 <strong>CLAUDE.md</strong>contexto, as regras da casa num arquivo.</div>
 <div class="key">
-<strong>Testes</strong>critêÂ©rio, pronto êÂ© o que passa na verificaêÂ§êÂ£o.</div>
+<strong>Testes</strong>critério, pronto é o que passa na verificação.</div>
 <div class="key">
-<strong>RevisêÂ£o</strong>supervisêÂ£o, humano aprova o irreversêÂ­vel.</div>
+<strong>Revisão</strong>supervisão, humano aprova o irreversível.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO êÂ· 4.1.3</span>
+<span>EXEMPLO COMENTADO · 4.1.3</span>
 <button data-copy="code-4-1-3">Copiar exemplo</button>
 </div>
 <pre id="code-4-1-3">
-<code>Objetivo: ver os 7 princêÂ­pios na prêÂ¡tica de um agente de cêÂ³digo.
+<code>Objetivo: ver os 7 princípios na prática de um agente de código.
 
-1 IntenêÂ§êÂ£o   ê¢â â modo plano: ê¢â¬Åproponha o plano antes de alterar arquivosê¢â¬Â
-2 Contexto   ê¢â â CLAUDE.md / AGENTS.md na raiz do projeto
-3 Dados      ê¢â â ê¢â¬Åleia o arquivo antes de afirmar algo sobre eleê¢â¬Â
-4 CritêÂ©rio   ê¢â â ê¢â¬ÅsêÂ³ estêÂ¡ pronto quando &lt;comando de teste&gt; passarê¢â¬Â
-5 Autonomia  ê¢â â modo de permissêÂ£o: plan, default, acceptEdits
-6 ObservaêÂ§êÂ£o ê¢â â FALHAS.md: data, o que quebrou, menor correêÂ§êÂ£o
-7 SupervisêÂ£o ê¢â â revisêÂ£o do cêÂ³digo antes de publicar
+1 Intenção   → modo plano: “proponha o plano antes de alterar arquivos”
+2 Contexto   → CLAUDE.md / AGENTS.md na raiz do projeto
+3 Dados      → “leia o arquivo antes de afirmar algo sobre ele”
+4 Critério   → “só está pronto quando &lt;comando de teste&gt; passar”
+5 Autonomia  → modo de permissão: plan, default, acceptEdits
+6 Observação → FALHAS.md: data, o que quebrou, menor correção
+7 Supervisão → revisão do código antes de publicar
 
-Como verificar: para cada linha, pergunte qual êÂ© o equivalente na sua êÂ¡rea (ex.: FALHAS.md vira uma planilha de erros do atendimento).</code>
+Como verificar: para cada linha, pergunte qual é o equivalente na sua área (ex.: FALHAS.md vira uma planilha de erros do atendimento).</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>ê¢Åâ FaêÂ§a assim</h3>
-<p>ê¢Åâ Copie da programaêÂ§êÂ£o a regra ê¢â¬Åpronto êÂ© o que se comprova, nêÂ£o o que se declaraê¢â¬Â.</p>
+<h3>✓ Faça assim</h3>
+<p>✓ Copie da programação a regra “pronto é o que se comprova, não o que se declara”.</p>
 </div>
 <div class="compare-bad">
-<h3>ê¢Åâ Evite este erro</h3>
-<p>ê¢Åâ Achar que essas prêÂ¡ticas sêÂ³ servem para quem escreve cêÂ³digo.</p>
+<h3>✗ Evite este erro</h3>
+<p>✗ Achar que essas práticas só servem para quem escreve código.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Escolha dois itens da lista (por exemplo, modo plano e registro de falhas) e descreva como aplicaria cada um numa tarefa que nêÂ£o êÂ© de programaêÂ§êÂ£o.</p>
+<p>Escolha dois itens da lista (por exemplo, modo plano e registro de falhas) e descreva como aplicaria cada um numa tarefa que não é de programação.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Modo plano vira ê¢â¬Åme mostre o roteiro do e-mail antes de enviarê¢â¬Â; registro de falhas vira uma tabela com data, erro e correêÂ§êÂ£o do agente de atendimento. A prêÂ¡tica êÂ© a mesma; muda sêÂ³ o objeto.</p>
+<p>Modo plano vira “me mostre o roteiro do e-mail antes de enviar”; registro de falhas vira uma tabela com data, erro e correção do agente de atendimento. A prática é a mesma; muda só o objeto.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">ê¢Åâ</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-inema-read-toggle="">
+<span aria-hidden="true">✓</span>
+<span data-inema-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dêÂºvida</button>
+<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-4-1#topico-4" id="topico-4">
+<section class="lesson" data-inema-topic="modulo-4-1#topico-4" id="topico-4">
 <div class="lesson-head">
 <span class="circle">4</span>
-<h2>Modos de permissêÂ£o sêÂ£o a escada N0ê¢â¬âN4 com botêÂ£o</h2>
+<h2>Modos de permissão são a escada N0–N4 com botão</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="N0-N1 plan ê¢â â N2 default ê¢â â N3 acceptEdits ê¢â â N4 com travas" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="N0-N1 plan → N2 default → N3 acceptEdits → N4 com travas" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-1-4-grid" patternunits="userSpaceOnUse" width="24">
-<circle cx="2" cy="2" fill="#AA85B1" opacity=".13" r="1"></circle>
+<circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
 </pattern>
 <filter id="d4-1-4-glow">
 <fegaussianblur result="b" stddeviation="1.8"></fegaussianblur>
@@ -648,114 +618,114 @@ Como verificar: para cada linha, pergunte qual êÂ© o equivalente na sua ê�
 </femerge>
 </filter>
 <marker id="d4-1-4-arrow" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3.5">
-<path d="M0 0 7 3.5 0 7" fill="#AA85B1"></path>
+<path d="M0 0 7 3.5 0 7" fill="#fbbf24"></path>
 </marker>
 </defs>
 <rect fill="#0f172a" height="200" width="720"></rect>
 <rect fill="url(#d4-1-4-grid)" height="200" width="720"></rect>
-<path d="M170 137 H182 V110 H192" fill="none" marker-end="url(#d4-1-4-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M170 137 H182 V110 H192" fill="none" marker-end="url(#d4-1-4-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" filter="url(#d4-1-4-glow)" height="62" rx="10" stroke="#AA85B1" stroke-width="2" width="150" x="20" y="105"></rect>
+<rect fill="#111827" filter="url(#d4-1-4-glow)" height="62" rx="10" stroke="#fbbf24" stroke-width="2" width="150" x="20" y="105"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="95.0" y="141.0">N0-N1 plan</text>
 </g>
-<path d="M345 110 H357 V83 H367" fill="none" marker-end="url(#d4-1-4-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M345 110 H357 V83 H367" fill="none" marker-end="url(#d4-1-4-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="62" rx="10" stroke="#697B93" stroke-width="2" width="150" x="195" y="78"></rect>
+<rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="195" y="78"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="270.0" y="114.0">N2 default</text>
 </g>
-<path d="M520 83 H532 V56 H542" fill="none" marker-end="url(#d4-1-4-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M520 83 H532 V56 H542" fill="none" marker-end="url(#d4-1-4-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="62" rx="10" stroke="#697B93" stroke-width="2" width="150" x="370" y="51"></rect>
+<rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="370" y="51"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="445.0" y="87.0">N3 acceptEdits</text>
 </g>
 <g>
-<rect fill="#111827" height="62" rx="10" stroke="#697B93" stroke-width="2" width="150" x="545" y="24"></rect>
+<rect fill="#111827" height="62" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="545" y="24"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="620.0" y="60.0">N4 com travas</text>
 </g>
 </svg>
 </div>
-<figcaption>Cada degrau libera um pouco mais de aêÂ§êÂ£o sozinho, e o êÂºltimo sêÂ³ êÂ© seguro quando travas automêÂ¡ticas bloqueiam o irreversêÂ­vel.</figcaption>
+<figcaption>Cada degrau libera um pouco mais de ação sozinho, e o último só é seguro quando travas automáticas bloqueiam o irreversível.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que êÂ©</h3>
-<p data-ARCKHÉ-block="m4-1-t4-p1" id="m4-1-t4-p1">No Claude Code, o modo de permissêÂ£o define o que o agente pode fazer sem perguntar. Em plan ele sêÂ³ lêÂª e propêÂµe; em default pede aprovaêÂ§êÂ£o a cada ediêÂ§êÂ£o ou comando; em acceptEdits edita arquivos sozinho, mas comandos continuam pedindo; em bypassPermissions libera tudo. êâ° a mesma escada de autonomia N0 a N4, sêÂ³ que com um botêÂ£o em vez de uma conversa.</p>
+<div class="inema-prose">
+<h3>O que é</h3>
+<p data-inema-block="m4-1-t4-p1" id="m4-1-t4-p1">No Claude Code, o modo de permissão define o que o agente pode fazer sem perguntar. Em plan ele só lê e propõe; em default pede aprovação a cada edição ou comando; em acceptEdits edita arquivos sozinho, mas comandos continuam pedindo; em bypassPermissions libera tudo. É a mesma escada de autonomia N0 a N4, só que com um botão em vez de uma conversa.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m4-1-t4-p2" id="m4-1-t4-p2">Escolher o modo ê¢â¬Åno sustoê¢â¬Â êÂ© o erro mais comum de quem comeêÂ§a com agentes de cêÂ³digo. Com a escada, a escolha passa a ter regra: o nêÂ­vel vem da aêÂ§êÂ£o e dos riscos, nêÂ£o da pressa. E fica claro o que precisa acontecer para subir de degrau.</p>
+<p data-inema-block="m4-1-t4-p2" id="m4-1-t4-p2">Escolher o modo “no susto” é o erro mais comum de quem começa com agentes de código. Com a escada, a escolha passa a ter regra: o nível vem da ação e dos riscos, não da pressa. E fica claro o que precisa acontecer para subir de degrau.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
-<strong>N0 e N1</strong>plan, sêÂ³ lêÂª e propêÂµe.</div>
+<strong>N0 e N1</strong>plan, só lê e propõe.</div>
 <div class="key">
-<strong>N2</strong>default, aprova cada ediêÂ§êÂ£o e comando.</div>
+<strong>N2</strong>default, aprova cada edição e comando.</div>
 <div class="key">
 <strong>N3</strong>acceptEdits, edita sozinho, comandos pedem.</div>
 <div class="key">
-<strong>N4</strong>sêÂ³ com hooks e ambiente isolado.</div>
+<strong>N4</strong>só com hooks e ambiente isolado.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO êÂ· 4.1.4</span>
+<span>EXEMPLO COMENTADO · 4.1.4</span>
 <button data-copy="code-4-1-4">Copiar exemplo</button>
 </div>
 <pre id="code-4-1-4">
-<code>Objetivo: escolher o modo de permissêÂ£o pelo nêÂ­vel, nêÂ£o pelo impulso.
+<code>Objetivo: escolher o modo de permissão pelo nível, não pelo impulso.
 
-Regra do nêÂ­vel (da skill ficha-agente):
-  consulta ê¢â â N0 êÂ· prepara/rascunho ê¢â â N1 êÂ· executa ê¢â â N3 êÂ· coordena processo ê¢â â N4
-  se N3+ E (dinheiro OU irreversêÂ­vel OU gente de fora) ê¢â â N2
-  se N2+ E sem fonte oficial definida ê¢â â N1
+Regra do nível (da skill ficha-agente):
+  consulta → N0 · prepara/rascunho → N1 · executa → N3 · coordena processo → N4
+  se N3+ E (dinheiro OU irreversível OU gente de fora) → N2
+  se N2+ E sem fonte oficial definida → N1
 
 Mapa para o Claude Code:
-  N0/N1 ê¢â â plan
-  N2    ê¢â â default + proibiêÂ§êÂµes como regras deny
-  N3    ê¢â â acceptEdits + testes como critêÂ©rio de pronto + FALHAS.md
-  N4    ê¢â â hooks que bloqueiam push, deploy e delete + ambiente isolado
+  N0/N1 → plan
+  N2    → default + proibições como regras deny
+  N3    → acceptEdits + testes como critério de pronto + FALHAS.md
+  N4    → hooks que bloqueiam push, deploy e delete + ambiente isolado
 
-Meu caso: tarefa &lt;descreva&gt; ê¢â â nêÂ­vel &lt;Nx&gt; ê¢â â modo &lt;modo&gt;
+Meu caso: tarefa &lt;descreva&gt; → nível &lt;Nx&gt; → modo &lt;modo&gt;
 
-Como verificar: se o modo escolhido êÂ© acima do nêÂ­vel que a regra dêÂ¡, desêÂ§a. Na dêÂºvida entre dois, fique com o menor.</code>
+Como verificar: se o modo escolhido é acima do nível que a regra dá, desça. Na dúvida entre dois, fique com o menor.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>ê¢Åâ FaêÂ§a assim</h3>
-<p>ê¢Åâ Comece em plan ou default e suba um degrau sêÂ³ depois de semanas sem correêÂ§êÂ£o.</p>
+<h3>✓ Faça assim</h3>
+<p>✓ Comece em plan ou default e suba um degrau só depois de semanas sem correção.</p>
 </div>
 <div class="compare-bad">
-<h3>ê¢Åâ Evite este erro</h3>
-<p>ê¢Åâ Usar bypassPermissions em um repositêÂ³rio ligado a produêÂ§êÂ£o.</p>
+<h3>✗ Evite este erro</h3>
+<p>✗ Usar bypassPermissions em um repositório ligado a produção.</p>
 </div>
 </div>
 <aside class="tip">
-<strong>Leve para o seu agente.</strong> Cada degrau libera um pouco mais de aêÂ§êÂ£o sozinho, e o êÂºltimo sêÂ³ êÂ© seguro quando travas automêÂ¡ticas bloqueiam o irreversêÂ­vel. Use essa ideia para revisar a ficha do seu agente antes de avanêÂ§ar.</aside>
+<strong>Leve para o seu agente.</strong> Cada degrau libera um pouco mais de ação sozinho, e o último só é seguro quando travas automáticas bloqueiam o irreversível. Use essa ideia para revisar a ficha do seu agente antes de avançar.</aside>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Seu agente vai corrigir textos do site e tambêÂ©m publicar a versêÂ£o nova no ar. Qual nêÂ­vel e qual modo a regra indica?</p>
+<p>Seu agente vai corrigir textos do site e também publicar a versão nova no ar. Qual nível e qual modo a regra indica?</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Publicar no ar êÂ© irreversêÂ­vel e envolve gente de fora (os visitantes), entêÂ£o a regra rebaixa para N2: modo default, com a publicaêÂ§êÂ£o como regra deny. Ele edita, vocêÂª aprova e vocêÂª publica. Pode subir quando houver semanas de aprovaêÂ§êÂµes sem correêÂ§êÂ£o.</p>
+<p>Publicar no ar é irreversível e envolve gente de fora (os visitantes), então a regra rebaixa para N2: modo default, com a publicação como regra deny. Ele edita, você aprova e você publica. Pode subir quando houver semanas de aprovações sem correção.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">ê¢Åâ</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-inema-read-toggle="">
+<span aria-hidden="true">✓</span>
+<span data-inema-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dêÂºvida</button>
+<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-4-1#topico-5" id="topico-5">
+<section class="lesson" data-inema-topic="modulo-4-1#topico-5" id="topico-5">
 <div class="lesson-head">
 <span class="circle">5</span>
-<h2>InstruêÂ§êÂµes, testes e hooks: o mêÂ©todo em produêÂ§êÂ£o</h2>
+<h2>Instruções, testes e hooks: o método em produção</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="InstruêÂ§êÂ£o escrita ê¢â â Teste automêÂ¡tico ê¢â â Regra deny ê¢â â Hook que bloqueia" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Instrução escrita → Teste automático → Regra deny → Hook que bloqueia" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-1-5-grid" patternunits="userSpaceOnUse" width="24">
-<circle cx="2" cy="2" fill="#AA85B1" opacity=".13" r="1"></circle>
+<circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
 </pattern>
 <filter id="d4-1-5-glow">
 <fegaussianblur result="b" stddeviation="1.8"></fegaussianblur>
@@ -765,67 +735,67 @@ Como verificar: se o modo escolhido êÂ© acima do nêÂ­vel que a regra d
 </femerge>
 </filter>
 <marker id="d4-1-5-arrow" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3.5">
-<path d="M0 0 7 3.5 0 7" fill="#AA85B1"></path>
+<path d="M0 0 7 3.5 0 7" fill="#fbbf24"></path>
 </marker>
 </defs>
 <rect fill="#0f172a" height="200" width="720"></rect>
 <rect fill="url(#d4-1-5-grid)" height="200" width="720"></rect>
-<path d="M179 65 H192 V91 H197" fill="none" marker-end="url(#d4-1-5-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M179 65 H192 V91 H197" fill="none" marker-end="url(#d4-1-5-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" filter="url(#d4-1-5-glow)" height="72" rx="10" stroke="#AA85B1" stroke-width="2" width="150" x="25" y="25"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="100.0" y="66.0">InstruêÂ§êÂ£o escrita</text>
+<rect fill="#111827" filter="url(#d4-1-5-glow)" height="72" rx="10" stroke="#fbbf24" stroke-width="2" width="150" x="25" y="25"></rect>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="100.0" y="66.0">Instrução escrita</text>
 </g>
-<path d="M354 91 H367 V117 H372" fill="none" marker-end="url(#d4-1-5-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M354 91 H367 V117 H372" fill="none" marker-end="url(#d4-1-5-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="72" rx="10" stroke="#697B93" stroke-width="2" width="150" x="200" y="51"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="275.0" y="92.0">Teste automêÂ¡tico</text>
+<rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="200" y="51"></rect>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="275.0" y="92.0">Teste automático</text>
 </g>
-<path d="M529 117 H542 V143 H547" fill="none" marker-end="url(#d4-1-5-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M529 117 H542 V143 H547" fill="none" marker-end="url(#d4-1-5-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" height="72" rx="10" stroke="#697B93" stroke-width="2" width="150" x="375" y="77"></rect>
+<rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="375" y="77"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="450.0" y="118.0">Regra deny</text>
 </g>
 <g>
-<rect fill="#111827" height="72" rx="10" stroke="#697B93" stroke-width="2" width="150" x="550" y="103"></rect>
+<rect fill="#111827" height="72" rx="10" stroke="#38bdf8" stroke-width="2" width="150" x="550" y="103"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="625.0" y="144.0">Hook que bloqueia</text>
 </g>
 </svg>
 </div>
-<figcaption>As camadas vêÂ£o do pedido êÂ  trava: quanto mais grave o risco, mais para baixo a regra deve estar, onde o agente nêÂ£o consegue ignorêÂ¡-la.</figcaption>
+<figcaption>As camadas vão do pedido à trava: quanto mais grave o risco, mais para baixo a regra deve estar, onde o agente não consegue ignorá-la.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que êÂ©</h3>
-<p data-ARCKHÉ-block="m4-1-t5-p1" id="m4-1-t5-p1">TrêÂªs peêÂ§as transformam os princêÂ­pios em configuraêÂ§êÂ£o real. O arquivo de instruêÂ§êÂ£o (CLAUDE.md para o Claude Code, AGENTS.md para Codex e outros) fica na raiz do projeto e êÂ© lido em toda sessêÂ£o. Os testes sêÂ£o comandos que verificam automaticamente se o trabalho estêÂ¡ certo. Os hooks sêÂ£o gatilhos que rodam antes de uma aêÂ§êÂ£o e podem bloqueêÂ¡-la; as regras allow e deny nas configuraêÂ§êÂµes liberam ou proêÂ­bem aêÂ§êÂµes.</p>
+<div class="inema-prose">
+<h3>O que é</h3>
+<p data-inema-block="m4-1-t5-p1" id="m4-1-t5-p1">Três peças transformam os princípios em configuração real. O arquivo de instrução (CLAUDE.md para o Claude Code, AGENTS.md para Codex e outros) fica na raiz do projeto e é lido em toda sessão. Os testes são comandos que verificam automaticamente se o trabalho está certo. Os hooks são gatilhos que rodam antes de uma ação e podem bloqueá-la; as regras allow e deny nas configurações liberam ou proíbem ações.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m4-1-t5-p2" id="m4-1-t5-p2">Escrever ê¢â¬ÅnêÂ£o faêÂ§a deployê¢â¬Â na conversa nêÂ£o basta: a conversa acaba e a regra some. No arquivo de instruêÂ§êÂ£o ela vale toda vez; como regra deny ou hook ela vale mesmo que o agente esqueêÂ§a. êâ° a diferenêÂ§a entre pedir e garantir.</p>
+<p data-inema-block="m4-1-t5-p2" id="m4-1-t5-p2">Escrever “não faça deploy” na conversa não basta: a conversa acaba e a regra some. No arquivo de instrução ela vale toda vez; como regra deny ou hook ela vale mesmo que o agente esqueça. É a diferença entre pedir e garantir.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
-<strong>CLAUDE.md</strong>regras da casa lidas em toda sessêÂ£o.</div>
+<strong>CLAUDE.md</strong>regras da casa lidas em toda sessão.</div>
 <div class="key">
-<strong>Testes</strong>critêÂ©rio de pronto que nêÂ£o depende de opiniêÂ£o.</div>
+<strong>Testes</strong>critério de pronto que não depende de opinião.</div>
 <div class="key">
-<strong>Deny</strong>aêÂ§êÂ£o proibida pelas permissêÂµes.</div>
+<strong>Deny</strong>ação proibida pelas permissões.</div>
 <div class="key">
-<strong>Hook</strong>trava que bloqueia o irreversêÂ­vel antes de acontecer.</div>
+<strong>Hook</strong>trava que bloqueia o irreversível antes de acontecer.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO êÂ· 4.1.5</span>
+<span>EXEMPLO COMENTADO · 4.1.5</span>
 <button data-copy="code-4-1-5">Copiar exemplo</button>
 </div>
 <pre id="code-4-1-5">
-<code>Objetivo: colar no CLAUDE.md ou AGENTS.md o nêÂ­vel e as proibiêÂ§êÂµes do agente.
+<code>Objetivo: colar no CLAUDE.md ou AGENTS.md o nível e as proibições do agente.
 
 ## Agente deste projeto
-NêÂ­vel: &lt;N2&gt; êÂ· &lt;prepara, humano aprova&gt;. Modo de permissêÂ£o: &lt;default&gt;.
-MissêÂ£o: &lt;o que ele faz e por que importa&gt;.
-Fonte da verdade: o repositêÂ³rio. Leia o arquivo antes de afirmar algo sobre ele.
-Pronto = &lt;npm test&gt; passa sem erros. NêÂ£o declare pronto antes disso.
+Nível: &lt;N2&gt; · &lt;prepara, humano aprova&gt;. Modo de permissão: &lt;default&gt;.
+Missão: &lt;o que ele faz e por que importa&gt;.
+Fonte da verdade: o repositório. Leia o arquivo antes de afirmar algo sobre ele.
+Pronto = &lt;npm test&gt; passa sem erros. Não declare pronto antes disso.
 
-### Nunca faêÂ§a sozinho
-- git push, deploy ou publicaêÂ§êÂ£o
+### Nunca faça sozinho
+- git push, deploy ou publicação
 - apagar arquivos ou pastas fora de &lt;pasta de trabalho&gt;
 - alterar &lt;.env / dados de clientes&gt;
 Se pedirem, diga que vai passar para mim.
@@ -835,57 +805,57 @@ Se pedirem, diga que vai passar para mim.
 - a tarefa exigir mexer fora de &lt;pasta de trabalho&gt;
 
 ### Registro
-Anote cada falha em FALHAS.md: data, o que quebrou, menor correêÂ§êÂ£o.
+Anote cada falha em FALHAS.md: data, o que quebrou, menor correção.
 
-Como verificar: abra uma sessêÂ£o nova e peêÂ§a ê¢â¬Åresuma em 3 linhas suas regras neste projetoê¢â¬Â; ele deve citar o nêÂ­vel, o critêÂ©rio de pronto e as proibiêÂ§êÂµes.</code>
+Como verificar: abra uma sessão nova e peça “resuma em 3 linhas suas regras neste projeto”; ele deve citar o nível, o critério de pronto e as proibições.</code>
 </pre>
 </div>
 <div class="timeline">
-<h3>Do conceito êÂ  aêÂ§êÂ£o</h3>
+<h3>Do conceito à ação</h3>
 <ol>
-<li>InstruêÂ§êÂ£o escrita: identificar a condiêÂ§êÂ£o inicial.</li>
-<li>Teste automêÂ¡tico: aplicar a decisêÂ£o descrita.</li>
+<li>Instrução escrita: identificar a condição inicial.</li>
+<li>Teste automático: aplicar a decisão descrita.</li>
 <li>Regra deny: conferir o efeito no exemplo.</li>
-<li>Hook que bloqueia: registrar a evidêÂªncia de saêÂ­da.</li>
+<li>Hook que bloqueia: registrar a evidência de saída.</li>
 </ol>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>ê¢Åâ FaêÂ§a assim</h3>
-<p>ê¢Åâ Repita as proibiêÂ§êÂµes graves como regra deny ou hook, alêÂ©m do texto.</p>
+<h3>✓ Faça assim</h3>
+<p>✓ Repita as proibições graves como regra deny ou hook, além do texto.</p>
 </div>
 <div class="compare-bad">
-<h3>ê¢Åâ Evite este erro</h3>
-<p>ê¢Åâ Confiar sêÂ³ no pedido feito no chat para algo irreversêÂ­vel.</p>
+<h3>✗ Evite este erro</h3>
+<p>✗ Confiar só no pedido feito no chat para algo irreversível.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Pegue o CLAUDE.md ou AGENTS.md de um projeto seu (ou crie um) e acrescente o bloco de nêÂ­vel, critêÂ©rio de pronto e trêÂªs proibiêÂ§êÂµes.</p>
+<p>Pegue o CLAUDE.md ou AGENTS.md de um projeto seu (ou crie um) e acrescente o bloco de nível, critério de pronto e três proibições.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>O bloco mêÂ­nimo tem nêÂ­vel, fonte da verdade, definiêÂ§êÂ£o de pronto e proibiêÂ§êÂµes com ê¢â¬Åse pedirem, passe para mimê¢â¬Â. Se o projeto tem deploy, a proibiêÂ§êÂ£o de deploy tambêÂ©m deve virar regra deny, porque o texto sozinho depende do agente obedecer.</p>
+<p>O bloco mínimo tem nível, fonte da verdade, definição de pronto e proibições com “se pedirem, passe para mim”. Se o projeto tem deploy, a proibição de deploy também deve virar regra deny, porque o texto sozinho depende do agente obedecer.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">ê¢Åâ</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-inema-read-toggle="">
+<span aria-hidden="true">✓</span>
+<span data-inema-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dêÂºvida</button>
+<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
-<section class="lesson" data-ARCKHÉ-topic="modulo-4-1#topico-6" id="topico-6">
+<section class="lesson" data-inema-topic="modulo-4-1#topico-6" id="topico-6">
 <div class="lesson-head">
 <span class="circle">6</span>
-<h2>O gargalo êÂ© clareza, nêÂ£o a IA</h2>
+<h2>O gargalo é clareza, não a IA</h2>
 </div>
 <figure class="diagram">
 <div aria-label="Diagrama com rolagem horizontal em telas pequenas" class="diagram-scroll" role="region" tabindex="0">
-<svg aria-label="Delegar ê¢â â Observar ê¢â â Corrigir uma regra ê¢â â Subir de nêÂ­vel" class="w-full h-auto" role="img" viewbox="0 0 720 200">
+<svg aria-label="Delegar → Observar → Corrigir uma regra → Subir de nível" class="w-full h-auto" role="img" viewbox="0 0 720 200">
 <defs>
 <pattern height="24" id="d4-1-6-grid" patternunits="userSpaceOnUse" width="24">
-<circle cx="2" cy="2" fill="#AA85B1" opacity=".13" r="1"></circle>
+<circle cx="2" cy="2" fill="#fbbf24" opacity=".13" r="1"></circle>
 </pattern>
 <filter id="d4-1-6-glow">
 <fegaussianblur result="b" stddeviation="1.8"></fegaussianblur>
@@ -895,144 +865,144 @@ Como verificar: abra uma sessêÂ£o nova e peêÂ§a ê¢â¬Åresuma e
 </femerge>
 </filter>
 <marker id="d4-1-6-arrow" markerheight="7" markerwidth="7" orient="auto" refx="6" refy="3.5">
-<path d="M0 0 7 3.5 0 7" fill="#AA85B1"></path>
+<path d="M0 0 7 3.5 0 7" fill="#fbbf24"></path>
 </marker>
 </defs>
 <rect fill="#0f172a" height="200" width="720"></rect>
 <rect fill="url(#d4-1-6-grid)" height="200" width="720"></rect>
-<path d="M280 54 H414" fill="none" marker-end="url(#d4-1-6-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
-<path d="M540 87 V110" fill="none" marker-end="url(#d4-1-6-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
-<path d="M420 148 H287" fill="none" marker-end="url(#d4-1-6-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
-<path d="M160 116 V92" fill="none" marker-end="url(#d4-1-6-arrow)" opacity=".6" stroke="#AA85B1" stroke-width="1.8"></path>
+<path d="M280 54 H414" fill="none" marker-end="url(#d4-1-6-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
+<path d="M540 87 V110" fill="none" marker-end="url(#d4-1-6-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
+<path d="M420 148 H287" fill="none" marker-end="url(#d4-1-6-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
+<path d="M160 116 V92" fill="none" marker-end="url(#d4-1-6-arrow)" opacity=".6" stroke="#fbbf24" stroke-width="1.8"></path>
 <g>
-<rect fill="#111827" filter="url(#d4-1-6-glow)" height="64" rx="10" stroke="#AA85B1" stroke-width="2" width="240" x="40" y="22"></rect>
+<rect fill="#111827" filter="url(#d4-1-6-glow)" height="64" rx="10" stroke="#fbbf24" stroke-width="2" width="240" x="40" y="22"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="160.0" y="59.0">Delegar</text>
 </g>
 <g>
-<rect fill="#111827" height="64" rx="10" stroke="#697B93" stroke-width="2" width="240" x="420" y="22"></rect>
+<rect fill="#111827" height="64" rx="10" stroke="#38bdf8" stroke-width="2" width="240" x="420" y="22"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="540.0" y="59.0">Observar</text>
 </g>
 <g>
-<rect fill="#111827" height="64" rx="10" stroke="#697B93" stroke-width="2" width="240" x="420" y="116"></rect>
+<rect fill="#111827" height="64" rx="10" stroke="#38bdf8" stroke-width="2" width="240" x="420" y="116"></rect>
 <text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="540.0" y="153.0">Corrigir uma regra</text>
 </g>
 <g>
-<rect fill="#111827" height="64" rx="10" stroke="#697B93" stroke-width="2" width="240" x="40" y="116"></rect>
-<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="160.0" y="153.0">Subir de nêÂ­vel</text>
+<rect fill="#111827" height="64" rx="10" stroke="#38bdf8" stroke-width="2" width="240" x="40" y="116"></rect>
+<text fill="#e5e7eb" font-size="14" font-weight="600" text-anchor="middle" x="160.0" y="153.0">Subir de nível</text>
 </g>
 </svg>
 </div>
-<figcaption>O ciclo nêÂ£o termina: cada volta comeêÂ§a com a delegaêÂ§êÂ£o ajustada pelo erro da volta anterior.</figcaption>
+<figcaption>O ciclo não termina: cada volta começa com a delegação ajustada pelo erro da volta anterior.</figcaption>
 </figure>
-<div class="ARCKHÉ-prose">
-<h3>O que êÂ©</h3>
-<p data-ARCKHÉ-block="m4-1-t6-p1" id="m4-1-t6-p1">As 7 perguntas sêÂ£o as mesmas que um bom gestor sempre fez. Sem intenêÂ§êÂ£o, o agente faz com eficiêÂªncia a tarefa errada; sem fonte da verdade, escolhe sozinho a informaêÂ§êÂ£o e escolhe mal; sem critêÂ©rio, diz ê¢â¬Åprontoê¢â¬Â e vocêÂª descobre depois que nêÂ£o estava. E o desenho dos princêÂ­pios êÂ© um cêÂ­rculo: a supervisêÂ£o alimenta de volta a intenêÂ§êÂ£o, cada erro vira regra e cada semana limpa vira um degrau de autonomia.</p>
+<div class="inema-prose">
+<h3>O que é</h3>
+<p data-inema-block="m4-1-t6-p1" id="m4-1-t6-p1">As 7 perguntas são as mesmas que um bom gestor sempre fez. Sem intenção, o agente faz com eficiência a tarefa errada; sem fonte da verdade, escolhe sozinho a informação e escolhe mal; sem critério, diz “pronto” e você descobre depois que não estava. E o desenho dos princípios é um círculo: a supervisão alimenta de volta a intenção, cada erro vira regra e cada semana limpa vira um degrau de autonomia.</p>
 <h3>Por que aprender</h3>
-<p data-ARCKHÉ-block="m4-1-t6-p2" id="m4-1-t6-p2">Culpar ê¢â¬Åa IAê¢â¬Â impede de corrigir o que estêÂ¡ ao seu alcance: a delegaêÂ§êÂ£o. Quando vocêÂª trata cada erro como uma regra faltando, o agente melhora semana a semana sem trocar de ferramenta. O cêÂ­rculo transforma a ficha num processo vivo, nêÂ£o num formulêÂ¡rio preenchido uma vez.</p>
+<p data-inema-block="m4-1-t6-p2" id="m4-1-t6-p2">Culpar “a IA” impede de corrigir o que está ao seu alcance: a delegação. Quando você trata cada erro como uma regra faltando, o agente melhora semana a semana sem trocar de ferramenta. O círculo transforma a ficha num processo vivo, não num formulário preenchido uma vez.</p>
 <h3>Conceitos-chave</h3>
 </div>
 <div class="key-grid">
 <div class="key">
-<strong>Sem intenêÂ§êÂ£o</strong>faz bem a tarefa errada.</div>
+<strong>Sem intenção</strong>faz bem a tarefa errada.</div>
 <div class="key">
-<strong>Sem fonte</strong>escolhe mal a informaêÂ§êÂ£o.</div>
+<strong>Sem fonte</strong>escolhe mal a informação.</div>
 <div class="key">
-<strong>Sem critêÂ©rio</strong>ê¢â¬Åprontoê¢â¬Â que nêÂ£o estêÂ¡ pronto.</div>
+<strong>Sem critério</strong>“pronto” que não está pronto.</div>
 <div class="key">
-<strong>CêÂ­rculo</strong>erro observado vira regra nova.</div>
+<strong>Círculo</strong>erro observado vira regra nova.</div>
 </div>
 <div class="code-box">
 <div class="code-head">
-<span>EXEMPLO COMENTADO êÂ· 4.1.6</span>
+<span>EXEMPLO COMENTADO · 4.1.6</span>
 <button data-copy="code-4-1-6">Copiar exemplo</button>
 </div>
 <pre id="code-4-1-6">
 <code>Objetivo: transformar um erro do agente em regra, em vez de culpar a ferramenta.
 
 Erro observado: &lt;o que ele fez de errado&gt;
-Qual princêÂ­pio faltou? (marque um)
-[ ] intenêÂ§êÂ£o  [ ] contexto  [ ] dados  [ ] critêÂ©rio
-[ ] autonomia [ ] observaêÂ§êÂ£o [ ] supervisêÂ£o
-Regra nova (uma frase): &lt;ex.: ê¢â¬Åse o preêÂ§o nêÂ£o estiver na tabela, escreva [FALTA PREêâ¡O]ê¢â¬Â&gt;
-Onde entra: &lt;seêÂ§êÂ£o da ficha ou do CLAUDE.md&gt;
-Linha no registro: | &lt;data&gt; | &lt;o que quebrou&gt; | &lt;menor correêÂ§êÂ£o&gt; | &lt;regra alterada&gt; |
+Qual princípio faltou? (marque um)
+[ ] intenção  [ ] contexto  [ ] dados  [ ] critério
+[ ] autonomia [ ] observação [ ] supervisão
+Regra nova (uma frase): &lt;ex.: “se o preço não estiver na tabela, escreva [FALTA PREÇO]”&gt;
+Onde entra: &lt;seção da ficha ou do CLAUDE.md&gt;
+Linha no registro: | &lt;data&gt; | &lt;o que quebrou&gt; | &lt;menor correção&gt; | &lt;regra alterada&gt; |
 
-Como verificar: repita a mesma situaêÂ§êÂ£o na semana seguinte; se o erro nêÂ£o voltou, a regra funcionou.</code>
+Como verificar: repita a mesma situação na semana seguinte; se o erro não voltou, a regra funcionou.</code>
 </pre>
 </div>
 <div class="comparison">
 <div class="compare-good">
-<h3>ê¢Åâ FaêÂ§a assim</h3>
-<p>ê¢Åâ Para cada erro, pergunte ê¢â¬Åqual das 7 perguntas eu nêÂ£o respondi?ê¢â¬Â.</p>
+<h3>✓ Faça assim</h3>
+<p>✓ Para cada erro, pergunte “qual das 7 perguntas eu não respondi?”.</p>
 </div>
 <div class="compare-bad">
-<h3>ê¢Åâ Evite este erro</h3>
-<p>ê¢Åâ Trocar de ferramenta ou de modelo antes de revisar a instruêÂ§êÂ£o.</p>
+<h3>✗ Evite este erro</h3>
+<p>✗ Trocar de ferramenta ou de modelo antes de revisar a instrução.</p>
 </div>
 </div>
 <div class="practice">
 <h3>Pratique antes de revelar</h3>
-<p>Lembre de um erro recente de uma IA que vocêÂª usa. Classifique em um dos trêÂªs sintomas (intenêÂ§êÂ£o, fonte, critêÂ©rio) e escreva a regra que o evitaria.</p>
+<p>Lembre de um erro recente de uma IA que você usa. Classifique em um dos três sintomas (intenção, fonte, critério) e escreva a regra que o evitaria.</p>
 <details>
 <summary>Ver resposta comentada</summary>
-<p>Quase sempre o erro cabe num dos trêÂªs: tarefa errada (intenêÂ§êÂ£o), dado errado (fonte) ou entrega incompleta (critêÂ©rio). A regra boa êÂ© curta, especêÂ­fica e testêÂ¡vel na semana seguinte.</p>
+<p>Quase sempre o erro cabe num dos três: tarefa errada (intenção), dado errado (fonte) ou entrega incompleta (critério). A regra boa é curta, específica e testável na semana seguinte.</p>
 </details>
 </div>
 <div class="read-controls">
-<button aria-pressed="false" data-ARCKHÉ-read-toggle="">
-<span aria-hidden="true">ê¢Åâ</span>
-<span data-ARCKHÉ-read-label="">Marcar como lido</span>
+<button aria-pressed="false" data-inema-read-toggle="">
+<span aria-hidden="true">✓</span>
+<span data-inema-read-label="">Marcar como lido</span>
 </button>
-<button aria-pressed="false" data-ARCKHÉ-doubt-toggle="">Tenho uma dêÂºvida</button>
+<button aria-pressed="false" data-inema-doubt-toggle="">Tenho uma dúvida</button>
 </div>
 </section>
-<section class="quiz" data-ARCKHÉ-check="q-4-1">
+<section class="quiz" data-inema-check="q-4-1">
 <span class="eyebrow">CHECAGEM SEM BLOQUEIO</span>
 <h2>Confira seu entendimento</h2>
-<p>Um agente entregou, com muita eficiêÂªncia, um relatêÂ³rio sobre o assunto errado. Segundo o segredo dos 7 princêÂ­pios, qual êÂ© a causa mais provêÂ¡vel?</p>
+<p>Um agente entregou, com muita eficiência, um relatório sobre o assunto errado. Segundo o segredo dos 7 princípios, qual é a causa mais provável?</p>
 <div class="quiz-options">
-<button data-ARCKHÉ-check-option="0">A IA ainda nêÂ£o êÂ© inteligente o bastante para essa tarefa.</button>
-<button data-ARCKHÉ-check-option="1">A intenêÂ§êÂ£o nêÂ£o foi escrita com clareza na delegaêÂ§êÂ£o.</button>
-<button data-ARCKHÉ-check-option="2">Faltou dar ao agente autonomia total para decidir sozinho.</button>
+<button data-inema-check-option="0">A IA ainda não é inteligente o bastante para essa tarefa.</button>
+<button data-inema-check-option="1">A intenção não foi escrita com clareza na delegação.</button>
+<button data-inema-check-option="2">Faltou dar ao agente autonomia total para decidir sozinho.</button>
 </div>
-<div aria-live="polite" data-ARCKHÉ-check-feedback="" role="status">
+<div aria-live="polite" data-inema-check-feedback="" role="status">
 </div>
 </section>
 <section class="module-summary">
-<h2>O que vocêÂª leva deste mêÂ³dulo</h2>
-<p>Reconhecer cada princêÂ­pio numa prêÂ¡tica de gestêÂ£o que vocêÂª jêÂ¡ usa e traduzi-la em instruêÂ§êÂ£o escrita para um agente, inclusive num agente de cêÂ³digo.</p>
+<h2>O que você leva deste módulo</h2>
+<p>Reconhecer cada princípio numa prática de gestão que você já usa e traduzi-la em instrução escrita para um agente, inclusive num agente de código.</p>
 <ul>
-<li>êâ° gestêÂ£o de gente com outro nome.</li>
-<li>O que o agente nêÂ£o ê¢â¬Åpega no arê¢â¬Â.</li>
-<li>Quem programa com agentes jêÂ¡ vive isso.</li>
-<li>Modos de permissêÂ£o sêÂ£o a escada N0ê¢â¬âN4 com botêÂ£o.</li>
-<li>InstruêÂ§êÂµes, testes e hooks: o mêÂ©todo em produêÂ§êÂ£o.</li>
-<li>O gargalo êÂ© clareza, nêÂ£o a IA.</li>
+<li>É gestão de gente com outro nome.</li>
+<li>O que o agente não “pega no ar”.</li>
+<li>Quem programa com agentes já vive isso.</li>
+<li>Modos de permissão são a escada N0–N4 com botão.</li>
+<li>Instruções, testes e hooks: o método em produção.</li>
+<li>O gargalo é clareza, não a IA.</li>
 </ul>
-<p>PrêÂ³xima aêÂ§êÂ£o: aplique o que aprendeu na ficha do seu agente e anote o que ainda precisa de revisêÂ£o.</p>
+<p>Próxima ação: aplique o que aprendeu na ficha do seu agente e anote o que ainda precisa de revisão.</p>
 </section>
 <div class="actions">
-<a class="btn" href="index.html">ê¢â Â Mapa da trilha</a>
-<a class="btn cta" href="../trilha4/modulo-4-2.html">PrêÂ³ximo: Projeto final: seu agente em produêÂ§êÂ£o ê¢â â</a>
+<a class="btn" href="index.html">← Mapa da trilha</a>
+<a class="btn cta" href="../trilha4/modulo-4-2.html">Próximo: Projeto final: seu agente em produção →</a>
 </div>
 </article>
 </div>
-<p class="muted">ReferêÂªncia deste mêÂ³dulo: materiais do projeto 7PA e <a href="../../index.html#fontes">fontes e critêÂ©rios editoriais do curso</a>.</p>
+<p class="muted">Referência deste módulo: materiais do projeto 7PA e <a href="../../index.html#fontes">fontes e critérios editoriais do curso</a>.</p>
 </main>
 <footer>
-<div class="wrap">GestêÂ£o de Agentes de IA: os 7 PrincêÂ­pios êÂ· ARCKHÉ AI êÂ· v1.0.0 êÂ· Curso em portuguêÂªs<br/>Material educativo autoral do projeto 7PA. Progresso salvo neste navegador; exporte uma cêÂ³pia em Minha jornada.<br/>
-<a href="../../index.html#fontes">Fontes e critêÂ©rios editoriais</a> êÂ· <a href="https://linnoff88-dev.github.io/arckhe-curso-7pa/" rel="noopener" target="_blank">Ficha do Agente</a> êÂ· <a download="" href="../../materiais/entrevistador.md">Prompt entrevistador</a>
+<div class="wrap">Gestão de Agentes de IA: os 7 Princípios · ARCKHÉ AI.CLUB · v1.0.0 · Curso em português<br/>Material educativo autoral do projeto 7PA. Progresso salvo neste navegador; exporte uma cópia em Minha jornada.<br/>
+<a href="../../index.html#fontes">Fontes e critérios editoriais</a> · <a href="https://inematds.github.io/7pa/" rel="noopener" target="_blank">Ficha do Agente</a> · <a download="" href="../../materiais/entrevistador.md">Prompt entrevistador</a>
 </div>
 </footer>
-<dialog aria-label="Leitura do mêÂ³dulo" id="module-modal">
-<button data-close-modal="">Fechar mêÂ³dulo</button>
-<iframe title="ConteêÂºdo completo do mêÂ³dulo">
+<dialog aria-label="Leitura do módulo" id="module-modal">
+<button data-close-modal="">Fechar módulo</button>
+<iframe title="Conteúdo completo do módulo">
 </iframe>
 </dialog>
-<script id="quiz-data" type="application/json">{"id": "q-4-1", "q": "Um agente entregou, com muita eficiêÂªncia, um relatêÂ³rio sobre o assunto errado. Segundo o segredo dos 7 princêÂ­pios, qual êÂ© a causa mais provêÂ¡vel?", "options": ["A IA ainda nêÂ£o êÂ© inteligente o bastante para essa tarefa.", "A intenêÂ§êÂ£o nêÂ£o foi escrita com clareza na delegaêÂ§êÂ£o.", "Faltou dar ao agente autonomia total para decidir sozinho."], "answer": "1", "explain": {"0": "O agente nêÂ£o erra por ser burro; erra porque a delegaêÂ§êÂ£o foi mal feita. Sem intenêÂ§êÂ£o escrita, ele executa bem a tarefa errada. O gargalo êÂ© a clareza de quem delega, nêÂ£o a IA.", "1": "O agente nêÂ£o erra por ser burro; erra porque a delegaêÂ§êÂ£o foi mal feita. Sem intenêÂ§êÂ£o escrita, ele executa bem a tarefa errada. O gargalo êÂ© a clareza de quem delega, nêÂ£o a IA.", "2": "O agente nêÂ£o erra por ser burro; erra porque a delegaêÂ§êÂ£o foi mal feita. Sem intenêÂ§êÂ£o escrita, ele executa bem a tarefa errada. O gargalo êÂ© a clareza de quem delega, nêÂ£o a IA."}}</script>
+<script id="quiz-data" type="application/json">{"id": "q-4-1", "q": "Um agente entregou, com muita eficiência, um relatório sobre o assunto errado. Segundo o segredo dos 7 princípios, qual é a causa mais provável?", "options": ["A IA ainda não é inteligente o bastante para essa tarefa.", "A intenção não foi escrita com clareza na delegação.", "Faltou dar ao agente autonomia total para decidir sozinho."], "answer": "1", "explain": {"0": "O agente não erra por ser burro; erra porque a delegação foi mal feita. Sem intenção escrita, ele executa bem a tarefa errada. O gargalo é a clareza de quem delega, não a IA.", "1": "O agente não erra por ser burro; erra porque a delegação foi mal feita. Sem intenção escrita, ele executa bem a tarefa errada. O gargalo é a clareza de quem delega, não a IA.", "2": "O agente não erra por ser burro; erra porque a delegação foi mal feita. Sem intenção escrita, ele executa bem a tarefa errada. O gargalo é a clareza de quem delega, não a IA."}}</script>
 <script src="../../assets/learn.js">
 </script>
 <script src="../../assets/course.js">
 </script>
-<nav aria-label="Idioma do curso" data-course-languages=""><a aria-current="page" href="modulo-4-1.html" hreflang="pt-BR" lang="pt-BR">PortuguêÂªs</a><a href="../../en/curso/trilha4/modulo-4-1.html" hreflang="en" lang="en">English</a><a href="../../es/curso/trilha4/modulo-4-1.html" hreflang="es" lang="es">EspaêÂ±ol</a></nav><script data-course-language-hash="">document.querySelectorAll('[data-course-languages] a').forEach(function(a){a.addEventListener('click',function(){a.href=a.getAttribute('href').split('#')[0]+location.hash;});});</script></body>
+<nav aria-label="Idioma do curso" data-course-languages=""><a aria-current="page" href="modulo-4-1.html" hreflang="pt-BR" lang="pt-BR">Português</a><a href="../../en/curso/trilha4/modulo-4-1.html" hreflang="en" lang="en">English</a><a href="../../es/curso/trilha4/modulo-4-1.html" hreflang="es" lang="es">Español</a></nav><script data-course-language-hash="">document.querySelectorAll('[data-course-languages] a').forEach(function(a){a.addEventListener('click',function(){a.href=a.getAttribute('href').split('#')[0]+location.hash;});});</script></body>
 </html>

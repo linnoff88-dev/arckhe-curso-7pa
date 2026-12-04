@@ -11,18 +11,18 @@ def key(s):return hashlib.sha256((VERSION+'\0'+s).encode()).hexdigest()[:24]
 def unit(s,setter,markup=False,markdown=False):
  if not s:return
  lead=re.match(r'^\s*',s).group();tail=re.search(r'\s*$',s).group();v=s.strip();protected=[]
- def mask(m):protected.append(m.group());return 'ê¢Å¸ÂªP'+str(len(protected)-1)+'ê¢Å¸Â«'
+ def mask(m):protected.append(m.group());return '⟪P'+str(len(protected)-1)+'⟫'
  if markup:v=re.sub(r'<(?:code|pre)\b[^>]*>.*?</(?:code|pre)>|<[^>]*>',mask,v,flags=re.S)
  if markdown:v=re.sub(r'```.*?```|`[^`\n]+`|(?<=\]\()[^)]+(?=\))',mask,v,flags=re.S)
  v=re.sub(r'https?://[^\s<>]+|\b(?:CLAUDE|AGENTS|README)\.md\b',mask,v)
  v=re.sub(r'(?<![\w])(?:[~.]?/)?(?:[\w.-]+/)+[\w.*-]*|\b[\w.-]+\.(?:md|csv|json|py|html|yaml|toml|js|zip)\b|\$[a-z][a-z0-9-]+|\bSKILL\.md\b',mask,v)
  v=html.unescape(v) if markup else v
- if not re.search(r'[A-Za-zêâ¬-êÂ¿]',re.sub(r'ê¢Å¸ÂªP\d+ê¢Å¸Â«','',v)):return
+ if not re.search(r'[A-Za-zÀ-ÿ]',re.sub(r'⟪P\d+⟫','',v)):return
  if v in ['ARCKHê AI','ARCKHê.PRO','ARCKHê','Laya','Jev','TypeSafe','Python','JSON','HTML','API','GitHub','Claude','Codex']:return
  k=key(v);CAT[k]=v
  def apply(value):
   if markup:value=html.escape(html.unescape(value),quote=False)
-  for i,t in enumerate(protected):value=value.replace('ê¢Å¸ÂªP'+str(i)+'ê¢Å¸Â«',t)
+  for i,t in enumerate(protected):value=value.replace('⟪P'+str(i)+'⟫',t)
   setter(lead+value+tail)
  ACTIONS.append((k,apply))
 def json_units(obj):
@@ -47,10 +47,10 @@ def code_or_prose(text,setter):
  for i,line in enumerate(lines):
   m=re.match(r'^(\s*# ?)([^!].*?)(\n?)$',line)
   if m:unit(m[2],lambda t,i=i,m=m:lines.__setitem__(i,m[1]+t+m[3]));continue
-  # Blocos mistos (comandos + texto): traduz as linhas que nêÂ£o sêÂ£o comando; comandos, URLs e caminhos ficam literais.
+  # Blocos mistos (comandos + texto): traduz as linhas que não são comando; comandos, URLs e caminhos ficam literais.
   if re.match(r'^\s*(?:git|mkdir|ln|cd|npm|npx|node|python3|curl|source|export|from|import|def|return)\b',line):continue
   m=re.match(r'^(\s*)(.*?)(\n?)$',line)
-  if m and re.search(r'[A-Za-zêâ¬-êÂ¿]{3}',m[2]):unit(m[2],lambda t,i=i,m=m:lines.__setitem__(i,m[1]+t+m[3]))
+  if m and re.search(r'[A-Za-zÀ-ÿ]{3}',m[2]):unit(m[2],lambda t,i=i,m=m:lines.__setitem__(i,m[1]+t+m[3]))
  ACTIONS.append((None,lambda _:setter(''.join(lines))))
 def soup_units(s):
  selected=set()
@@ -84,7 +84,7 @@ def langnav(s,root,rel,lang):
  base='https://linnoff88-dev.github.io/arckhe-curso-7pa/
  current=root/(lang if lang!='pt' else '')/rel
  nav=s.new_tag('nav',attrs={'data-course-languages':'','aria-label':{'pt':'Idioma do curso','en':'Course language','es':'Idioma del curso'}[lang]})
- for code,label in [('pt','PortuguêÂªs'),('en','English'),('es','EspaêÂ±ol')]:
+ for code,label in [('pt','Português'),('en','English'),('es','Español')]:
   folder='' if code=='pt' else code+'/'
   url=base+folder+rel.as_posix();loc='pt-BR' if code=='pt' else code
   s.head.append(s.new_tag('link',rel='alternate',hreflang=loc,href=url))
@@ -134,7 +134,7 @@ def collect(root,lang):
   outputs[Path(rel)]=src
  return outputs
 def local_urls(text,lang):
- # Ferramentas do 7PA têÂªm versêÂµes /en/ e /es/: aponte para o idioma da pêÂ¡gina.
+ # Ferramentas do 7PA têm versões /en/ e /es/: aponte para o idioma da página.
  text=re.sub(r'(linnoff88-dev\.github\.io/7pa/(?:guia|galeria))(?![/\w-])',r'\g<1>/',text)
  text=re.sub(r'(linnoff88-dev\.github\.io/7pa-segredo/)(?!en/|es/)',r'\g<1>'+lang+'/',text)
  text=re.sub(r'(linnoff88-dev\.github\.io/7pa/(?:guia|galeria)/)(?!en/|es/)',r'\g<1>'+lang+'/',text)
@@ -151,7 +151,7 @@ def build(root,lang):
  for rel in cfg['copy']:
   p=dst/rel;p.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(root/rel,p)
   if rel == 'assets/patches.css':
-   hint={'en':' On mobile, swipe the diagram to see every step.','es':' En el mêÂ³vil, desliza el diagrama para ver todas las etapas.'}[lang]
+   hint={'en':' On mobile, swipe the diagram to see every step.','es':' En el móvil, desliza el diagrama para ver todas las etapas.'}[lang]
    p.write_text(p.read_text().replace(' No celular, deslize o diagrama para ver todas as etapas.',hint))
  for rel,obj in outputs.items():
   if isinstance(obj,BeautifulSoup):
@@ -165,7 +165,7 @@ def build(root,lang):
     elif isinstance(o.get('course'),dict):o['course']['id']+='-'+lang
     tag.string=json.dumps(o,ensure_ascii=False)
    for e in obj.select('[onclick]'):
-    if 'openModal(' in e['onclick']:e['onclick']=e['onclick'].replace('MêÂ³dulo ', 'Module ' if lang=='en' else 'MêÂ³dulo ')
+    if 'openModal(' in e['onclick']:e['onclick']=e['onclick'].replace('Módulo ', 'Module ' if lang=='en' else 'Módulo ')
    langnav(obj,root,rel,lang)
    obj=local_urls(re.sub(r"(?i)(<!doctype html>)\s*",r"\1\n",str(obj)),lang)
   elif isinstance(obj,list):obj=local_urls(''.join(obj),lang)

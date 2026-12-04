@@ -1,11 +1,11 @@
 /*!
- * ARCKHê learn.js ê¢â¬â camada de aprendizagem v2 (formato-curso-v2)
+ * ARCKHê learn.js — camada de aprendizagem v2 (formato-curso-v2)
  * ------------------------------------------------------------------
  * Namespace unico: window.ARCKHê (IIFE inline, sem build, sem deps).
  * Enhancement progressivo: se isto quebrar ou o localStorage estiver
  * bloqueado, o curso continua 100% legivel. Toda I/O em wrappers
- * no-throw; falha sempre para o estado seguro. Modelo de dados = êÂ§1
- * do DESIGN-SPEC; API = êÂ§2; markup = êÂ§4.
+ * no-throw; falha sempre para o estado seguro. Modelo de dados = §1
+ * do DESIGN-SPEC; API = §2; markup = §4.
  *
  * Chaves localStorage:
  *   ARCKHê.<courseId>.read   { "modulo-1-1#topico-3": true, ... }
@@ -29,7 +29,7 @@
 
   var SCHEMA_VERSION = 1;
 
-  // Nomes canonicos das CSS vars (espelham êÂ§3.5 / learn.css).
+  // Nomes canonicos das CSS vars (espelham §3.5 / learn.css).
   var coreVars = {
     fontScale: '--ARCKHê-font-scale',   // multiplicador no :root (1 | 1.12 | 1.25)
     measure: '--measure',              // largura da prosa (ch)
@@ -94,7 +94,7 @@
   };
 
   // ===================================================================
-  // 1. UTILITARIOS BLINDADOS (êÂ§2.10) ê¢â¬â nao-publicos, no-throw
+  // 1. UTILITARIOS BLINDADOS (§2.10) — nao-publicos, no-throw
   // ===================================================================
 
   function warn() {
@@ -313,7 +313,7 @@
   function setMeta(o) { return storageSet(key('meta'), o); }
 
   // ===================================================================
-  // 3. PREFS / TEMA (êÂ§2.8, êÂ§3) ê¢â¬â global ARCKHê.prefs + fallback legado
+  // 3. PREFS / TEMA (§2.8, §3) — global ARCKHê.prefs + fallback legado
   // ===================================================================
 
   function migratePrefs(p) {
@@ -397,7 +397,7 @@
       // CSS vars (leitura).
       var st = html.style;
       st.setProperty(coreVars.fontScale, (p.fontScale / 100).toString());
-      // font-size do :root em % (resto em rem escala junto) ê¢â¬â nunca px
+      // font-size do :root em % (resto em rem escala junto) — nunca px
       st.setProperty('font-size', p.fontScale + '%');
       st.setProperty(coreVars.measure, p.lineWidth + 'ch');
       st.setProperty(coreVars.leading, p.leading.toString());
@@ -416,7 +416,7 @@
           : '"Inter", system-ui, sans-serif');
       st.setProperty(coreVars.fontBody, fam);
 
-      // Acento (HSL) ê¢â¬â travado na familia ARCKHê.
+      // Acento (HSL) — travado na familia ARCKHê.
       var a = ACCENTS[p.accent] || ACCENTS.emerald;
       st.setProperty(coreVars.accentH, a.h + '');
       st.setProperty(coreVars.accentS, a.s + '%');
@@ -463,7 +463,7 @@
   }
 
   // ===================================================================
-  // 4. PROGRESSO (derivado do DOM) ê¢â¬â êÂ§2.2
+  // 4. PROGRESSO (derivado do DOM) — §2.2
   // ===================================================================
 
   // Lista todos os ids de topico (data-ARCKHê-topic) no DOM, com escopo.
@@ -514,7 +514,7 @@
   // Cada pagina pode declarar a estrutura COMPLETA do curso via
   //   <script type="application/json" data-ARCKHê-manifest>{...}</script>
   // ou window.ARCKHê_MANIFEST. Sem manifesto, o progresso degrada para o DOM
-  // da pagina atual (so o modulo corrente) ê¢â¬â por isso a agregacao curso/trilha
+  // da pagina atual (so o modulo corrente) — por isso a agregacao curso/trilha
   // entre paginas SO funciona com manifesto.
   var _manifest; // undefined = nao tentou; null = ausente
   function getManifest() {
@@ -542,7 +542,7 @@
       var mods = tk.modules || [];
       for (var j = 0; j < mods.length; j++) {
         var md = mods[j];
-        out.push({ id: String(md.id), track: trk, topics: (+md.topics || 0), title: md.title || ("MêÂ³dulo " + md.id), href: md.href || null });
+        out.push({ id: String(md.id), track: trk, topics: (+md.topics || 0), title: md.title || ("Módulo " + md.id), href: md.href || null });
       }
     }
     return out;
@@ -649,9 +649,9 @@
     btn.classList.toggle('is-read', isOn);
     // estado por icone+texto+cor (1.4.1): atualiza label se houver slot
     var lbl = btn.querySelector('[data-ARCKHê-read-label]');
-    if (lbl) lbl.textContent = isOn ? "LeêÂ­do" : "Marcar como leêÂ­do";
+    if (lbl) lbl.textContent = isOn ? "Leído" : "Marcar como leído";
     else if (!btn.querySelector('svg') && !btn.children.length) {
-      btn.textContent = isOn ? "LeêÂ­do" : "Marcar como leêÂ­do";
+      btn.textContent = isOn ? "Leído" : "Marcar como leído";
     }
     if (sec) sec.classList.toggle('is-read', isOn);
   }
@@ -717,7 +717,7 @@
   }
 
   // ===================================================================
-  // 5. DUVIDA ê¢â¬â êÂ§2.3
+  // 5. DUVIDA — §2.3
   // ===================================================================
 
   function toggleDoubt(itemId) {
@@ -790,7 +790,7 @@
   }
 
   // ===================================================================
-  // 6. NOTAS / HIGHLIGHT ê¢â¬â êÂ§2.4 (TreeWalker, nunca surroundContents)
+  // 6. NOTAS / HIGHLIGHT — §2.4 (TreeWalker, nunca surroundContents)
   // ===================================================================
 
   // Acha o bloco anotavel (data-ARCKHê-block) que contem o node.
@@ -869,10 +869,10 @@
     // MVP: restringe a UM bloco anotavel (contiguidade + robustez).
     var block = blockOf(range.startContainer);
     var endBlock = blockOf(range.endContainer);
-    if (!block) { notify("Selecciona texto dentro de un pêÂ¡rrafo que admita anotaciones.", 'warn'); return null; }
+    if (!block) { notify("Selecciona texto dentro de un párrafo que admita anotaciones.", 'warn'); return null; }
     if (endBlock && endBlock !== block) {
       // colapsa a selecao ao bloco inicial (E8: nao tenta cross-node)
-      notify("La selecciêÂ³n se limita a un pêÂ¡rrafo.", 'warn');
+      notify("La selección se limita a un párrafo.", 'warn');
     }
     var blockId = block.getAttribute('data-ARCKHê-block');
     if (!blockId) { notify("Este fragmento no admite anotaciones.", 'warn'); return null; }
@@ -923,7 +923,7 @@
     return rec.id;
   }
 
-  // Re-ancoragem por busca literal do quote (fallbacks êÂ§1.4).
+  // Re-ancoragem por busca literal do quote (fallbacks §1.4).
   function applyByQuote(block, rec) {
     var text = block.textContent || '';
     var idx = text.indexOf(rec.quote);
@@ -1090,7 +1090,7 @@
     var pop = document.createElement('div');
     pop.className = 'ARCKHê-selpop';
     pop.setAttribute('role', 'toolbar');
-    pop.setAttribute('aria-label', "Anotar selecciêÂ³n");
+    pop.setAttribute('aria-label', "Anotar selección");
     pop.style.position = 'absolute';
     pop.style.display = 'none';
     pop.style.zIndex = '60';
@@ -1112,7 +1112,7 @@
     addBtn.type = 'button';
     addBtn.className = 'ARCKHê-selpop__action';
     addBtn.setAttribute('data-ARCKHê-act', 'note');
-    addBtn.textContent = "AêÂ±adir nota";
+    addBtn.textContent = "Añadir nota";
     pop.appendChild(addBtn);
 
     var copyBtn = document.createElement('button');
@@ -1205,7 +1205,7 @@
   }
 
   // ===================================================================
-  // 7. JORNADA ê¢â¬â êÂ§2.5 (modal acessivel)
+  // 7. JORNADA — §2.5 (modal acessivel)
   // ===================================================================
 
   function getFocusable(root) {
@@ -1363,7 +1363,7 @@
         var trk = String(tk.n != null ? tk.n : tk.track);
         secP.appendChild(meterRow(tk.title || ("Ruta " + trk), progress('trilha:' + trk)));
         (tk.modules || []).forEach(function (md) {
-          secP.appendChild(meterRow(md.title || ("MêÂ³dulo " + md.id), progress('modulo:' + md.id)));
+          secP.appendChild(meterRow(md.title || ("Módulo " + md.id), progress('modulo:' + md.id)));
         });
       });
     } else {
@@ -1373,7 +1373,7 @@
       });
       var mods = uniqueAttr('[data-ARCKHê-module]', 'data-ARCKHê-module');
       mods.forEach(function (md) {
-        secP.appendChild(meterRow("MêÂ³dulo " + md, progress('modulo:' + md)));
+        secP.appendChild(meterRow("Módulo " + md, progress('modulo:' + md)));
       });
     }
 
@@ -1381,8 +1381,8 @@
     var meta = getMeta();
     if (meta.lastTopicAnchor || meta.lastModuleHref) {
       var secC = el('section', 'ARCKHê-journey-sec');
-      secC.appendChild(el('h3', 'ARCKHê-journey__section-title', "Continuar donde lo dejêÂ©"));
-      var resumeBtn = el('button', 'ARCKHê-journey__resume', "Volver al êÂºltimo punto");
+      secC.appendChild(el('h3', 'ARCKHê-journey__section-title', "Continuar donde lo dejé"));
+      var resumeBtn = el('button', 'ARCKHê-journey__resume', "Volver al último punto");
       resumeBtn.type = 'button';
       resumeBtn.addEventListener('click', function () { closeJourney(); resume(); });
       secC.appendChild(resumeBtn);
@@ -1510,7 +1510,7 @@
           rehydrateAll();
           renderJourney(mountEl);
         } else {
-          notify("Archivo no vêÂ¡lido. No se ha cambiado nada.", 'warn');
+          notify("Archivo no válido. No se ha cambiado nada.", 'warn');
         }
       };
       reader.readAsText(file);
@@ -1521,7 +1521,7 @@
     var resetBtn = el('button', 'ARCKHê-btn ARCKHê-danger', "Borrar todo");
     resetBtn.type = 'button';
     resetBtn.addEventListener('click', function () {
-      if (window.confirm("êÂ¿Borrar TODO el progreso, las dudas y las notas de este curso? Esta acciêÂ³n no se puede deshacer.")) {
+      if (window.confirm("¿Borrar TODO el progreso, las dudas y las notas de este curso? Esta acción no se puede deshacer.")) {
         resetCourse();
         rehydrateAll();
         renderJourney(mountEl);
@@ -1584,7 +1584,7 @@
 
   function truncate(s, n) {
     s = String(s);
-    return s.length > n ? s.slice(0, n - 1) + 'ê¢â¬Â¦' : s;
+    return s.length > n ? s.slice(0, n - 1) + '…' : s;
   }
 
   // pula para um item (topico ou nota) por ancora estavel
@@ -1648,7 +1648,7 @@
   }
 
   // ===================================================================
-  // 8. CONTINUAR DE ONDE PAREI ê¢â¬â êÂ§2.6
+  // 8. CONTINUAR DE ONDE PAREI — §2.6
   // ===================================================================
 
   function saveCheckpoint(topicId) {
@@ -1698,7 +1698,7 @@
   }
 
   // ===================================================================
-  // 9. EXPORT / IMPORT ê¢â¬â êÂ§2.7 (round-trip lossless)
+  // 9. EXPORT / IMPORT — §2.7 (round-trip lossless)
   // ===================================================================
 
   function buildExportObject() {
@@ -1771,7 +1771,7 @@
     // parse em variavel temporaria (nao muta estado se invalido)
     var parsed = safeJSON(text, undefined);
     if (parsed === undefined || typeof parsed !== 'object' || parsed === null) {
-      res.errors.push("JSON no vêÂ¡lido o ilegible.");
+      res.errors.push("JSON no válido o ilegible.");
       return res;
     }
     function object(v) { return !!v && typeof v === 'object' && !Array.isArray(v); }
@@ -1794,7 +1794,7 @@
         });
       });
     }
-    if (!valid) { res.errors.push("Archivo incompatible: curso, versiêÂ³n o estructura no vêÂ¡lidos."); return res; }
+    if (!valid) { res.errors.push("Archivo incompatible: curso, versión o estructura no válidos."); return res; }
     var extra = storageGet(key('extra'), {});
     Object.keys(parsed).forEach(function (k) { if (['schemaVersion','courseId','exportedAt','read','doubts','notes','checks','meta'].indexOf(k) < 0) extra[k] = parsed[k]; });
 
@@ -1802,7 +1802,7 @@
 
     if (mode === 'replace') {
       if (!opts.__confirmed) {
-        var ok = window.confirm("êÂ¿Reemplazar TODOS los datos actuales con el archivo importado? Se perderêÂ¡ el progreso actual.");
+        var ok = window.confirm("¿Reemplazar TODOS los datos actuales con el archivo importado? Se perderá el progreso actual.");
         if (!ok) { res.errors.push("cancelado por el usuario"); return res; }
       }
       setRead(incoming.read || {});
@@ -1882,7 +1882,7 @@
   }
 
   // ===================================================================
-  // 10. CHECAGEM LEVE ê¢â¬â êÂ§2.9 (nunca bloqueia)
+  // 10. CHECAGEM LEVE — §2.9 (nunca bloqueia)
   // ===================================================================
 
   function registerCheck(id, def) {
@@ -1902,7 +1902,7 @@
     if (def) correct = (choice === def.answer);
     checks[id] = { choice: choice, correct: correct, ts: Date.now() };
     setChecks(checks);
-    // feedback explicativo por opcao ê¢â¬â NUNCA bloqueia avanco
+    // feedback explicativo por opcao — NUNCA bloqueia avanco
     paintCheckFeedback(id, choice, correct, def);
     emit('progress', { kind: 'check', id: id, correct: correct });
     return { correct: correct };
@@ -1935,7 +1935,7 @@
   }
 
   // ===================================================================
-  // 11. SELETOR DE APARENCIA (popover na nav) ê¢â¬â êÂ§3.8
+  // 11. SELETOR DE APARENCIA (popover na nav) — §3.8
   // ===================================================================
 
   function syncAppearanceUI() {
@@ -2082,7 +2082,7 @@
     noteBtn.addEventListener('click', function () {
       var f = findNote(id);
       var cur = f && f.rec.note ? f.rec.note : '';
-      var txt = window.prompt("Tu anotaciêÂ³n:", cur);
+      var txt = window.prompt("Tu anotación:", cur);
       if (txt !== null) promoteToNote(id, txt);
       removeMarkMenu();
     });
@@ -2119,7 +2119,7 @@
       var rng = currentRange();
       if (a === 'copy' && rng) { copyText(rng.toString()); clearSelectionAndHide(); return; }
       if (a === 'note' && rng) {
-        var txt = window.prompt("Tu anotaciêÂ³n:", '');
+        var txt = window.prompt("Tu anotación:", '');
         var nid = highlight(rng, { color: 'yellow' });
         if (nid && txt !== null && txt !== '') promoteToNote(nid, txt);
         clearSelectionAndHide();
@@ -2161,7 +2161,7 @@
         }
         if (counter) {
           var idx = topics.indexOf(en.target);
-          counter.textContent = "SecciêÂ³n " + (idx + 1) + " de " + topics.length;
+          counter.textContent = "Sección " + (idx + 1) + " de " + topics.length;
         }
       });
     }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
@@ -2265,7 +2265,7 @@
   }
 
   // ===================================================================
-  // 13. INIT ê¢â¬â idempotente e re-entrant
+  // 13. INIT — idempotente e re-entrant
   // ===================================================================
 
   function init(opts) {
@@ -2275,7 +2275,7 @@
       var ok = probeStorage();
       S.ephemeral = !ok;
       if (S.ephemeral) {
-        notify("Modo de lectura: tu progreso no se guardarêÂ¡ en este navegador.", 'warn');
+        notify("Modo de lectura: tu progreso no se guardará en este navegador.", 'warn');
       }
       S.courseId = opts.courseId || detectCourseId();
     }

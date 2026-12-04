@@ -18,10 +18,10 @@
 
 Cada tópico tem diagrama SVG, “O que é / Por que aprender / Conceitos-chave”, exemplo pronto para copiar (com objetivo e como verificar), faça/evite, exercício com resposta comentada, e cada módulo termina com uma checagem. Camada de aprendizagem v2: marcar lido, dúvidas, grifos e notas, Minha jornada, export/import e 5 temas de leitura.
 
-## Ferramentas usadas no curso (projeto [7PA](https://github.com/linnoff88-dev/7pa))
+## Ferramentas usadas no curso (projeto [7PA](https://github.com/linnoff88-dev/arckhe-7pa))
 
-- [Ficha do Agente](https://linnoff88-dev.github.io/arckhe-curso-7pa/7pa/) — 7 perguntas, nível de autonomia calculado, instrução pronta, testes e checklist
-- [Galeria com 10 fichas prontas](https://linnoff88-dev.github.io/arckhe-curso-7pa/7pa/galeria/) · [Guia dos 7 princípios](https://linnoff88-dev.github.io/arckhe-curso-7pa/guia/) · [O Segredo dos 7 Princípios](https://linnoff88-dev.github.io/arckhe-curso-7pa/7pa-segredo/)
+- [Ficha do Agente](https://linnoff88-dev.github.io/arckhe-curso-7pa/) — 7 perguntas, nível de autonomia calculado, instrução pronta, testes e checklist
+- [Galeria com 10 fichas prontas](https://linnoff88-dev.github.io/arckhe-curso-7pa/galeria/) · [Guia dos 7 princípios](https://linnoff88-dev.github.io/arckhe-curso-7pa/) · [O Segredo dos 7 Princípios](https://linnoff88-dev.github.io/arckhe-curso-7pa/)
 - `materiais/entrevistador.md` (prompt para conversar com o ChatGPT/Claude) e `materiais/ficha-agente-SKILL.md` (skill `/ficha-agente` para Claude Code)
 
 ## Como é gerado
@@ -44,7 +44,7 @@ node scripts/verify_locales.mjs                 # PT/EN/ES
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-7pa/cursos/282-gestao-de-agentes-de-ia-os-7-principios/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-7pa/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-7pa/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-7pa/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-7pa/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-7pa/)
 <!-- /arckhe-backlink:v1 -->

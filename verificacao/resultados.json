@@ -1,11 +1,11 @@
 {
   "results": [
     {
-      "name": "13 pêÂ¡ginas; links locais, IDs, manifesto e desktop",
+      "name": "13 páginas; links locais, IDs, manifesto e desktop",
       "passed": true
     },
     {
-      "name": "53 SVG e 48 têÂ³picos",
+      "name": "53 SVG e 48 tópicos",
       "passed": true
     },
     {
@@ -33,7 +33,7 @@
       "passed": true
     },
     {
-      "name": "Jornada tem diêÂ¡logo",
+      "name": "Jornada tem diálogo",
       "passed": true
     },
     {
@@ -49,15 +49,15 @@
       "passed": true
     },
     {
-      "name": "AparêÂªncia pela interface",
+      "name": "Aparência pela interface",
       "passed": true
     },
     {
-      "name": "JSON vêÂ¡lido",
+      "name": "JSON válido",
       "passed": true
     },
     {
-      "name": "Import invêÂ¡lido no-op",
+      "name": "Import inválido no-op",
       "passed": true
     },
     {
@@ -65,15 +65,15 @@
       "passed": true
     },
     {
-      "name": "Import estruturalmente invêÂ¡lido no-op",
+      "name": "Import estruturalmente inválido no-op",
       "passed": true
     },
     {
-      "name": "Retomada entre pêÂ¡ginas por êÂ¢ncora",
+      "name": "Retomada entre páginas por âncora",
       "passed": true
     },
     {
-      "name": "Contraste de texto nos cinco temas ê¢â°Â¥ 4,5",
+      "name": "Contraste de texto nos cinco temas ≥ 4,5",
       "passed": true
     },
     {
@@ -137,7 +137,7 @@
       "passed": true
     },
     {
-      "name": "Storage bloqueado mantêÂ©m leitura e estado em memêÂ³ria",
+      "name": "Storage bloqueado mantém leitura e estado em memória",
       "passed": true
     },
     {
@@ -145,7 +145,7 @@
       "passed": true
     },
     {
-      "name": "Sem exceêÂ§êÂµes JavaScript",
+      "name": "Sem exceções JavaScript",
       "passed": true
     }
   ],
