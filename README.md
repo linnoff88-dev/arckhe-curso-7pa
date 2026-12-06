@@ -39,7 +39,7 @@ node scripts/verify_locales.mjs                 # PT/EN/ES
 
 ---
 
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-curso-7pa) · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-curso-7pa)
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-curso-7pa/) · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-curso-7pa/)
 
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
