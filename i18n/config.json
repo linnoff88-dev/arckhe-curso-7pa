@@ -39,7 +39,7 @@
         "end": 1087
       },
       {
-        "value": "--ARCKHê-font-scale",
+        "value": "--ARCKHÉ-font-scale",
         "start": 1531,
         "end": 1551
       },
@@ -79,7 +79,7 @@
         "end": 1906
       },
       {
-        "value": "ARCKHê-dark",
+        "value": "ARCKHÉ-dark",
         "start": 2049,
         "end": 2061
       },
@@ -94,7 +94,7 @@
         "end": 2336
       },
       {
-        "value": "ARCKHê-dark",
+        "value": "ARCKHÉ-dark",
         "start": 2612,
         "end": 2624
       },
@@ -239,12 +239,12 @@
         "end": 4715
       },
       {
-        "value": "[ARCKHê] JSON corrompido, usando fallback:",
+        "value": "[ARCKHÉ] JSON corrompido, usando fallback:",
         "start": 4840,
         "end": 4883
       },
       {
-        "value": "__ARCKHê_probe__",
+        "value": "__ARCKHÉ_probe__",
         "start": 5118,
         "end": 5135
       },
@@ -259,12 +259,12 @@
         "end": 5199
       },
       {
-        "value": "[ARCKHê] getItem falhou:",
+        "value": "[ARCKHÉ] getItem falhou:",
         "start": 5594,
         "end": 5619
       },
       {
-        "value": "[ARCKHê] setItem falhou (cota?):",
+        "value": "[ARCKHÉ] setItem falhou (cota?):",
         "start": 6102,
         "end": 6135
       },
@@ -279,22 +279,22 @@
         "end": 6227
       },
       {
-        "value": "[ARCKHê] removeItem falhou:",
+        "value": "[ARCKHÉ] removeItem falhou:",
         "start": 6488,
         "end": 6516
       },
       {
-        "value": "[ARCKHê] JSON.stringify falhou:",
+        "value": "[ARCKHÉ] JSON.stringify falhou:",
         "start": 7201,
         "end": 7233
       },
       {
-        "value": "[ARCKHê] debounce cb erro:",
+        "value": "[ARCKHÉ] debounce cb erro:",
         "start": 7567,
         "end": 7594
       },
       {
-        "value": "ARCKHê-toast-host",
+        "value": "ARCKHÉ-toast-host",
         "start": 7775,
         "end": 7793
       },
@@ -304,7 +304,7 @@
         "end": 7858
       },
       {
-        "value": "ARCKHê-toast-host",
+        "value": "ARCKHÉ-toast-host",
         "start": 7879,
         "end": 7897
       },
@@ -319,7 +319,7 @@
         "end": 7946
       },
       {
-        "value": "ARCKHê-toast-host",
+        "value": "ARCKHÉ-toast-host",
         "start": 7974,
         "end": 7992
       },
@@ -329,12 +329,12 @@
         "end": 8115
       },
       {
-        "value": "ARCKHê-toast",
+        "value": "ARCKHÉ-toast",
         "start": 8138,
         "end": 8151
       },
       {
-        "value": " ARCKHê-toast--",
+        "value": " ARCKHÉ-toast--",
         "start": 8162,
         "end": 8178
       },
@@ -384,7 +384,7 @@
         "end": 8806
       },
       {
-        "value": "[ARCKHê] notify:",
+        "value": "[ARCKHÉ] notify:",
         "start": 8953,
         "end": 8970
       },
@@ -409,7 +409,7 @@
         "end": 9570
       },
       {
-        "value": "ARCKHê:",
+        "value": "ARCKHÉ:",
         "start": 9717,
         "end": 9725
       },
@@ -419,17 +419,17 @@
         "end": 9870
       },
       {
-        "value": "ARCKHê:",
+        "value": "ARCKHÉ:",
         "start": 9900,
         "end": 9908
       },
       {
-        "value": "[ARCKHê] emit falhou:",
+        "value": "[ARCKHÉ] emit falhou:",
         "start": 10022,
         "end": 10044
       },
       {
-        "value": "meta[name=\"ARCKHê-course\"]",
+        "value": "meta[name=\"ARCKHÉ-course\"]",
         "start": 10333,
         "end": 10360
       },
@@ -479,7 +479,7 @@
         "end": 10903
       },
       {
-        "value": "ARCKHê.",
+        "value": "ARCKHÉ.",
         "start": 10944,
         "end": 10952
       },
@@ -544,7 +544,7 @@
         "end": 12083
       },
       {
-        "value": "ARCKHê.prefs",
+        "value": "ARCKHÉ.prefs",
         "start": 13125,
         "end": 13138
       },
@@ -569,12 +569,12 @@
         "end": 13563
       },
       {
-        "value": "ARCKHê-dark",
+        "value": "ARCKHÉ-dark",
         "start": 13578,
         "end": 13590
       },
       {
-        "value": "ARCKHê.prefs",
+        "value": "ARCKHÉ.prefs",
         "start": 13744,
         "end": 13757
       },
@@ -759,12 +759,12 @@
         "end": 16947
       },
       {
-        "value": "[ARCKHê] applyPrefs:",
+        "value": "[ARCKHÉ] applyPrefs:",
         "start": 16979,
         "end": 17000
       },
       {
-        "value": "[ARCKHê] setPref: chave desconhecida",
+        "value": "[ARCKHÉ] setPref: chave desconhecida",
         "start": 17163,
         "end": 17200
       },
@@ -809,7 +809,7 @@
         "end": 17802
       },
       {
-        "value": "[ARCKHê] cyclePref: chave nao-ciclavel",
+        "value": "[ARCKHÉ] cyclePref: chave nao-ciclavel",
         "start": 17847,
         "end": 17886
       },
@@ -819,7 +819,7 @@
         "end": 17966
       },
       {
-        "value": "[data-ARCKHê-topic]",
+        "value": "[data-ARCKHÉ-topic]",
         "start": 18439,
         "end": 18459
       },
@@ -829,17 +829,17 @@
         "end": 18681
       },
       {
-        "value": "[data-ARCKHê-track]",
+        "value": "[data-ARCKHÉ-track]",
         "start": 18845,
         "end": 18865
       },
       {
-        "value": "data-ARCKHê-track",
+        "value": "data-ARCKHÉ-track",
         "start": 18913,
         "end": 18931
       },
       {
-        "value": "data-ARCKHê-topic",
+        "value": "data-ARCKHÉ-topic",
         "start": 19098,
         "end": 19116
       },
@@ -859,17 +859,17 @@
         "end": 19258
       },
       {
-        "value": "[data-ARCKHê-module]",
+        "value": "[data-ARCKHÉ-module]",
         "start": 19312,
         "end": 19333
       },
       {
-        "value": "data-ARCKHê-module",
+        "value": "data-ARCKHÉ-module",
         "start": 19381,
         "end": 19400
       },
       {
-        "value": "data-ARCKHê-topic",
+        "value": "data-ARCKHÉ-topic",
         "start": 19693,
         "end": 19711
       },
@@ -879,7 +879,7 @@
         "end": 20473
       },
       {
-        "value": "script[data-ARCKHê-manifest]",
+        "value": "script[data-ARCKHÉ-manifest]",
         "start": 20574,
         "end": 20603
       },
@@ -944,27 +944,27 @@
         "end": 24365
       },
       {
-        "value": "[data-ARCKHê-read-toggle]",
+        "value": "[data-ARCKHÉ-read-toggle]",
         "start": 24546,
         "end": 24572
       },
       {
-        "value": "[data-ARCKHê-topic]",
+        "value": "[data-ARCKHÉ-topic]",
         "start": 24674,
         "end": 24694
       },
       {
-        "value": "data-ARCKHê-topic",
+        "value": "data-ARCKHÉ-topic",
         "start": 24737,
         "end": 24755
       },
       {
-        "value": "data-ARCKHê-read-toggle",
+        "value": "data-ARCKHÉ-read-toggle",
         "start": 24774,
         "end": 24798
       },
       {
-        "value": "[ARCKHê] paintReadControls:",
+        "value": "[ARCKHÉ] paintReadControls:",
         "start": 24912,
         "end": 24940
       },
@@ -989,7 +989,7 @@
         "end": 25099
       },
       {
-        "value": "[data-ARCKHê-read-label]",
+        "value": "[data-ARCKHÉ-read-label]",
         "start": 25213,
         "end": 25238
       },
@@ -1024,12 +1024,12 @@
         "end": 25483
       },
       {
-        "value": "[data-ARCKHê-meter]",
+        "value": "[data-ARCKHÉ-meter]",
         "start": 25651,
         "end": 25671
       },
       {
-        "value": "data-ARCKHê-meter",
+        "value": "data-ARCKHÉ-meter",
         "start": 25786,
         "end": 25804
       },
@@ -1039,7 +1039,7 @@
         "end": 25816
       },
       {
-        "value": "[ARCKHê] renderMeters:",
+        "value": "[ARCKHÉ] renderMeters:",
         "start": 25911,
         "end": 25934
       },
@@ -1104,12 +1104,12 @@
         "end": 26333
       },
       {
-        "value": "--ARCKHê-pct",
+        "value": "--ARCKHÉ-pct",
         "start": 26436,
         "end": 26449
       },
       {
-        "value": "--ARCKHê-pct-num",
+        "value": "--ARCKHÉ-pct-num",
         "start": 26493,
         "end": 26510
       },
@@ -1129,7 +1129,7 @@
         "end": 26703
       },
       {
-        "value": "[data-ARCKHê-meter-pct]",
+        "value": "[data-ARCKHÉ-meter-pct]",
         "start": 26775,
         "end": 26799
       },
@@ -1139,7 +1139,7 @@
         "end": 26853
       },
       {
-        "value": "[data-ARCKHê-meter-frac]",
+        "value": "[data-ARCKHÉ-meter-frac]",
         "start": 26891,
         "end": 26916
       },
@@ -1149,7 +1149,7 @@
         "end": 26976
       },
       {
-        "value": "[data-ARCKHê-meter-fill]",
+        "value": "[data-ARCKHÉ-meter-fill]",
         "start": 27061,
         "end": 27086
       },
@@ -1159,7 +1159,7 @@
         "end": 27134
       },
       {
-        "value": "[data-ARCKHê-ring]",
+        "value": "[data-ARCKHÉ-ring]",
         "start": 27244,
         "end": 27263
       },
@@ -1199,22 +1199,22 @@
         "end": 28619
       },
       {
-        "value": "[data-ARCKHê-doubt-toggle]",
+        "value": "[data-ARCKHÉ-doubt-toggle]",
         "start": 28782,
         "end": 28809
       },
       {
-        "value": "[data-ARCKHê-topic]",
+        "value": "[data-ARCKHÉ-topic]",
         "start": 28911,
         "end": 28931
       },
       {
-        "value": "data-ARCKHê-topic",
+        "value": "data-ARCKHÉ-topic",
         "start": 28974,
         "end": 28992
       },
       {
-        "value": "data-ARCKHê-doubt-toggle",
+        "value": "data-ARCKHÉ-doubt-toggle",
         "start": 29011,
         "end": 29036
       },
@@ -1269,12 +1269,12 @@
         "end": 30125
       },
       {
-        "value": "[data-ARCKHê-block]",
+        "value": "[data-ARCKHÉ-block]",
         "start": 30777,
         "end": 30797
       },
       {
-        "value": "mark.ARCKHê-hl",
+        "value": "mark.ARCKHÉ-hl",
         "start": 31888,
         "end": 31903
       },
@@ -1284,7 +1284,7 @@
         "end": 32699
       },
       {
-        "value": "ARCKHê-hl ARCKHê-hl--",
+        "value": "ARCKHÉ-hl ARCKHÉ-hl--",
         "start": 32725,
         "end": 32746
       },
@@ -1294,12 +1294,12 @@
         "end": 32772
       },
       {
-        "value": "data-ARCKHê-note",
+        "value": "data-ARCKHÉ-note",
         "start": 32799,
         "end": 32816
       },
       {
-        "value": "data-ARCKHê-color",
+        "value": "data-ARCKHÉ-color",
         "start": 32852,
         "end": 32870
       },
@@ -1354,7 +1354,7 @@
         "end": 34003
       },
       {
-        "value": "data-ARCKHê-block",
+        "value": "data-ARCKHÉ-block",
         "start": 34049,
         "end": 34067
       },
@@ -1369,7 +1369,7 @@
         "end": 34134
       },
       {
-        "value": "[ARCKHê] offsets falharam:",
+        "value": "[ARCKHÉ] offsets falharam:",
         "start": 34580,
         "end": 34607
       },
@@ -1429,7 +1429,7 @@
         "end": 36721
       },
       {
-        "value": "mark[data-ARCKHê-note=\"",
+        "value": "mark[data-ARCKHÉ-note=\"",
         "start": 36873,
         "end": 36897
       },
@@ -1454,7 +1454,7 @@
         "end": 37051
       },
       {
-        "value": "mark[data-ARCKHê-note=\"",
+        "value": "mark[data-ARCKHÉ-note=\"",
         "start": 37439,
         "end": 37463
       },
@@ -1484,7 +1484,7 @@
         "end": 37696
       },
       {
-        "value": "mark[data-ARCKHê-note=\"",
+        "value": "mark[data-ARCKHÉ-note=\"",
         "start": 37902,
         "end": 37926
       },
@@ -1494,12 +1494,12 @@
         "end": 37950
       },
       {
-        "value": "ARCKHê-hl ARCKHê-hl--",
+        "value": "ARCKHÉ-hl ARCKHÉ-hl--",
         "start": 38033,
         "end": 38054
       },
       {
-        "value": "data-ARCKHê-color",
+        "value": "data-ARCKHÉ-color",
         "start": 38100,
         "end": 38118
       },
@@ -1529,7 +1529,7 @@
         "end": 38491
       },
       {
-        "value": "mark[data-ARCKHê-note=\"",
+        "value": "mark[data-ARCKHÉ-note=\"",
         "start": 38732,
         "end": 38756
       },
@@ -1539,7 +1539,7 @@
         "end": 38780
       },
       {
-        "value": "[ARCKHê] removeNote DOM:",
+        "value": "[ARCKHÉ] removeNote DOM:",
         "start": 39250,
         "end": 39275
       },
@@ -1549,7 +1549,7 @@
         "end": 39477
       },
       {
-        "value": "[data-ARCKHê-block=\"",
+        "value": "[data-ARCKHÉ-block=\"",
         "start": 39935,
         "end": 39956
       },
@@ -1559,7 +1559,7 @@
         "end": 39985
       },
       {
-        "value": "mark[data-ARCKHê-note=\"",
+        "value": "mark[data-ARCKHÉ-note=\"",
         "start": 40545,
         "end": 40569
       },
@@ -1569,12 +1569,12 @@
         "end": 40597
       },
       {
-        "value": "[ARCKHê] renderHighlights nota orfa:",
+        "value": "[ARCKHÉ] renderHighlights nota orfa:",
         "start": 41371,
         "end": 41408
       },
       {
-        "value": "[data-ARCKHê-block]",
+        "value": "[data-ARCKHÉ-block]",
         "start": 41694,
         "end": 41714
       },
@@ -1589,7 +1589,7 @@
         "end": 42136
       },
       {
-        "value": "ARCKHê-selpop",
+        "value": "ARCKHÉ-selpop",
         "start": 42159,
         "end": 42173
       },
@@ -1649,12 +1649,12 @@
         "end": 42559
       },
       {
-        "value": "ARCKHê-swatch ARCKHê-swatch--",
+        "value": "ARCKHÉ-swatch ARCKHÉ-swatch--",
         "start": 42581,
         "end": 42610
       },
       {
-        "value": "data-ARCKHê-swatch",
+        "value": "data-ARCKHÉ-swatch",
         "start": 42637,
         "end": 42656
       },
@@ -1709,12 +1709,12 @@
         "end": 42958
       },
       {
-        "value": "ARCKHê-selpop__action",
+        "value": "ARCKHÉ-selpop__action",
         "start": 42983,
         "end": 43005
       },
       {
-        "value": "data-ARCKHê-act",
+        "value": "data-ARCKHÉ-act",
         "start": 43031,
         "end": 43047
       },
@@ -1739,12 +1739,12 @@
         "end": 43210
       },
       {
-        "value": "ARCKHê-selpop__action",
+        "value": "ARCKHÉ-selpop__action",
         "start": 43236,
         "end": 43258
       },
       {
-        "value": "data-ARCKHê-act",
+        "value": "data-ARCKHÉ-act",
         "start": 43285,
         "end": 43301
       },
@@ -1874,17 +1874,17 @@
         "end": 46463
       },
       {
-        "value": "ARCKHê-toast-host",
+        "value": "ARCKHÉ-toast-host",
         "start": 46873,
         "end": 46891
       },
       {
-        "value": "data-ARCKHê-prev-inert",
+        "value": "data-ARCKHÉ-prev-inert",
         "start": 46950,
         "end": 46973
       },
       {
-        "value": "data-ARCKHê-prev-inert",
+        "value": "data-ARCKHÉ-prev-inert",
         "start": 47013,
         "end": 47036
       },
@@ -1924,7 +1924,7 @@
         "end": 47173
       },
       {
-        "value": "data-ARCKHê-prev-inert",
+        "value": "data-ARCKHÉ-prev-inert",
         "start": 47229,
         "end": 47252
       },
@@ -1944,7 +1944,7 @@
         "end": 47360
       },
       {
-        "value": "data-ARCKHê-prev-inert",
+        "value": "data-ARCKHÉ-prev-inert",
         "start": 47393,
         "end": 47416
       },
@@ -1954,7 +1954,7 @@
         "end": 47616
       },
       {
-        "value": "ARCKHê-journey-backdrop",
+        "value": "ARCKHÉ-journey-backdrop",
         "start": 47644,
         "end": 47668
       },
@@ -1969,7 +1969,7 @@
         "end": 47831
       },
       {
-        "value": "ARCKHê-journey",
+        "value": "ARCKHÉ-journey",
         "start": 47857,
         "end": 47872
       },
@@ -1999,7 +1999,7 @@
         "end": 48005
       },
       {
-        "value": "ARCKHê-journey-title",
+        "value": "ARCKHÉ-journey-title",
         "start": 48007,
         "end": 48028
       },
@@ -2069,12 +2069,12 @@
         "end": 48987
       },
       {
-        "value": ".ARCKHê-journey",
+        "value": ".ARCKHÉ-journey",
         "start": 49069,
         "end": 49085
       },
       {
-        "value": ".ARCKHê-journey",
+        "value": ".ARCKHÉ-journey",
         "start": 49614,
         "end": 49630
       },
@@ -2119,7 +2119,7 @@
         "end": 50928
       },
       {
-        "value": "ARCKHê-journey__header",
+        "value": "ARCKHÉ-journey__header",
         "start": 50930,
         "end": 50953
       },
@@ -2129,7 +2129,7 @@
         "end": 50975
       },
       {
-        "value": "ARCKHê-journey__title",
+        "value": "ARCKHÉ-journey__title",
         "start": 50977,
         "end": 50999
       },
@@ -2139,7 +2139,7 @@
         "end": 51016
       },
       {
-        "value": "ARCKHê-journey-title",
+        "value": "ARCKHÉ-journey-title",
         "start": 51030,
         "end": 51051
       },
@@ -2149,7 +2149,7 @@
         "end": 51106
       },
       {
-        "value": "ARCKHê-journey__close",
+        "value": "ARCKHÉ-journey__close",
         "start": 51108,
         "end": 51130
       },
@@ -2184,7 +2184,7 @@
         "end": 51371
       },
       {
-        "value": "ARCKHê-journey__body",
+        "value": "ARCKHÉ-journey__body",
         "start": 51373,
         "end": 51394
       },
@@ -2194,7 +2194,7 @@
         "end": 51507
       },
       {
-        "value": "ARCKHê-journey-sec",
+        "value": "ARCKHÉ-journey-sec",
         "start": 51509,
         "end": 51528
       },
@@ -2204,7 +2204,7 @@
         "end": 51559
       },
       {
-        "value": "ARCKHê-journey__section-title",
+        "value": "ARCKHÉ-journey__section-title",
         "start": 51561,
         "end": 51591
       },
@@ -2244,12 +2244,12 @@
         "end": 52271
       },
       {
-        "value": "[data-ARCKHê-track]",
+        "value": "[data-ARCKHÉ-track]",
         "start": 52349,
         "end": 52369
       },
       {
-        "value": "data-ARCKHê-track",
+        "value": "data-ARCKHÉ-track",
         "start": 52371,
         "end": 52389
       },
@@ -2264,12 +2264,12 @@
         "end": 52497
       },
       {
-        "value": "[data-ARCKHê-module]",
+        "value": "[data-ARCKHÉ-module]",
         "start": 52545,
         "end": 52566
       },
       {
-        "value": "data-ARCKHê-module",
+        "value": "data-ARCKHÉ-module",
         "start": 52568,
         "end": 52587
       },
@@ -2289,7 +2289,7 @@
         "end": 52871
       },
       {
-        "value": "ARCKHê-journey-sec",
+        "value": "ARCKHÉ-journey-sec",
         "start": 52873,
         "end": 52892
       },
@@ -2299,7 +2299,7 @@
         "end": 52925
       },
       {
-        "value": "ARCKHê-journey__section-title",
+        "value": "ARCKHÉ-journey__section-title",
         "start": 52927,
         "end": 52957
       },
@@ -2314,7 +2314,7 @@
         "end": 53021
       },
       {
-        "value": "ARCKHê-journey__resume",
+        "value": "ARCKHÉ-journey__resume",
         "start": 53023,
         "end": 53046
       },
@@ -2339,7 +2339,7 @@
         "end": 53380
       },
       {
-        "value": "ARCKHê-journey-sec",
+        "value": "ARCKHÉ-journey-sec",
         "start": 53382,
         "end": 53401
       },
@@ -2349,7 +2349,7 @@
         "end": 53432
       },
       {
-        "value": "ARCKHê-journey__section-title",
+        "value": "ARCKHÉ-journey__section-title",
         "start": 53434,
         "end": 53464
       },
@@ -2369,7 +2369,7 @@
         "end": 53532
       },
       {
-        "value": "ARCKHê-journey__filters",
+        "value": "ARCKHÉ-journey__filters",
         "start": 53534,
         "end": 53558
       },
@@ -2399,7 +2399,7 @@
         "end": 53871
       },
       {
-        "value": "ARCKHê-journey__list",
+        "value": "ARCKHÉ-journey__list",
         "start": 53873,
         "end": 53894
       },
@@ -2414,7 +2414,7 @@
         "end": 54097
       },
       {
-        "value": "ARCKHê-journey__item",
+        "value": "ARCKHÉ-journey__item",
         "start": 54099,
         "end": 54120
       },
@@ -2459,7 +2459,7 @@
         "end": 54333
       },
       {
-        "value": "ARCKHê-journey-link",
+        "value": "ARCKHÉ-journey-link",
         "start": 54335,
         "end": 54355
       },
@@ -2479,7 +2479,7 @@
         "end": 54563
       },
       {
-        "value": "ARCKHê-journey__tag",
+        "value": "ARCKHÉ-journey__tag",
         "start": 54565,
         "end": 54585
       },
@@ -2504,7 +2504,7 @@
         "end": 54716
       },
       {
-        "value": "ARCKHê-journey__note",
+        "value": "ARCKHÉ-journey__note",
         "start": 54718,
         "end": 54739
       },
@@ -2519,7 +2519,7 @@
         "end": 54815
       },
       {
-        "value": "ARCKHê-btn ARCKHê-btn--ghost",
+        "value": "ARCKHÉ-btn ARCKHÉ-btn--ghost",
         "start": 54817,
         "end": 54845
       },
@@ -2549,7 +2549,7 @@
         "end": 55232
       },
       {
-        "value": "ARCKHê-journey-empty",
+        "value": "ARCKHÉ-journey-empty",
         "start": 55234,
         "end": 55255
       },
@@ -2569,7 +2569,7 @@
         "end": 55491
       },
       {
-        "value": "ARCKHê-journey-sec",
+        "value": "ARCKHÉ-journey-sec",
         "start": 55493,
         "end": 55512
       },
@@ -2579,7 +2579,7 @@
         "end": 55543
       },
       {
-        "value": "ARCKHê-journey__section-title",
+        "value": "ARCKHÉ-journey__section-title",
         "start": 55545,
         "end": 55575
       },
@@ -2599,7 +2599,7 @@
         "end": 55652
       },
       {
-        "value": "ARCKHê-journey__filters",
+        "value": "ARCKHÉ-journey__filters",
         "start": 55654,
         "end": 55678
       },
@@ -2634,7 +2634,7 @@
         "end": 56045
       },
       {
-        "value": "ARCKHê-journey__list",
+        "value": "ARCKHÉ-journey__list",
         "start": 56047,
         "end": 56068
       },
@@ -2654,7 +2654,7 @@
         "end": 56302
       },
       {
-        "value": "ARCKHê-journey__item ARCKHê-color--",
+        "value": "ARCKHÉ-journey__item ARCKHÉ-color--",
         "start": 56304,
         "end": 56339
       },
@@ -2674,7 +2674,7 @@
         "end": 56436
       },
       {
-        "value": "ARCKHê-journey__quote",
+        "value": "ARCKHÉ-journey__quote",
         "start": 56438,
         "end": 56460
       },
@@ -2684,7 +2684,7 @@
         "end": 56529
       },
       {
-        "value": "ARCKHê-journey__note",
+        "value": "ARCKHÉ-journey__note",
         "start": 56531,
         "end": 56552
       },
@@ -2699,7 +2699,7 @@
         "end": 56629
       },
       {
-        "value": "ARCKHê-journey__tag",
+        "value": "ARCKHÉ-journey__tag",
         "start": 56631,
         "end": 56651
       },
@@ -2724,7 +2724,7 @@
         "end": 56803
       },
       {
-        "value": "ARCKHê-journey-orphan",
+        "value": "ARCKHÉ-journey-orphan",
         "start": 56805,
         "end": 56827
       },
@@ -2739,7 +2739,7 @@
         "end": 56880
       },
       {
-        "value": "ARCKHê-journey-actions",
+        "value": "ARCKHÉ-journey-actions",
         "start": 56882,
         "end": 56905
       },
@@ -2749,7 +2749,7 @@
         "end": 56963
       },
       {
-        "value": "ARCKHê-btn ARCKHê-btn--ghost",
+        "value": "ARCKHÉ-btn ARCKHÉ-btn--ghost",
         "start": 56965,
         "end": 56993
       },
@@ -2779,7 +2779,7 @@
         "end": 57245
       },
       {
-        "value": "ARCKHê-btn ARCKHê-btn--ghost",
+        "value": "ARCKHÉ-btn ARCKHÉ-btn--ghost",
         "start": 57247,
         "end": 57275
       },
@@ -2804,7 +2804,7 @@
         "end": 57634
       },
       {
-        "value": "ARCKHê-journey-empty",
+        "value": "ARCKHÉ-journey-empty",
         "start": 57636,
         "end": 57657
       },
@@ -2824,7 +2824,7 @@
         "end": 57852
       },
       {
-        "value": "ARCKHê-journey-sec",
+        "value": "ARCKHÉ-journey-sec",
         "start": 57854,
         "end": 57873
       },
@@ -2834,7 +2834,7 @@
         "end": 57904
       },
       {
-        "value": "ARCKHê-journey__section-title",
+        "value": "ARCKHÉ-journey__section-title",
         "start": 57906,
         "end": 57936
       },
@@ -2849,7 +2849,7 @@
         "end": 57972
       },
       {
-        "value": "ARCKHê-journey__footer",
+        "value": "ARCKHÉ-journey__footer",
         "start": 57974,
         "end": 57997
       },
@@ -2859,7 +2859,7 @@
         "end": 58029
       },
       {
-        "value": "ARCKHê-btn",
+        "value": "ARCKHÉ-btn",
         "start": 58031,
         "end": 58042
       },
@@ -2884,7 +2884,7 @@
         "end": 58202
       },
       {
-        "value": "ARCKHê-btn",
+        "value": "ARCKHÉ-btn",
         "start": 58204,
         "end": 58215
       },
@@ -2954,7 +2954,7 @@
         "end": 59061
       },
       {
-        "value": "ARCKHê-btn ARCKHê-danger",
+        "value": "ARCKHÉ-btn ARCKHÉ-danger",
         "start": 59063,
         "end": 59087
       },
@@ -2994,7 +2994,7 @@
         "end": 59598
       },
       {
-        "value": "ARCKHê-journey-meter",
+        "value": "ARCKHÉ-journey-meter",
         "start": 59600,
         "end": 59621
       },
@@ -3004,7 +3004,7 @@
         "end": 59653
       },
       {
-        "value": "ARCKHê-journey-meter-label",
+        "value": "ARCKHÉ-journey-meter-label",
         "start": 59655,
         "end": 59682
       },
@@ -3014,7 +3014,7 @@
         "end": 59715
       },
       {
-        "value": "ARCKHê-bar",
+        "value": "ARCKHÉ-bar",
         "start": 59717,
         "end": 59728
       },
@@ -3079,7 +3079,7 @@
         "end": 60036
       },
       {
-        "value": "ARCKHê-bar__fill",
+        "value": "ARCKHÉ-bar__fill",
         "start": 60038,
         "end": 60055
       },
@@ -3094,7 +3094,7 @@
         "end": 60177
       },
       {
-        "value": "ARCKHê-journey-meter-frac",
+        "value": "ARCKHÉ-journey-meter-frac",
         "start": 60179,
         "end": 60205
       },
@@ -3149,7 +3149,7 @@
         "end": 62155
       },
       {
-        "value": "[data-ARCKHê-topic=\"",
+        "value": "[data-ARCKHÉ-topic=\"",
         "start": 62203,
         "end": 62224
       },
@@ -3164,7 +3164,7 @@
         "end": 62306
       },
       {
-        "value": "mark[data-ARCKHê-note=\"",
+        "value": "mark[data-ARCKHÉ-note=\"",
         "start": 62354,
         "end": 62378
       },
@@ -3174,7 +3174,7 @@
         "end": 62407
       },
       {
-        "value": "[data-ARCKHê-block=\"",
+        "value": "[data-ARCKHÉ-block=\"",
         "start": 62508,
         "end": 62529
       },
@@ -3224,12 +3224,12 @@
         "end": 63212
       },
       {
-        "value": "ARCKHê-flash",
+        "value": "ARCKHÉ-flash",
         "start": 63401,
         "end": 63414
       },
       {
-        "value": "ARCKHê-flash",
+        "value": "ARCKHÉ-flash",
         "start": 63472,
         "end": 63485
       },
@@ -3239,12 +3239,12 @@
         "end": 63818
       },
       {
-        "value": "data-ARCKHê-topic",
+        "value": "data-ARCKHÉ-topic",
         "start": 64645,
         "end": 64663
       },
       {
-        "value": "[data-ARCKHê-topic=\"",
+        "value": "[data-ARCKHÉ-topic=\"",
         "start": 64852,
         "end": 64873
       },
@@ -3294,7 +3294,7 @@
         "end": 66380
       },
       {
-        "value": "ARCKHê-",
+        "value": "ARCKHÉ-",
         "start": 66422,
         "end": 66430
       },
@@ -3309,7 +3309,7 @@
         "end": 66499
       },
       {
-        "value": "[ARCKHê] download falhou, fallback data-uri:",
+        "value": "[ARCKHÉ] download falhou, fallback data-uri:",
         "start": 66744,
         "end": 66789
       },
@@ -3324,7 +3324,7 @@
         "end": 66909
       },
       {
-        "value": "ARCKHê-",
+        "value": "ARCKHÉ-",
         "start": 66959,
         "end": 66967
       },
@@ -3589,7 +3589,7 @@
         "end": 74002
       },
       {
-        "value": "[data-ARCKHê-check=\"",
+        "value": "[data-ARCKHÉ-check=\"",
         "start": 74179,
         "end": 74200
       },
@@ -3599,7 +3599,7 @@
         "end": 74224
       },
       {
-        "value": "[data-ARCKHê-check-feedback]",
+        "value": "[data-ARCKHÉ-check-feedback]",
         "start": 74286,
         "end": 74315
       },
@@ -3609,12 +3609,12 @@
         "end": 74356
       },
       {
-        "value": "ARCKHê-check-feedback",
+        "value": "ARCKHÉ-check-feedback",
         "start": 74358,
         "end": 74380
       },
       {
-        "value": "data-ARCKHê-check-feedback",
+        "value": "data-ARCKHÉ-check-feedback",
         "start": 74407,
         "end": 74434
       },
@@ -3659,12 +3659,12 @@
         "end": 74771
       },
       {
-        "value": "[data-ARCKHê-check-option]",
+        "value": "[data-ARCKHÉ-check-option]",
         "start": 74866,
         "end": 74893
       },
       {
-        "value": "data-ARCKHê-check-option",
+        "value": "data-ARCKHÉ-check-option",
         "start": 74979,
         "end": 75004
       },
@@ -3679,72 +3679,72 @@
         "end": 75128
       },
       {
-        "value": "[ARCKHê] check feedback:",
+        "value": "[ARCKHÉ] check feedback:",
         "start": 75203,
         "end": 75228
       },
       {
-        "value": "[data-ARCKHê-appearance]",
+        "value": "[data-ARCKHÉ-appearance]",
         "start": 75618,
         "end": 75643
       },
       {
-        "value": "[data-ARCKHê-set-theme]",
+        "value": "[data-ARCKHÉ-set-theme]",
         "start": 75751,
         "end": 75775
       },
       {
-        "value": "data-ARCKHê-set-theme",
+        "value": "data-ARCKHÉ-set-theme",
         "start": 75777,
         "end": 75799
       },
       {
-        "value": "[data-ARCKHê-set-font]",
+        "value": "[data-ARCKHÉ-set-font]",
         "start": 75837,
         "end": 75860
       },
       {
-        "value": "data-ARCKHê-set-font",
+        "value": "data-ARCKHÉ-set-font",
         "start": 75862,
         "end": 75883
       },
       {
-        "value": "[data-ARCKHê-set-fontscale]",
+        "value": "[data-ARCKHÉ-set-fontscale]",
         "start": 75920,
         "end": 75948
       },
       {
-        "value": "data-ARCKHê-set-fontscale",
+        "value": "data-ARCKHÉ-set-fontscale",
         "start": 75950,
         "end": 75976
       },
       {
-        "value": "[data-ARCKHê-set-linewidth]",
+        "value": "[data-ARCKHÉ-set-linewidth]",
         "start": 76026,
         "end": 76054
       },
       {
-        "value": "data-ARCKHê-set-linewidth",
+        "value": "data-ARCKHÉ-set-linewidth",
         "start": 76056,
         "end": 76082
       },
       {
-        "value": "[data-ARCKHê-set-leading]",
+        "value": "[data-ARCKHÉ-set-leading]",
         "start": 76132,
         "end": 76158
       },
       {
-        "value": "data-ARCKHê-set-leading",
+        "value": "data-ARCKHÉ-set-leading",
         "start": 76160,
         "end": 76184
       },
       {
-        "value": "[data-ARCKHê-set-accent]",
+        "value": "[data-ARCKHÉ-set-accent]",
         "start": 76232,
         "end": 76257
       },
       {
-        "value": "data-ARCKHê-set-accent",
+        "value": "data-ARCKHÉ-set-accent",
         "start": 76259,
         "end": 76282
       },
@@ -3804,77 +3804,77 @@
         "end": 77249
       },
       {
-        "value": "[data-ARCKHê-read-toggle]",
+        "value": "[data-ARCKHÉ-read-toggle]",
         "start": 77584,
         "end": 77610
       },
       {
-        "value": "[data-ARCKHê-topic]",
+        "value": "[data-ARCKHÉ-topic]",
         "start": 77654,
         "end": 77674
       },
       {
-        "value": "data-ARCKHê-topic",
+        "value": "data-ARCKHÉ-topic",
         "start": 77715,
         "end": 77733
       },
       {
-        "value": "data-ARCKHê-read-toggle",
+        "value": "data-ARCKHÉ-read-toggle",
         "start": 77753,
         "end": 77777
       },
       {
-        "value": "[data-ARCKHê-doubt-toggle]",
+        "value": "[data-ARCKHÉ-doubt-toggle]",
         "start": 77889,
         "end": 77916
       },
       {
-        "value": "[data-ARCKHê-topic]",
+        "value": "[data-ARCKHÉ-topic]",
         "start": 77961,
         "end": 77981
       },
       {
-        "value": "data-ARCKHê-topic",
+        "value": "data-ARCKHÉ-topic",
         "start": 78025,
         "end": 78043
       },
       {
-        "value": "data-ARCKHê-doubt-toggle",
+        "value": "data-ARCKHÉ-doubt-toggle",
         "start": 78063,
         "end": 78088
       },
       {
-        "value": "[data-ARCKHê-journey-open]",
+        "value": "[data-ARCKHÉ-journey-open]",
         "start": 78188,
         "end": 78215
       },
       {
-        "value": "mark.ARCKHê-hl",
+        "value": "mark.ARCKHÉ-hl",
         "start": 78372,
         "end": 78387
       },
       {
-        "value": "[data-ARCKHê-check-option]",
+        "value": "[data-ARCKHÉ-check-option]",
         "start": 78581,
         "end": 78608
       },
       {
-        "value": "[data-ARCKHê-check]",
+        "value": "[data-ARCKHÉ-check]",
         "start": 78660,
         "end": 78680
       },
       {
-        "value": "data-ARCKHê-check",
+        "value": "data-ARCKHÉ-check",
         "start": 78747,
         "end": 78765
       },
       {
-        "value": "data-ARCKHê-check-option",
+        "value": "data-ARCKHÉ-check-option",
         "start": 78810,
         "end": 78835
       },
       {
-        "value": "data-ARCKHê-set-theme",
+        "value": "data-ARCKHÉ-set-theme",
         "start": 78933,
         "end": 78955
       },
@@ -3884,7 +3884,7 @@
         "end": 78964
       },
       {
-        "value": "data-ARCKHê-set-font",
+        "value": "data-ARCKHÉ-set-font",
         "start": 78974,
         "end": 78995
       },
@@ -3894,7 +3894,7 @@
         "end": 79003
       },
       {
-        "value": "data-ARCKHê-set-fontscale",
+        "value": "data-ARCKHÉ-set-fontscale",
         "start": 79013,
         "end": 79039
       },
@@ -3904,7 +3904,7 @@
         "end": 79052
       },
       {
-        "value": "data-ARCKHê-set-linewidth",
+        "value": "data-ARCKHÉ-set-linewidth",
         "start": 79062,
         "end": 79088
       },
@@ -3914,7 +3914,7 @@
         "end": 79101
       },
       {
-        "value": "data-ARCKHê-set-leading",
+        "value": "data-ARCKHÉ-set-leading",
         "start": 79111,
         "end": 79135
       },
@@ -3924,7 +3924,7 @@
         "end": 79146
       },
       {
-        "value": "data-ARCKHê-set-accent",
+        "value": "data-ARCKHÉ-set-accent",
         "start": 79156,
         "end": 79179
       },
@@ -3959,27 +3959,27 @@
         "end": 79513
       },
       {
-        "value": "[data-ARCKHê-cycle]",
+        "value": "[data-ARCKHÉ-cycle]",
         "start": 79653,
         "end": 79673
       },
       {
-        "value": "data-ARCKHê-cycle",
+        "value": "data-ARCKHÉ-cycle",
         "start": 79718,
         "end": 79736
       },
       {
-        "value": "[data-ARCKHê-appearance-toggle]",
+        "value": "[data-ARCKHÉ-appearance-toggle]",
         "start": 79822,
         "end": 79854
       },
       {
-        "value": "data-ARCKHê-appearance-toggle",
+        "value": "data-ARCKHÉ-appearance-toggle",
         "start": 79923,
         "end": 79953
       },
       {
-        "value": "[data-ARCKHê-appearance]",
+        "value": "[data-ARCKHÉ-appearance]",
         "start": 80045,
         "end": 80070
       },
@@ -4024,12 +4024,12 @@
         "end": 80292
       },
       {
-        "value": "data-ARCKHê-note",
+        "value": "data-ARCKHÉ-note",
         "start": 80416,
         "end": 80433
       },
       {
-        "value": "ARCKHê-mark-menu",
+        "value": "ARCKHÉ-mark-menu",
         "start": 80539,
         "end": 80556
       },
@@ -4039,12 +4039,12 @@
         "end": 80666
       },
       {
-        "value": "ARCKHê-mark-menu",
+        "value": "ARCKHÉ-mark-menu",
         "start": 80668,
         "end": 80685
       },
       {
-        "value": "ARCKHê-mark-menu",
+        "value": "ARCKHÉ-mark-menu",
         "start": 80702,
         "end": 80719
       },
@@ -4069,7 +4069,7 @@
         "end": 80962
       },
       {
-        "value": "ARCKHê-btn ARCKHê-btn--ghost",
+        "value": "ARCKHÉ-btn ARCKHÉ-btn--ghost",
         "start": 80964,
         "end": 80992
       },
@@ -4104,7 +4104,7 @@
         "end": 81356
       },
       {
-        "value": "ARCKHê-btn ARCKHê-btn--ghost",
+        "value": "ARCKHÉ-btn ARCKHÉ-btn--ghost",
         "start": 81358,
         "end": 81386
       },
@@ -4124,27 +4124,27 @@
         "end": 81463
       },
       {
-        "value": "ARCKHê-mark-menu",
+        "value": "ARCKHÉ-mark-menu",
         "start": 81686,
         "end": 81703
       },
       {
-        "value": "[data-ARCKHê-swatch]",
+        "value": "[data-ARCKHÉ-swatch]",
         "start": 81934,
         "end": 81955
       },
       {
-        "value": "data-ARCKHê-swatch",
+        "value": "data-ARCKHÉ-swatch",
         "start": 82006,
         "end": 82025
       },
       {
-        "value": "[data-ARCKHê-act]",
+        "value": "[data-ARCKHÉ-act]",
         "start": 82178,
         "end": 82196
       },
       {
-        "value": "data-ARCKHê-act",
+        "value": "data-ARCKHÉ-act",
         "start": 82245,
         "end": 82261
       },
@@ -4179,12 +4179,12 @@
         "end": 82577
       },
       {
-        "value": "[data-ARCKHê-toc]",
+        "value": "[data-ARCKHÉ-toc]",
         "start": 82908,
         "end": 82926
       },
       {
-        "value": "[data-ARCKHê-section-counter]",
+        "value": "[data-ARCKHÉ-section-counter]",
         "start": 83063,
         "end": 83093
       },
@@ -4194,7 +4194,7 @@
         "end": 83128
       },
       {
-        "value": "data-ARCKHê-topic",
+        "value": "data-ARCKHÉ-topic",
         "start": 83407,
         "end": 83425
       },
@@ -4249,47 +4249,47 @@
         "end": 84128
       },
       {
-        "value": "[data-ARCKHê-read-toggle]",
+        "value": "[data-ARCKHÉ-read-toggle]",
         "start": 84469,
         "end": 84495
       },
       {
-        "value": "[data-ARCKHê-topic]",
+        "value": "[data-ARCKHÉ-topic]",
         "start": 84578,
         "end": 84598
       },
       {
-        "value": "data-ARCKHê-topic",
+        "value": "data-ARCKHÉ-topic",
         "start": 84642,
         "end": 84660
       },
       {
-        "value": "data-ARCKHê-read-toggle",
+        "value": "data-ARCKHÉ-read-toggle",
         "start": 84685,
         "end": 84709
       },
       {
-        "value": "[data-ARCKHê-doubt-toggle]",
+        "value": "[data-ARCKHÉ-doubt-toggle]",
         "start": 84904,
         "end": 84931
       },
       {
-        "value": "[data-ARCKHê-topic]",
+        "value": "[data-ARCKHÉ-topic]",
         "start": 85017,
         "end": 85037
       },
       {
-        "value": "data-ARCKHê-topic",
+        "value": "data-ARCKHÉ-topic",
         "start": 85083,
         "end": 85101
       },
       {
-        "value": "data-ARCKHê-doubt-toggle",
+        "value": "data-ARCKHÉ-doubt-toggle",
         "start": 85127,
         "end": 85152
       },
       {
-        "value": "[data-ARCKHê-journey-badge]",
+        "value": "[data-ARCKHÉ-journey-badge]",
         "start": 85508,
         "end": 85536
       },
@@ -4299,7 +4299,7 @@
         "end": 85689
       },
       {
-        "value": "ARCKHê-journey-badge",
+        "value": "ARCKHÉ-journey-badge",
         "start": 85772,
         "end": 85793
       },
@@ -4344,7 +4344,7 @@
         "end": 86492
       },
       {
-        "value": "ARCKHê-dark",
+        "value": "ARCKHÉ-dark",
         "start": 86495,
         "end": 86507
       },
@@ -4379,12 +4379,12 @@
         "end": 87081
       },
       {
-        "value": ".ARCKHê-selpop",
+        "value": ".ARCKHÉ-selpop",
         "start": 87136,
         "end": 87151
       },
       {
-        "value": "#ARCKHê-mark-menu",
+        "value": "#ARCKHÉ-mark-menu",
         "start": 87409,
         "end": 87427
       },
@@ -4636,12 +4636,12 @@
         "end": 2001
       },
       {
-        "value": "[data-ARCKHê-appearance]",
+        "value": "[data-ARCKHÉ-appearance]",
         "start": 2036,
         "end": 2061
       },
       {
-        "value": "[data-ARCKHê-appearance-toggle]",
+        "value": "[data-ARCKHÉ-appearance-toggle]",
         "start": 2100,
         "end": 2132
       },
@@ -4681,17 +4681,17 @@
         "end": 2318
       },
       {
-        "value": "[data-ARCKHê-appearance]",
+        "value": "[data-ARCKHÉ-appearance]",
         "start": 2356,
         "end": 2381
       },
       {
-        "value": "[data-ARCKHê-appearance]",
+        "value": "[data-ARCKHÉ-appearance]",
         "start": 2409,
         "end": 2434
       },
       {
-        "value": "[data-ARCKHê-appearance-toggle]",
+        "value": "[data-ARCKHÉ-appearance-toggle]",
         "start": 2455,
         "end": 2487
       },
@@ -4706,7 +4706,7 @@
         "end": 2526
       },
       {
-        "value": "[data-ARCKHê-appearance-toggle]",
+        "value": "[data-ARCKHÉ-appearance-toggle]",
         "start": 2551,
         "end": 2583
       },

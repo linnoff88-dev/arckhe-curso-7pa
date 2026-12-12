@@ -18,7 +18,7 @@ def unit(s,setter,markup=False,markdown=False):
  v=re.sub(r'(?<![\w])(?:[~.]?/)?(?:[\w.-]+/)+[\w.*-]*|\b[\w.-]+\.(?:md|csv|json|py|html|yaml|toml|js|zip)\b|\$[a-z][a-z0-9-]+|\bSKILL\.md\b',mask,v)
  v=html.unescape(v) if markup else v
  if not re.search(r'[A-Za-zÀ-ÿ]',re.sub(r'⟪P\d+⟫','',v)):return
- if v in ['ARCKHê AI','ARCKHê.PRO','ARCKHê','Laya','Jev','TypeSafe','Python','JSON','HTML','API','GitHub','Claude','Codex']:return
+ if v in ['ARCKHÉ AI','ARCKHÉ.PRO','ARCKHÉ','Laya','Jev','TypeSafe','Python','JSON','HTML','API','GitHub','Claude','Codex']:return
  k=key(v);CAT[k]=v
  def apply(value):
   if markup:value=html.escape(html.unescape(value),quote=False)
@@ -128,7 +128,7 @@ def collect(root,lang):
   if lang!='pt':
    labels={'en':{'todas':'all','yellow':'yellow','green':'green','blue':'blue','pink':'pink','doubt':'question'},'es':{'todas':'todos','yellow':'amarillo','green':'verde','blue':'azul','pink':'rosa','doubt':'duda'}}[lang]
    src=src.replace('o.textContent = c;', 'o.textContent = '+json.dumps(labels)+'[c] || c;')
-   src=src.replace("'ARCKHê-journey__tag', 'duvida'","'ARCKHê-journey__tag', "+json.dumps('question' if lang=='en' else 'duda'))
+   src=src.replace("'ARCKHÉ-journey__tag', 'duvida'","'ARCKHÉ-journey__tag', "+json.dumps('question' if lang=='en' else 'duda'))
    src=src.replace("courseId:'jev-curso'","courseId:'jev-curso-"+lang+"'")
    src=src.replace("toLocaleString('pt-BR'","toLocaleString('"+lang+"'")
   outputs[Path(rel)]=src
@@ -156,9 +156,9 @@ def build(root,lang):
  for rel,obj in outputs.items():
   if isinstance(obj,BeautifulSoup):
    obj.html['lang']=lang
-   meta=obj.select_one('meta[name="ARCKHê-course"],meta[name="curso"]')
+   meta=obj.select_one('meta[name="ARCKHÉ-course"],meta[name="curso"]')
    if meta:meta['content']=meta['content']+'-'+lang
-   tag=obj.select_one('[data-ARCKHê-manifest]')
+   tag=obj.select_one('[data-ARCKHÉ-manifest]')
    if tag:
     o=json.loads(tag.string)
     if isinstance(o.get('course'),str):o['course']+='-'+lang
