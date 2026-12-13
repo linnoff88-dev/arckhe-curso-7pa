@@ -40,7 +40,7 @@ def page(title,body,rel='',track=0,quiz=None):
 {nav(rel,track)}
 <noscript><p class="wrap no-script">Você pode ler todas as aulas sem JavaScript. Progresso, notas e controles de aparência precisam de JavaScript.</p></noscript>
 <main id="conteudo" class="wrap">{body}</main>
-<footer><div class="wrap">Gestão de Agentes de IA: os 7 Princípios · Arckhé AI · v1.0.0 · Curso em português<br>Material educativo autoral do projeto 7PA. Progresso salvo neste navegador; exporte uma cópia em Minha jornada.<br><a href="{rel}index.html#fontes">Fontes e critérios editoriais</a> · <a href="{FICHA}" target="_blank" rel="noopener">Ficha do Agente</a> · <a href="{rel}materiais/entrevistador.md" download>Prompt entrevistador</a></div></footer>
+<footer><div class="wrap">Gestão de Agentes de IA: os 7 Princípios · ARCKHÉ AI · v1.0.0 · Curso em português<br>Material educativo autoral do projeto 7PA. Progresso salvo neste navegador; exporte uma cópia em Minha jornada.<br><a href="{rel}index.html#fontes">Fontes e critérios editoriais</a> · <a href="{FICHA}" target="_blank" rel="noopener">Ficha do Agente</a> · <a href="{rel}materiais/entrevistador.md" download>Prompt entrevistador</a></div></footer>
 <dialog id="module-modal" aria-label="Leitura do módulo"><button data-close-modal>Fechar módulo</button><iframe title="Conteúdo completo do módulo"></iframe></dialog>
 {q}<script src="{rel}assets/learn.js"></script><script src="{rel}assets/course.js"></script>
 </body></html>'''
